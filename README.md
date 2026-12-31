@@ -59,6 +59,7 @@ python3 evaluation/3_effect_of_definitions.py         # results 5-6
 python3 evaluation/4_other_analyses.py                # results 7-13
 python3 evaluation/5_contributor_threshold_check.py   # result 14
 python3 evaluation/6_second_annotation_kappa.py       # agreement of the second annotation
+python3 evaluation/7_keyword_baseline.py              # result 15
 python3 annotation/compare_annotations.py             # agreement of the re-annotation of 56 PRs
 python3 baselines/baseline_features.py
 python3 baselines/baseline_eval.py                    # feature-based baselines

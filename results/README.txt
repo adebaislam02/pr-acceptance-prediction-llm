@@ -26,6 +26,7 @@ FILES
   15_keyword_baseline_vs_models.csv    keyword baseline against each model with comments (Run B), McNemar test, p_holm = corrected p.
                                        The baseline predicts "not merged" when the comments contain closing language
                                        (such as duplicate, superseded, closing this) and "merged" otherwise.
+                                       Made by evaluation/7_keyword_baseline.py. An anonymous reviewer suggested the rule and word list.
                                        All 300 pairs: accuracy 0.780, macro-F1 0.683, recall 0.971 merged and 0.362 not merged.
   results_table_perflag_kappa.csv      agreement of the second annotation (61 PRs)
   ../predictions/                      36 files, one per run, model and prompt type, with the raw answers
