@@ -18,6 +18,6 @@
 | 20 flags, blind | 931 of 1,055 | 88.25% |
 | 4 discussion flags, not blind | 208 of 224 | 92.86% |
 
-The two parts are reported separately. The annotation of the four discussion flags was not blind: review comments can reveal the outcome, and the annotator consulted an AI assistant that had access to the dataset labels.
+The two parts are reported separately. The four discussion flags were annotated from the discussion alone, without earlier labels. They are not blind to the outcome, because comments can state it.
 
 Row numbers are sheet rows: sheet row = index + 2.
