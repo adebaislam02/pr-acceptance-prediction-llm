@@ -25,6 +25,13 @@ Replication package for the paper *"LLMs for Pull Request Acceptance Prediction 
 - **Annotator columns:** they include label corrections made after the second annotation. Use `annotation/second_annotation_61PRs.csv`, not these columns, to compute the agreement of the second annotation.
 - **Label checks:** an AI tool was used to point out doubtful labels. The authors decided every change.
 
+## Data collection
+
+- `data_extraction.ipynb` collected the PRs, issues, comments and diffs. **Do not use its contributor acceptance rates:** they count open PRs. `data_collection/fetch_asof_stats.py` replaces that part. It counts only merged and closed PRs, up to the day each PR was opened, and it produced the `contributor_stats` column in the dataset.
+- `data_collection/rescrape_reviews.py` collected the full comments and the PR reviews.
+- `data_collection/fetch_pr_dates.py` collected the dates.
+- `data_collection/diff_splitter.py` counts code, test and documentation lines.
+
 ## Runs
 
 | Run | PR comments shown | Flags | Flags defined in the prompt | Prompt types |
