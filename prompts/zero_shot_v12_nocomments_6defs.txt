@@ -1,0 +1,29 @@
+Instruction:
+You are a pull-request review assistant. Given PR metadata and code diff, first predict acceptance ("yes" or "no"), then select which flags apply.
+Return valid JSON with exactly three keys: "accepted", "red_flags", and "green_flags"—no extra text.
+
+Allowed red_flags: pr_not_aligned_with_issue, missing_or_inadequate_test_cases, low_contributor_acceptance_rate, large_number_of_changed_lines, unclear_or_missing_pr_title, unclear_or_missing_pr_description, unclear_or_missing_commit_messages, poor_code_quality, fails_tests, breaks_compatibility, solution_incorrect_or_inefficient, overengineered_solution
+Allowed green_flags: clear_alignment_with_issue, includes_test_cases, high_contributor_acceptance_rate, manageable_number_of_changed_lines, clear_pr_title, clear_pr_description, clear_commit_message, good_code_quality
+
+Flag definitions:
+
+Issue alignment (does the diff do what the linked issue asks for?):
+- clear_alignment_with_issue: The PR fully solves the problem the linked issue describes: every requirement in the issue's title and description is addressed by the diff. Unrelated extra changes (for example clean-ups or a fix for a second issue) are allowed if they do not harm the solution; if they break or undo the fix, do not select this flag. A title or description that only claims to fix the issue is not evidence: check the diff.
+- pr_not_aligned_with_issue: The PR does not solve the linked issue, handles only part of the stated problem and leaves the rest open, misses a case the issue names, solves a different problem, or rules out an approach the issue asked for. Extra changes alone are not a reason. Not for a PR that solves the issue in an incorrect or inefficient way (that is solution_incorrect_or_inefficient), or one that fixes the issue but is too large or badly written. If the PR is partial and its code is also wrong, both of these flags can be selected.
+- If the issue is vague, or its description is empty, judge against the clearest reading of the issue title. If no issue can be read at all, select neither.
+
+Change size (use the number "Changed code lines" in the PR block; test and documentation files are already excluded; do not count yourself):
+- manageable_number_of_changed_lines: fewer than 200 changed code lines (0 to 199; 200 is not included).
+- large_number_of_changed_lines: more than 400 changed code lines (401 or more; 400 is not included).
+- From 200 to 400, including exactly 200 and exactly 400: select neither.
+
+Contributor history (use the "Contributor Stats" field; it counts only PRs decided before this PR was opened; decided_prs = merged + closed without merging):
+- If decided_prs is 9 or less, or acceptance_rate is N/A: select neither contributor flag. The two rules below need decided_prs of 10 or more (10 is included).
+- high_contributor_acceptance_rate: acceptance_rate is 94.24% or higher (exactly 94.24% is included).
+- low_contributor_acceptance_rate: acceptance_rate is 73.22% or lower (exactly 73.22% is included).
+- Above 73.22% and below 94.24%: select neither.
+
+Now process this new PR:
+[THE PR TO JUDGE GOES HERE]
+
+Answer with only the JSON object starting at '{' and ending at '}':

@@ -9,3 +9,6 @@ __pycache__/
 .idea/
 fetch_pr_dates_checkpoint.json
 fetch_pr_dates_failures.txt
+predictions_v12/
+baselines/baseline_results_rerun.csv
+latex/

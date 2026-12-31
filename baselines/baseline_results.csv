@@ -1,0 +1,10 @@
+regime,model,acc,ci,P_yes,R_yes,F1_yes,P_no,R_no,F1_no,macroF1,AUC
+leak-free (creation-time),Majority,0.687,"[0.63,0.74]",0.69,1.0,0.81,0.0,0.0,0.0,0.407,-
+leak-free (creation-time),LogReg,0.693,"[0.64,0.74]",0.71,0.94,0.81,0.54,0.15,0.23,0.521,0.577
+leak-free (creation-time),RandomForest,0.677,"[0.62,0.73]",0.71,0.89,0.79,0.46,0.2,0.28,0.536,0.614
+leak-free (creation-time),XGBoost,0.633,"[0.58,0.69]",0.7,0.81,0.75,0.38,0.26,0.3,0.527,0.575
+full (+comment features),Majority,0.687,"[0.63,0.74]",0.69,1.0,0.81,0.0,0.0,0.0,0.407,-
+full (+comment features),LogReg,0.68,"[0.63,0.73]",0.71,0.91,0.8,0.47,0.18,0.26,0.529,0.606
+full (+comment features),RandomForest,0.69,"[0.64,0.74]",0.71,0.91,0.8,0.51,0.2,0.29,0.546,0.628
+full (+comment features),XGBoost,0.68,"[0.63,0.73]",0.73,0.84,0.78,0.48,0.33,0.39,0.588,0.622
+leak-free (creation-time),XGBoost + deep (RoBERTa+CodeBERT),0.69,"[0.64,0.74]",,,0.8,,,0.35,0.573,0.674

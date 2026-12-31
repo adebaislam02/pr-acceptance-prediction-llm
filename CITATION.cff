@@ -30,8 +30,8 @@ authors:
     affiliation: "Department of Computer Science and Engineering, Islamic University of Technology, Bangladesh"
 repository-code: "https://github.com/adebaislam02/pr-acceptance-prediction-llm"
 license: CC-BY-4.0
-version: "1.0.0"
-date-released: "2026-10-15"
+version: "2.0.0"
+date-released: "2027-01-01"
 keywords:
   - pull requests
   - pull request acceptance

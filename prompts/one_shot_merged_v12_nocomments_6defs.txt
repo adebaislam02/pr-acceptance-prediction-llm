@@ -1,0 +1,309 @@
+Instruction:
+You are a pull-request review assistant. Given PR metadata and code diff, first predict acceptance ("yes" or "no"), then select which flags apply.
+Return valid JSON with exactly three keys: "accepted", "red_flags", and "green_flags"—no extra text.
+
+Allowed red_flags: pr_not_aligned_with_issue, missing_or_inadequate_test_cases, low_contributor_acceptance_rate, large_number_of_changed_lines, unclear_or_missing_pr_title, unclear_or_missing_pr_description, unclear_or_missing_commit_messages, poor_code_quality, fails_tests, breaks_compatibility, solution_incorrect_or_inefficient, overengineered_solution
+Allowed green_flags: clear_alignment_with_issue, includes_test_cases, high_contributor_acceptance_rate, manageable_number_of_changed_lines, clear_pr_title, clear_pr_description, clear_commit_message, good_code_quality
+
+Flag definitions:
+
+Issue alignment (does the diff do what the linked issue asks for?):
+- clear_alignment_with_issue: The PR fully solves the problem the linked issue describes: every requirement in the issue's title and description is addressed by the diff. Unrelated extra changes (for example clean-ups or a fix for a second issue) are allowed if they do not harm the solution; if they break or undo the fix, do not select this flag. A title or description that only claims to fix the issue is not evidence: check the diff.
+- pr_not_aligned_with_issue: The PR does not solve the linked issue, handles only part of the stated problem and leaves the rest open, misses a case the issue names, solves a different problem, or rules out an approach the issue asked for. Extra changes alone are not a reason. Not for a PR that solves the issue in an incorrect or inefficient way (that is solution_incorrect_or_inefficient), or one that fixes the issue but is too large or badly written. If the PR is partial and its code is also wrong, both of these flags can be selected.
+- If the issue is vague, or its description is empty, judge against the clearest reading of the issue title. If no issue can be read at all, select neither.
+
+Change size (use the number "Changed code lines" in the PR block; test and documentation files are already excluded; do not count yourself):
+- manageable_number_of_changed_lines: fewer than 200 changed code lines (0 to 199; 200 is not included).
+- large_number_of_changed_lines: more than 400 changed code lines (401 or more; 400 is not included).
+- From 200 to 400, including exactly 200 and exactly 400: select neither.
+
+Contributor history (use the "Contributor Stats" field; it counts only PRs decided before this PR was opened; decided_prs = merged + closed without merging):
+- If decided_prs is 9 or less, or acceptance_rate is N/A: select neither contributor flag. The two rules below need decided_prs of 10 or more (10 is included).
+- high_contributor_acceptance_rate: acceptance_rate is 94.24% or higher (exactly 94.24% is included).
+- low_contributor_acceptance_rate: acceptance_rate is 73.22% or lower (exactly 73.22% is included).
+- Above 73.22% and below 94.24%: select neither.
+
+Here is a worked example. Copy this structure exactly:
+
+Example Input:
+PR Title: Fix counter caches to work for models with composite primary keys
+Description: Fixes #50968.
+Commit Messages:
+["Fix counter caches to work for models with composite primary keys"]
+
+Code Diff:
+diff --git a/activerecord/lib/active_record/counter_cache.rb b/activerecord/lib/active_record/counter_cache.rb
+index 0220788fb317c..139e103df6dd0 100644
+--- a/activerecord/lib/active_record/counter_cache.rb
++++ b/activerecord/lib/active_record/counter_cache.rb
+@@ -66,7 +66,7 @@ def reset_counters(id, *counters, touch: nil)
+           updates.merge!(touch_updates)
+         end
+ 
+-        unscoped.where(primary_key => object.id).update_all(updates) if updates.any?
++        unscoped.where(primary_key => [object.id]).update_all(updates) if updates.any?
+ 
+         true
+       end
+@@ -113,6 +113,7 @@ def reset_counters(id, *counters, touch: nil)
+       #   #    `updated_at` = '2016-10-13T09:59:23-05:00'
+       #   #  WHERE id IN (10, 15)
+       def update_counters(id, counters)
++        id = [id] if composite_primary_key? && id.is_a?(Array) && !id[0].is_a?(Array)
+         unscoped.where!(primary_key => id).update_counters(counters)
+       end
+ 
+@@ -212,8 +213,8 @@ def destroy_row
+         if affected_rows > 0
+           counter_cached_association_names.each do |association_name|
+             association = association(association_name)
+-            foreign_key = association.reflection.foreign_key.to_sym
+-            unless destroyed_by_association && destroyed_by_association.foreign_key.to_sym == foreign_key
++
++            unless destroyed_by_association && _foreign_keys_equal?(destroyed_by_association.foreign_key, association.reflection.foreign_key)
+               association.decrement_counters
+             end
+           end
+@@ -221,5 +222,9 @@ def destroy_row
+ 
+         affected_rows
+       end
++
++      def _foreign_keys_equal?(fkey1, fkey2)
++        fkey1 == fkey2 || Array(fkey1).map(&:to_sym) == Array(fkey2).map(&:to_sym)
++      end
+   end
+ end
+diff --git a/activerecord/test/cases/counter_cache_test.rb b/activerecord/test/cases/counter_cache_test.rb
+index 962a9415d58de..f73fe8c556eea 100644
+--- a/activerecord/test/cases/counter_cache_test.rb
++++ b/activerecord/test/cases/counter_cache_test.rb
+@@ -17,10 +17,12 @@
+ require "models/subscriber"
+ require "models/subscription"
+ require "models/book"
++require "models/cpk"
+ require "active_support/core_ext/enumerable"
+ 
+ class CounterCacheTest < ActiveRecord::TestCase
+-  fixtures :topics, :categories, :categorizations, :cars, :dogs, :dog_lovers, :people, :friendships, :subscribers, :subscriptions, :books
++  fixtures :topics, :categories, :categorizations, :cars, :dogs, :dog_lovers, :people, :friendships, :subscribers, :subscriptions, :books,
++    :cpk_orders, :cpk_books
+ 
+   class ::SpecialTopic < ::Topic
+     has_many :special_replies, foreign_key: "parent_id"
+@@ -42,11 +44,25 @@ class ::SpecialReply < ::Reply
+   end
+ 
+   test "increment counter by specific amount" do
+-    assert_difference "@topic.reload.replies_count", +2 do
++    assert_difference -> { @topic.reload.replies_count }, +2 do
+       Topic.increment_counter(:replies_count, @topic.id, by: 2)
+     end
+   end
+ 
++  test "increment counter for cpk model" do
++    order = Cpk::Order.first
++    assert_difference -> { order.reload.books_count } do
++      Cpk::Order.increment_counter(:books_count, order.id)
++    end
++  end
++
++  test "increment counter for multiple cpk model records" do
++    order1, order2 = Cpk::Order.first(2)
++    assert_difference [-> { order1.reload.books_count }, -> { order2.reload.books_count }] do
++      Cpk::Order.increment_counter(:books_count, [order1.id, order2.id])
++    end
++  end
++
+   test "decrement counter" do
+     assert_difference "@topic.reload.replies_count", -1 do
+       Topic.decrement_counter(:replies_count, @topic.id)
+@@ -59,6 +75,13 @@ class ::SpecialReply < ::Reply
+     end
+   end
+ 
++  test "decrement counter for cpk model" do
++    order = Cpk::Order.first
++    assert_difference -> { order.reload.books_count }, -1 do
++      Cpk::Order.decrement_counter(:books_count, order.id)
++    end
++  end
++
+   test "reset counters" do
+     # throw the count off by 1
+     Topic.increment_counter(:replies_count, @topic.id)
+@@ -148,6 +171,17 @@ class ::SpecialReply < ::Reply
+     end
+   end
+ 
++  test "reset counters for cpk model" do
++    order = Cpk::Order.first
++    # throw the count off by 1
++    Cpk::Order.increment_counter(:books_count, order.id)
++
++    # check that it gets reset
++    assert_difference -> { order.reload.books_count }, -1 do
++      Cpk::Order.reset_counters(order.id, :books)
++    end
++  end
++
+   test "update counter with initial null value" do
+     category = categories(:general)
+     assert_equal 2, category.categorizations.count
+@@ -177,6 +211,13 @@ class ::SpecialReply < ::Reply
+     end
+   end
+ 
++  test "update counter for decrement for cpk model" do
++    order = Cpk::Order.first
++    assert_difference -> { order.reload.books_count }, -3 do
++      Cpk::Order.update_counters(order.id, books_count: -3)
++    end
++  end
++
+   test "update other counters on parent destroy" do
+     david, joanna = dog_lovers(:david, :joanna)
+     _ = joanna # squelch a warning
+diff --git a/activerecord/test/models/cpk/book.rb b/activerecord/test/models/cpk/book.rb
+index 11e322aff6661..f882f9b55e968 100644
+--- a/activerecord/test/models/cpk/book.rb
++++ b/activerecord/test/models/cpk/book.rb
+@@ -5,7 +5,7 @@ class Book < ActiveRecord::Base
+     attr_accessor :fail_destroy
+ 
+     self.table_name = :cpk_books
+-    belongs_to :order, autosave: true, query_constraints: [:shop_id, :order_id]
++    belongs_to :order, autosave: true, query_constraints: [:shop_id, :order_id], counter_cache: true
+     belongs_to :author, class_name: "Cpk::Author"
+ 
+     has_many :chapters, query_constraints: [:author_id, :book_id]
+diff --git a/activerecord/test/schema/schema.rb b/activerecord/test/schema/schema.rb
+index 3236fbb238d96..7d9c2f831f032 100644
+--- a/activerecord/test/schema/schema.rb
++++ b/activerecord/test/schema/schema.rb
+@@ -285,6 +285,7 @@
+   create_table :cpk_orders, force: true do |t|
+     t.integer :shop_id
+     t.string :status
++    t.integer :books_count, default: 0
+   end
+ 
+   create_table :cpk_order_tags, primary_key: [:order_id, :tag_id], force: true do |t|
+
+Changed code lines: 11
+Changed test lines: 48
+Contributor Stats: {"contributor": "fatkodima", "decided_prs": 852, "merged_prs": 752, "acceptance_rate": "88.26%", "as_of": "2024-02-06T13:35:09Z"}
+Issue Title: counter_cache doesn't work with composite PKs
+Issue Description: ### Steps to reproduce
+<!-- (Guidelines for creating a bug report are [available
+here](https://edgeguides.rubyonrails.org/contributing_to_ruby_on_rails.html#creating-a-bug-report)) -->
+
+<!-- Paste your executable test case created from one of the scripts found [here](https://edgeguides.rubyonrails.org/contributing_to_ruby_on_rails.html#create-an-executable-test-case) below: -->
+```ruby
+# frozen_string_literal: true
+
+require "bundler/inline"
+
+gemfile(true) do
+  source "https://rubygems.org"
+
+  git_source(:github) { |repo| "https://github.com/#{repo}.git" }
+
+  gem "rails", github: "rails/rails", branch: "main"
+  gem "sqlite3"
+end
+
+require "active_record"
+require "minitest/autorun"
+require "logger"
+
+# This connection will do for database-independent bug reports.
+ActiveRecord::Base.establish_connection(adapter: "sqlite3", database: ":memory:")
+ActiveRecord::Base.logger = Logger.new(STDOUT)
+
+ActiveRecord::Schema.define do
+  create_table :test_background_check_requests, force: true do |t|
+    t.integer :candidate_id
+    t.integer :account_id
+    t.string :name
+  end
+
+  create_table :test_candidates, force: true, primary_key: %i[candidate_id account_id] do |t|
+    t.integer :candidate_id
+    t.integer :account_id
+    t.integer :test_background_check_requests_count
+    t.string :name
+  end
+end
+
+class TestCandidate < ActiveRecord::Base
+  self.primary_key = %i[candidate_id account_id]
+  has_many :test_background_check_requests, query_constraints: [:candidate_id, :account_id], inverse_of: :test_candidate
+end
+
+class TestBackgroundCheckRequest < ActiveRecord::Base
+  belongs_to :test_candidate, counter_cache: true, query_constraints: [:candidate_id, :account_id]
+end
+
+class BugTest < Minitest::Test
+  def test_association_stuff
+    test_candidate = TestCandidate.create!(candidate_id: 1, account_id: 1, name: "Foo Barson")
+    test_candidate.test_background_check_requests.create!(candidate_id: 1, account_id: 1, name: "Background check request 1")
+
+    assert_equal 1, TestBackgroundCheckRequest.count
+    assert_equal 1, test_candidate.reload.test_background_check_requests_count
+  end
+end
+```
+
+### Expected behavior
+It is expected that the creation of the `TestBackgroundCheckRequest` will succeed, and that the associated `TestCandidate` would have a `test_background_check_request_count` of `1`.
+
+### Actual behavior
+
+The creation of the `TestBackgroundCheckRequest` fails with the following exception:
+
+```
+3.2.2 :057 > candidate.test_background_check_requests.create!(candidate_id: 1, account_id: 1, name: "Background check request 1")
+D, [2024-02-05T15:23:08.589637 #90419] DEBUG -- :   TRANSACTION (0.0ms)  begin transaction
+D, [2024-02-05T15:23:08.589781 #90419] DEBUG -- :   TestBackgroundCheckRequest Create (0.2ms)  INSERT INTO "test_background_check_requests" ("candidate_id", "account_id", "name") VALUES (?, ?, ?) RETURNING "id"  [["candidate_id", 1], ["account_id", 1], ["name", "Background check request 1"]]
+D, [2024-02-05T15:23:08.589958 #90419] DEBUG -- :   TRANSACTION (0.0ms)  rollback transaction
+/Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/predicate_builder.rb:82:in `block (2 levels) in expand_from_hash': Expected corresponding value for ["candidate_id", "account_id"] to be an Array (ArgumentError)
+
+              raise ArgumentError, "Expected corresponding value for #{key} to be an Array" unless ids_set.is_a?(Array)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/predicate_builder.rb:81:in `map'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/predicate_builder.rb:81:in `block in expand_from_hash'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/predicate_builder.rb:79:in `each'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/predicate_builder.rb:79:in `flat_map'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/predicate_builder.rb:79:in `expand_from_hash'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/predicate_builder.rb:25:in `build_from_hash'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/query_methods.rb:1530:in `build_where_clause'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/query_methods.rb:943:in `where!'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/counter_cache.rb:116:in `update_counters'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/locking/optimistic.rb:182:in `update_counters'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/persistence.rb:976:in `increment!'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/locking/optimistic.rb:64:in `increment!'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/callbacks.rb:436:in `increment!'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/associations/belongs_to_association.rb:106:in `update_counters'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/associations/belongs_to_association.rb:58:in `increment_counters'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/counter_cache.rb:203:in `block in _create_record'
+	... 44 levels...
+3.2.2 :058 > 
+```
+
+### System configuration
+**Rails version**:
+7.1.3
+**Ruby version**:
+3.2.2
+
+Example Output:
+{"accepted": "yes", "red_flags": ["unclear_or_missing_pr_description"], "green_flags": ["clear_alignment_with_issue", "includes_test_cases", "manageable_number_of_changed_lines", "clear_pr_title", "clear_commit_message"]}
+---
+
+Now process this new PR:
+[THE PR TO JUDGE GOES HERE]
+
+Answer with only the JSON object starting at '{' and ending at '}':

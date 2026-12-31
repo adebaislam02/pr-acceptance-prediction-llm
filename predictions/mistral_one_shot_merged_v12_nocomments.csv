@@ -1,0 +1,2354 @@
+index,sheet_row,pr_url,accepted,red_flags,green_flags,status,error,model,provider,date_utc,temperature,max_tokens,finish_reason,prompt_tokens,cached_tokens,completion_tokens,reasoning_tokens,cost,prompt_sha,raw
+0,2,https://github.com/rails/rails/pull/45067,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:22+00:00,0,2048,stop,9790,0,66,0,0.00059796,278f92935e45ddca,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+1,3,https://github.com/rails/rails/pull/50733,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:24+00:00,0,2048,stop,8971,0,69,0,0.0005493,2804bab6c958a070,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+2,4,https://github.com/rails/rails/pull/45692,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:24+00:00,0,2048,stop,8077,0,58,0,0.0004939,f152bd25ec68caad,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+3,5,https://github.com/rails/rails/pull/40765,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:24+00:00,0,2048,stop,8537,0,78,0,0.0005247,0d53619fa65cec6e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+4,6,https://github.com/rails/rails/pull/36664,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:24+00:00,0,2048,stop,10422,0,78,0,0.0006378,87a1a3cd295be48f,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+5,7,https://github.com/rails/rails/pull/13121,yes,"['unclear_or_missing_pr_description', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:24+00:00,0,2048,stop,7450,0,69,0,0.00045804,79aec3039a2d906e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+6,8,https://github.com/rails/rails/pull/54713,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:24+00:00,0,2048,stop,8568,0,69,0,0.00052512,8645bdf85509bb0b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+8,10,https://github.com/rails/rails/pull/31571,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:24+00:00,0,2048,stop,10946,0,69,0,0.0006678,b246140f8aa0ba17,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+9,11,https://github.com/rails/rails/pull/50261,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:24+00:00,0,2048,stop,9556,0,69,0,0.0005844,c46b7bd5c6400882,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+10,12,https://github.com/rails/rails/pull/19169,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:26+00:00,0,2048,stop,7271,0,66,0,0.00044682,fa7d877193af129d,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+11,13,https://github.com/rails/rails/pull/48200,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:27+00:00,0,2048,stop,12358,0,69,0,0.00075252,71e4b0d6b3b5f0f8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+12,14,https://github.com/rails/rails/pull/48085,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:27+00:00,0,2048,stop,8229,0,58,0,0.00050302,62893112e48ec0b3,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+13,15,https://github.com/rails/rails/pull/18298,no,"['pr_not_aligned_with_issue', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['includes_test_cases', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:27+00:00,0,2048,stop,7813,0,68,0,0.00047966,dc9c5463bf3a3c5e,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""includes_test_cases"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+14,16,https://github.com/rails/rails/pull/17820,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:27+00:00,0,2048,stop,10303,0,77,0,0.0006305,515ebb16562742fe,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+15,17,https://github.com/rails/rails/pull/46279,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:27+00:00,0,2048,stop,9728,0,69,0,0.00059472,3a9e41901eff879b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+16,18,https://github.com/rails/rails/pull/37834,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:28+00:00,0,2048,stop,8674,0,66,0,0.000531,b3d74ca5f360ab36,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+17,19,https://github.com/rails/rails/pull/41592,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:28+00:00,0,2048,stop,8016,0,67,0,0.00049168,74fc3f254af7ee60,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+18,20,https://github.com/rails/rails/pull/50284,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:29+00:00,0,2048,stop,9842,0,63,0,0.0006006,eb186471913f63ed,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+19,21,https://github.com/rails/rails/pull/23512,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:29+00:00,0,2048,stop,8248,0,64,0,0.00050512,bf35f1c5e0fa6318,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+20,22,https://github.com/rails/rails/pull/49677,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:30+00:00,0,2048,stop,7890,0,78,0,0.00048588,281df5c65d44bb2e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+21,23,https://github.com/rails/rails/pull/44009,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:31+00:00,0,2048,stop,8319,0,49,0,0.00050698,7cfafb7f5ae91aaf,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+22,24,https://github.com/rails/rails/pull/52313,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:31+00:00,0,2048,stop,8518,0,77,0,0.0005234,eb076d4206c3e099,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+23,25,https://github.com/rails/rails/pull/52670,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:31+00:00,0,2048,stop,19053,0,82,0,0.0011563,9f2f6c6b8db685bb,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+24,26,https://github.com/rails/rails/pull/13660,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:31+00:00,0,2048,stop,7750,0,69,0,0.00047604,6535d2c5b50220f4,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+25,27,https://github.com/rails/rails/pull/52849,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'clear_pr_description']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:31+00:00,0,2048,stop,12058,0,71,0,0.00073484,ff709f9f0545ab1a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""clear_pr_description""]
+}
+```"
+26,28,https://github.com/rails/rails/pull/45353,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:33+00:00,0,2048,stop,13157,0,89,0,0.00080366,67f845f4009b97b7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+27,29,https://github.com/rails/rails/pull/18797,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:33+00:00,0,2048,stop,8214,0,66,0,0.0005034,f966a1f20b59dff8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+28,30,https://github.com/rails/rails/pull/43464,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:34+00:00,0,2048,stop,7489,0,52,0,0.00045766,a96cf5a4bb1c649b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+29,31,https://github.com/rails/rails/pull/14882,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:34+00:00,0,2048,stop,9845,0,63,0,0.00060078,317c4063b4da6fef,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+30,32,https://github.com/rails/rails/pull/52824,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'clear_pr_description']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:34+00:00,0,2048,stop,11808,0,63,0,0.00071856,cb3d9807f21cd916,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""clear_pr_description""]
+}
+```"
+31,33,https://github.com/rails/rails/pull/31806,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:34+00:00,0,2048,stop,9318,0,58,0,0.00056836,579dd7e5396d12fa,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+32,34,https://github.com/rails/rails/pull/51026,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:35+00:00,0,2048,stop,7683,0,66,0,0.00047154,5785bd7ad2a2cff2,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+33,35,https://github.com/rails/rails/pull/44626,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:36+00:00,0,2048,stop,8832,0,66,0,0.00054048,5d619272ddee72a5,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+34,36,https://github.com/rails/rails/pull/45522,yes,[],"['clear_alignment_with_issue', 'clear_pr_description', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:36+00:00,0,2048,stop,8037,0,49,0,0.00049006,81a9472b3c74489c,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_description"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+35,37,https://github.com/rails/rails/pull/53006,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:37+00:00,0,2048,stop,8447,0,66,0,0.00051738,326170f2a238f8d8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+36,38,https://github.com/rails/rails/pull/41642,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:37+00:00,0,2048,stop,7873,0,63,0,0.00048246,b05690a2f194db82,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+37,39,https://github.com/rails/rails/pull/42166,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:37+00:00,0,2048,stop,8476,0,63,0,0.00051864,427755c530eb359b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+38,40,https://github.com/rails/rails/pull/28046,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:37+00:00,0,2048,stop,9622,0,78,0,0.0005898,0e430c22465ca98b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+39,41,https://github.com/rails/rails/pull/18799,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:38+00:00,0,2048,stop,7803,0,66,0,0.00047874,aa0483090d9d3d95,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+40,42,https://github.com/rails/rails/pull/44349,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:38+00:00,0,2048,stop,11230,0,63,0,0.00068388,e9e97c4288698889,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+41,43,https://github.com/rails/rails/pull/44993,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:38+00:00,0,2048,stop,8779,0,58,0,0.00053602,a46d391e722cc069,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+42,44,https://github.com/huggingface/transformers/pull/7018,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'poor_code_quality']",['manageable_number_of_changed_lines'],ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:40+00:00,0,2048,stop,8845,0,66,0,0.00054126,03432220abc07a4f,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages"", ""poor_code_quality""],
+  ""green_flags"": [""manageable_number_of_changed_lines""]
+}
+```"
+43,45,https://github.com/huggingface/transformers/pull/12953,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:40+00:00,0,2048,stop,8162,0,61,0,0.00049948,817d363ecdc2eec0,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+44,46,https://github.com/huggingface/transformers/pull/9532,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:40+00:00,0,2048,stop,8715,0,54,0,0.00053154,c09b7c8c16b4d0aa,"```json
+{""accepted"": ""yes"", ""red_flags"": [""unclear_or_missing_pr_description""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]}
+```"
+45,47,https://github.com/huggingface/transformers/pull/13888,yes,"['unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:40+00:00,0,2048,stop,7608,0,66,0,0.00046704,1f8152d6bb79be68,"```json
+{""accepted"": ""yes"", ""red_flags"": [""unclear_or_missing_pr_description"", ""missing_or_inadequate_test_cases""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}
+```"
+46,48,https://github.com/huggingface/transformers/pull/11569,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:40+00:00,0,2048,stop,12586,0,61,0,0.00076492,4bfd668e6c7550a8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+47,49,https://github.com/huggingface/transformers/pull/15482,no,"['unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:40+00:00,0,2048,stop,10109,0,83,0,0.00061982,baed6add1bf7f311,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate""]
+}
+```"
+48,50,https://github.com/huggingface/transformers/pull/18069,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:41+00:00,0,2048,stop,10103,0,57,0,0.0006153,7ce4388d3c0e724d,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+49,51,https://github.com/huggingface/transformers/pull/23409,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'missing_or_inadequate_test_cases']","['manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:41+00:00,0,2048,stop,10023,0,84,0,0.00061482,97b7de5c984dd07c,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate"", ""clear_pr_title""]
+}
+```"
+50,52,https://github.com/huggingface/transformers/pull/5792,no,"['unclear_or_missing_pr_description', 'large_number_of_changed_lines', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'includes_test_cases', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:42+00:00,0,2048,stop,14443,0,74,0,0.00087842,907ec983646da056,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""large_number_of_changed_lines"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+51,53,https://github.com/huggingface/transformers/pull/2192,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:42+00:00,0,2048,stop,8611,0,79,0,0.0005293,861f54bcdbf928e9,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+52,54,https://github.com/huggingface/transformers/pull/11524,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:43+00:00,0,2048,stop,7668,0,50,0,0.00046808,28d7378ecc7c2d85,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+53,55,https://github.com/huggingface/transformers/pull/11994,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:43+00:00,0,2048,stop,12451,0,72,0,0.00075858,b1bc1324186b2fb7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}
+```"
+54,56,https://github.com/huggingface/transformers/pull/17324,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:43+00:00,0,2048,stop,11117,0,63,0,0.0006771,21da10502755ab0e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+55,57,https://github.com/huggingface/transformers/pull/3100,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:44+00:00,0,2048,stop,7996,0,84,0,0.0004932,a64c0049d64a5c72,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+56,58,https://github.com/huggingface/transformers/pull/5558,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:44+00:00,0,2048,stop,9127,0,75,0,0.00055962,9a88ce4db413cd14,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines""]
+}
+```"
+57,59,https://github.com/huggingface/transformers/pull/12514,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:45+00:00,0,2048,stop,19292,0,66,0,0.00116808,2b82fedf707f46d9,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+58,60,https://github.com/huggingface/transformers/pull/24785,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:46+00:00,0,2048,stop,9825,0,66,0,0.00060006,0769e20243c49a51,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+59,61,https://github.com/huggingface/transformers/pull/19464,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:46+00:00,0,2048,stop,7932,0,56,0,0.00048488,7b8b681b108136c8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate"", ""clear_commit_message""]
+}
+```"
+60,62,https://github.com/huggingface/transformers/pull/6098,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:46+00:00,0,2048,stop,8671,0,58,0,0.00052954,bb770774406a67a1,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+61,63,https://github.com/huggingface/transformers/pull/26771,no,"['unclear_or_missing_pr_description', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:46+00:00,0,2048,stop,9007,0,69,0,0.00055146,123ff6329dafee28,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+62,64,https://github.com/huggingface/transformers/pull/9978,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:46+00:00,0,2048,stop,8003,0,75,0,0.00049218,fdff9394329fee4b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+63,65,https://github.com/huggingface/transformers/pull/23999,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:47+00:00,0,2048,stop,8483,0,78,0,0.00052146,259f5f43c1ff8667,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+64,66,https://github.com/huggingface/transformers/pull/23156,no,"['large_number_of_changed_lines', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:47+00:00,0,2048,stop,14901,0,69,0,0.0009051,e6d3d85ff98cf9e8,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""large_number_of_changed_lines"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+65,67,https://github.com/huggingface/transformers/pull/24324,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:48+00:00,0,2048,stop,8243,0,71,0,0.00050594,3a480dc0d76d6461,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+66,68,https://github.com/huggingface/transformers/pull/6847,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:49+00:00,0,2048,stop,7396,0,66,0,0.00045432,e8ade924e1b343cb,"```json
+{""accepted"": ""yes"", ""red_flags"": [""missing_or_inadequate_test_cases""], ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}
+```"
+67,69,https://github.com/huggingface/transformers/pull/9673,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:49+00:00,0,2048,stop,8729,0,69,0,0.00053478,33f6ec39bc472b39,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+68,70,https://github.com/huggingface/transformers/pull/17614,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:50+00:00,0,2048,stop,9411,0,79,0,0.0005773,3315e1d2dcbd266c,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+69,71,https://github.com/huggingface/transformers/pull/29446,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:50+00:00,0,2048,stop,9761,0,66,0,0.00059622,138301ccbf91c292,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+70,72,https://github.com/huggingface/transformers/pull/7872,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:50+00:00,0,2048,stop,10645,0,69,0,0.00064974,94fad21c5a311a99,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+71,73,https://github.com/huggingface/transformers/pull/21772,no,"['unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:50+00:00,0,2048,stop,10335,0,83,0,0.00063338,df6ec14fe3bb22a1,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate""]
+}
+```"
+72,74,https://github.com/huggingface/transformers/pull/9988,yes,"['low_contributor_acceptance_rate', 'large_number_of_changed_lines']","['clear_alignment_with_issue', 'includes_test_cases', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:51+00:00,0,2048,stop,16616,0,76,0,0.00100912,adf3044be9842438,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""large_number_of_changed_lines""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+73,75,https://github.com/huggingface/transformers/pull/13824,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:51+00:00,0,2048,stop,10233,0,60,0,0.00062358,510ac9e02e90578d,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+74,76,https://github.com/huggingface/transformers/pull/20282,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:51+00:00,0,2048,stop,8013,0,77,0,0.0004931,8a5a16ea7d4bc253,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+75,77,https://github.com/huggingface/transformers/pull/7947,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:53+00:00,0,2048,stop,8946,0,60,0,0.00054636,5f25e4abdc40184f,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+76,78,https://github.com/huggingface/transformers/pull/598,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:53+00:00,0,2048,stop,8562,0,55,0,0.00052252,e12ad9e3b5993b58,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+77,79,https://github.com/huggingface/transformers/pull/8016,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:53+00:00,0,2048,stop,9680,0,72,0,0.00059232,a6e03833f3487ddf,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+78,80,https://github.com/huggingface/transformers/pull/2955,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:53+00:00,0,2048,stop,8050,0,64,0,0.00049324,5b8d1d65c66d0f07,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate"", ""clear_commit_message""]
+}
+```"
+79,81,https://github.com/huggingface/transformers/pull/26789,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:54+00:00,0,2048,stop,7979,0,57,0,0.00048786,2e22a4154019e985,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+80,82,https://github.com/huggingface/transformers/pull/4773,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:55+00:00,0,2048,stop,7537,0,66,0,0.00046278,5df283d8ca2743b6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+81,83,https://github.com/huggingface/transformers/pull/18419,no,"['unclear_or_missing_pr_description', 'low_contributor_acceptance_rate', 'large_number_of_changed_lines', 'unclear_or_missing_commit_messages', 'poor_code_quality']","['clear_alignment_with_issue', 'includes_test_cases', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:55+00:00,0,2048,stop,10553,0,84,0,0.00064662,5b8e605fbcc9e85a,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""low_contributor_acceptance_rate"", ""large_number_of_changed_lines"", ""unclear_or_missing_commit_messages"", ""poor_code_quality""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""clear_pr_title""]
+}
+```"
+82,84,https://github.com/huggingface/transformers/pull/5141,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'missing_or_inadequate_test_cases']",['manageable_number_of_changed_lines'],ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:55+00:00,0,2048,stop,7768,0,70,0,0.00047728,3aac40c90cccd0e0,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""manageable_number_of_changed_lines""]
+}
+```"
+83,85,https://github.com/huggingface/transformers/pull/21965,no,"['unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'missing_or_inadequate_test_cases', 'large_number_of_changed_lines']","['clear_alignment_with_issue', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:56+00:00,0,2048,stop,10347,0,73,0,0.0006325,eb9ebed722a03d51,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages"", ""missing_or_inadequate_test_cases"", ""large_number_of_changed_lines""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title""]
+}
+```"
+84,86,https://github.com/huggingface/transformers/pull/17656,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:56+00:00,0,2048,stop,9345,0,70,0,0.0005719,f40b05d65caab744,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+85,87,https://github.com/huggingface/transformers/pull/11596,yes,"['low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:56+00:00,0,2048,stop,8436,0,69,0,0.0005172,b167f8693171b303,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+86,88,https://github.com/huggingface/transformers/pull/18585,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:57+00:00,0,2048,stop,11095,0,92,0,0.00068042,24c1a55d8ef46e02,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate""]
+}
+```"
+87,89,https://github.com/huggingface/transformers/pull/26091,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:57+00:00,0,2048,stop,8173,0,63,0,0.00050046,0f4b7f8e845f618e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+88,90,https://github.com/huggingface/transformers/pull/12514,yes,"['unclear_or_missing_pr_description', 'large_number_of_changed_lines']","['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:58+00:00,0,2048,stop,12790,0,68,0,0.00077828,3a725f5bb7212f89,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""large_number_of_changed_lines""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+89,91,https://github.com/huggingface/transformers/pull/18051,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:59+00:00,0,2048,stop,9273,0,67,0,0.0005671,7ca8696c602f1d72,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+90,92,https://github.com/huggingface/transformers/pull/26685,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:59+00:00,0,2048,stop,9918,0,61,0,0.00060484,5ddfb6aaeca65af8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+91,93,https://github.com/huggingface/transformers/pull/18851,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:58:59+00:00,0,2048,stop,9820,0,72,0,0.00060072,e4ce876eed40b981,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+92,94,https://github.com/huggingface/transformers/pull/27141,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description']","['includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:00+00:00,0,2048,stop,10607,0,67,0,0.00064714,344c868f50e26eba,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+93,95,https://github.com/huggingface/transformers/pull/10920,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:01+00:00,0,2048,stop,8981,0,53,0,0.00054734,2d7f001cc4b50ae6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+94,96,https://github.com/huggingface/transformers/pull/12449,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:01+00:00,0,2048,stop,8708,0,58,0,0.00053176,65bc0a2e20eccf77,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+95,97,https://github.com/huggingface/transformers/pull/28149,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:01+00:00,0,2048,stop,7987,0,60,0,0.00048882,131ade1f0a65ad49,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+96,98,https://github.com/huggingface/transformers/pull/9584,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:02+00:00,0,2048,stop,8512,0,75,0,0.00052272,002611aab96885ae,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+97,99,https://github.com/huggingface/transformers/pull/9299,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:02+00:00,0,2048,stop,8705,0,69,0,0.00053334,3073f1ceec1a429a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+98,100,https://github.com/huggingface/transformers/pull/31082,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:03+00:00,0,2048,stop,9556,0,89,0,0.0005876,049c50ea30875127,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+99,101,https://github.com/huggingface/transformers/pull/6929,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:03+00:00,0,2048,stop,9156,0,80,0,0.00056216,30491962f618c726,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+100,102,https://github.com/huggingface/transformers/pull/13617,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_title', 'unclear_or_missing_commit_messages', 'breaks_compatibility']","['high_contributor_acceptance_rate', 'manageable_number_of_changed_lines']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:03+00:00,0,2048,stop,7989,0,84,0,0.00049278,2fe39a092f80fcda,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_title"", ""unclear_or_missing_commit_messages"", ""breaks_compatibility""],
+  ""green_flags"": [""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines""]
+}
+```"
+101,103,https://github.com/huggingface/transformers/pull/28984,no,"['unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases', 'unclear_or_missing_commit_messages', 'solution_incorrect_or_inefficient']","['manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:03+00:00,0,2048,stop,10998,0,79,0,0.00067252,9f6b9fcaafb531db,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""missing_or_inadequate_test_cases"", ""unclear_or_missing_commit_messages"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+102,104,https://github.com/huggingface/transformers/pull/7356,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:04+00:00,0,2048,stop,7919,0,61,0,0.0004849,d428623f4566b09b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+103,105,https://github.com/huggingface/transformers/pull/22564,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:04+00:00,0,2048,stop,8550,0,52,0,0.00052132,7c8505edf9876bf6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+104,106,https://github.com/huggingface/transformers/pull/5310,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'poor_code_quality']","['manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:04+00:00,0,2048,stop,7819,0,85,0,0.00048274,b54c3bfb037d745a,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages"", ""poor_code_quality""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+105,107,https://github.com/huggingface/transformers/pull/18601,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:04+00:00,0,2048,stop,8899,0,92,0,0.00054866,753c489c4dd1f5d8,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+106,108,https://github.com/huggingface/transformers/pull/17190,no,"['low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:06+00:00,0,2048,stop,9394,0,69,0,0.00057468,ba07dec1fd0525d1,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+107,109,https://github.com/huggingface/transformers/pull/27924,no,"['missing_or_inadequate_test_cases', 'large_number_of_changed_lines', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:06+00:00,0,2048,stop,14447,0,78,0,0.0008793,8e19250eb0e90611,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""large_number_of_changed_lines"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+108,110,https://github.com/huggingface/transformers/pull/26238,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:06+00:00,0,2048,stop,9412,0,82,0,0.00057784,2682758400ac80a8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+109,111,https://github.com/huggingface/transformers/pull/25308,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_title', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:06+00:00,0,2048,stop,8939,0,83,0,0.00054962,6baadfa8a34c185f,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_title"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_commit_message""]
+}
+```"
+110,112,https://github.com/huggingface/transformers/pull/18924,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:07+00:00,0,2048,stop,10196,0,64,0,0.000622,a7e578fd78fe5e99,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+111,113,https://github.com/huggingface/transformers/pull/20707,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:07+00:00,0,2048,stop,9064,0,75,0,0.00055584,9466f61ed075f3de,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate"", ""clear_commit_message""]
+}
+```"
+112,114,https://github.com/huggingface/transformers/pull/30726,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:07+00:00,0,2048,stop,8730,0,61,0,0.00053356,b6a5083726b7feab,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+113,115,https://github.com/huggingface/transformers/pull/15009,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:08+00:00,0,2048,stop,9956,0,52,0,0.00060568,d90e4398f0225d56,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+114,116,https://github.com/huggingface/transformers/pull/5740,no,"['pr_not_aligned_with_issue', 'breaks_compatibility', 'large_number_of_changed_lines', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:09+00:00,0,2048,stop,13420,0,81,0,0.00081816,5d86b3fe49cd9a0c,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""breaks_compatibility"", ""large_number_of_changed_lines"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate""]
+}
+```"
+115,117,https://github.com/eslint/eslint/pull/13451,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:09+00:00,0,2048,stop,20063,0,89,0,0.00121802,04959af9db9982d0,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+116,118,https://github.com/eslint/eslint/pull/16314,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:10+00:00,0,2048,stop,9332,0,78,0,0.0005724,e602f5e57f7a76f5,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+117,119,https://github.com/eslint/eslint/pull/14580,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:11+00:00,0,2048,stop,11001,0,69,0,0.0006711,dadcb093ef0968e4,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+118,120,https://github.com/eslint/eslint/pull/9348,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:11+00:00,0,2048,stop,11083,0,78,0,0.00067746,3b01ff4b03332c19,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+119,121,https://github.com/eslint/eslint/pull/19417,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:12+00:00,0,2048,stop,8490,0,78,0,0.00052188,03e710e669dd19ca,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+120,122,https://github.com/eslint/eslint/pull/18021,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:12+00:00,0,2048,stop,12867,0,89,0,0.00078626,4e87ed05b291d8b2,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+121,123,https://github.com/eslint/eslint/pull/344,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:12+00:00,0,2048,stop,10334,0,66,0,0.0006306,9798efd5bafcfe8a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+122,124,https://github.com/eslint/eslint/pull/12205,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:12+00:00,0,2048,stop,8784,0,78,0,0.00053952,c1c1540bffc9ecac,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+123,125,https://github.com/eslint/eslint/pull/15495,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:14+00:00,0,2048,stop,9727,0,89,0,0.00059786,93be39b4d57676f9,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+124,126,https://github.com/eslint/eslint/pull/16539,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:15+00:00,0,2048,stop,10007,0,89,0,0.00061466,3e4def1531544390,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+125,127,https://github.com/eslint/eslint/pull/17945,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:15+00:00,0,2048,stop,12402,0,89,0,0.00075836,016e967d692017dc,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+126,128,https://github.com/eslint/eslint/pull/16563,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:15+00:00,0,2048,stop,18558,0,72,0,0.001125,dde840fcc8eb86eb,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+127,129,https://github.com/eslint/eslint/pull/18419,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:15+00:00,0,2048,stop,7878,0,66,0,0.00048324,d03180622f54d416,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+128,130,https://github.com/eslint/eslint/pull/4424,yes,"['low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:16+00:00,0,2048,stop,7488,0,70,0,0.00046048,007e9276bd449faf,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+129,131,https://github.com/eslint/eslint/pull/18716,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:16+00:00,0,2048,stop,10500,0,83,0,0.00064328,c1a4818177fee033,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+130,132,https://github.com/eslint/eslint/pull/17829,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:16+00:00,0,2048,stop,7843,0,57,0,0.0004797,614c2462c1d12108,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+131,133,https://github.com/eslint/eslint/pull/8713,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:17+00:00,0,2048,stop,10572,0,89,0,0.00064856,f546199588f07eea,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+132,134,https://github.com/eslint/eslint/pull/915,no,"['low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:19+00:00,0,2048,stop,8375,0,75,0,0.0005145,8193f0e7e33bf4c5,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+133,135,https://github.com/eslint/eslint/pull/12816,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:19+00:00,0,2048,stop,10484,0,82,0,0.00064216,94297f1ba5c90b18,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+134,136,https://github.com/eslint/eslint/pull/16611,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:20+00:00,0,2048,stop,8769,0,67,0,0.00053686,12e44911eb449be7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+135,137,https://github.com/eslint/eslint/pull/10381,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:20+00:00,0,2048,stop,13499,0,69,0,0.00082098,fee969444a5f2b35,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+136,138,https://github.com/eslint/eslint/pull/11657,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:20+00:00,0,2048,stop,11421,0,66,0,0.00069582,461f1489156b1e8a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+137,139,https://github.com/eslint/eslint/pull/12987,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:20+00:00,0,2048,stop,16956,0,89,0,0.0010316,8c9bf8ea1b94fa6d,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+138,140,https://github.com/eslint/eslint/pull/19287,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:20+00:00,0,2048,stop,8250,0,49,0,0.00050284,a96edb3d08814937,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+139,141,https://github.com/eslint/eslint/pull/19300,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:22+00:00,0,2048,stop,8270,0,58,0,0.00050548,6b49c005849869f0,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+140,142,https://github.com/eslint/eslint/pull/14702,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:22+00:00,0,2048,stop,9721,0,78,0,0.00059574,2cac726764253ac1,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+141,143,https://github.com/eslint/eslint/pull/8563,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:23+00:00,0,2048,stop,8277,0,77,0,0.00050894,c5bd2b2c24a91dd7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+142,144,https://github.com/eslint/eslint/pull/19533,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:23+00:00,0,2048,stop,9438,0,66,0,0.00057684,abc88d1f813ef898,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+143,145,https://github.com/eslint/eslint/pull/14335,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:24+00:00,0,2048,stop,10284,0,63,0,0.00062712,ce68314a851fa127,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+144,146,https://github.com/eslint/eslint/pull/10571,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:24+00:00,0,2048,stop,11043,0,69,0,0.00067362,3b15aee7f72cbdf5,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+145,147,https://github.com/eslint/eslint/pull/18586,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:24+00:00,0,2048,stop,8429,0,67,0,0.00051646,efe33eab320a1db0,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+146,148,https://github.com/eslint/eslint/pull/17282,yes,"['low_contributor_acceptance_rate', 'large_number_of_changed_lines']","['clear_alignment_with_issue', 'includes_test_cases', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:25+00:00,0,2048,stop,14179,0,76,0,0.0008629,5169a37f42aee575,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""large_number_of_changed_lines""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+147,149,https://github.com/eslint/eslint/pull/17909,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:26+00:00,0,2048,stop,11750,0,89,0,0.00071924,4fee673d7932ddd2,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+148,150,https://github.com/eslint/eslint/pull/639,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:26+00:00,0,2048,stop,8961,0,58,0,0.00054694,9b4b5e01d04a499b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+149,151,https://github.com/eslint/eslint/pull/5278,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:27+00:00,0,2048,stop,17721,0,81,0,0.00107622,e2863b6c6ffd62e8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+150,152,https://github.com/eslint/eslint/pull/19402,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:27+00:00,0,2048,stop,9409,0,69,0,0.00057558,cd6cadadc3948d97,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+151,153,https://github.com/eslint/eslint/pull/19010,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'clear_pr_description']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:27+00:00,0,2048,stop,9589,0,72,0,0.00058686,8e6e3f1694a34a37,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message"",
+    ""clear_pr_description""
+  ]
+}
+```"
+152,154,https://github.com/eslint/eslint/pull/19274,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:27+00:00,0,2048,stop,7952,0,57,0,0.00048624,25d75cfd5979ddf9,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+153,155,https://github.com/eslint/eslint/pull/12935,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:28+00:00,0,2048,stop,9062,0,63,0,0.0005538,dbcca7bf0a20d931,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+154,156,https://github.com/eslint/eslint/pull/18211,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'clear_pr_description']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:28+00:00,0,2048,stop,11500,0,63,0,0.00070008,5373904b724fa41b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""clear_pr_description""]
+}
+```"
+155,157,https://github.com/eslint/eslint/pull/18812,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:29+00:00,0,2048,stop,7412,0,57,0,0.00045384,b3752bfdc664db1c,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+156,158,https://github.com/eslint/eslint/pull/4643,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:30+00:00,0,2048,stop,7482,0,66,0,0.00045948,7895a454c74dda2b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+157,159,https://github.com/eslint/eslint/pull/526,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:30+00:00,0,2048,stop,7342,0,84,0,0.00045396,8f7bd186cfa9d12f,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+158,160,https://github.com/eslint/eslint/pull/8343,yes,"['low_contributor_acceptance_rate', 'large_number_of_changed_lines']","['clear_alignment_with_issue', 'includes_test_cases', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:31+00:00,0,2048,stop,13439,0,76,0,0.0008185,23f115f3f1e5dad9,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""large_number_of_changed_lines""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+159,161,https://github.com/eslint/eslint/pull/11731,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:32+00:00,0,2048,stop,8419,0,78,0,0.00051762,09d2a1ec45038f08,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+160,162,https://github.com/eslint/eslint/pull/13056,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:32+00:00,0,2048,stop,9623,0,78,0,0.00058986,cf5e504a35647a1b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+161,163,https://github.com/eslint/eslint/pull/19236,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:32+00:00,0,2048,stop,10111,0,69,0,0.0006177,4ca4f2ceca2dc90f,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+162,164,https://github.com/eslint/eslint/pull/487,no,"['low_contributor_acceptance_rate', 'large_number_of_changed_lines', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:32+00:00,0,2048,stop,9293,0,65,0,0.00056798,23a7be9608be1f41,"```json
+{""accepted"": ""no"", ""red_flags"": [""low_contributor_acceptance_rate"", ""large_number_of_changed_lines"", ""unclear_or_missing_pr_description"", ""solution_incorrect_or_inefficient""], ""green_flags"": [""clear_pr_title"", ""clear_commit_message""]}
+```"
+163,165,https://github.com/eslint/eslint/pull/964,yes,"['low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:32+00:00,0,2048,stop,9180,0,81,0,0.00056376,7b7d45726945e41f,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+164,166,https://github.com/eslint/eslint/pull/7930,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:33+00:00,0,2048,stop,8448,0,89,0,0.00052112,d9400ad5a852f387,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+165,167,https://github.com/eslint/eslint/pull/12333,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:34+00:00,0,2048,stop,8653,0,70,0,0.00053038,75b065a7a8604321,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+166,168,https://github.com/eslint/eslint/pull/1381,no,"['low_contributor_acceptance_rate', 'large_number_of_changed_lines', 'unclear_or_missing_pr_description', 'poor_code_quality']","['clear_alignment_with_issue', 'includes_test_cases', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:34+00:00,0,2048,stop,8982,0,80,0,0.00055172,2798048265c35fed,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""large_number_of_changed_lines"", ""unclear_or_missing_pr_description"", ""poor_code_quality""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+167,169,https://github.com/mui/material-ui/pull/19648,yes,['breaks_compatibility'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:35+00:00,0,2048,stop,13807,0,67,0,0.00083914,46e86fa705cf3e7f,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""breaks_compatibility""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+168,170,https://github.com/mui/material-ui/pull/22494,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:35+00:00,0,2048,stop,8689,0,89,0,0.00053558,a038fd5b81d91e9d,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+169,171,https://github.com/mui/material-ui/pull/37463,no,"['unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:35+00:00,0,2048,stop,8263,0,70,0,0.00050698,1a2e1789d8367d05,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+170,172,https://github.com/mui/material-ui/pull/21458,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description']",['high_contributor_acceptance_rate'],ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:35+00:00,0,2048,stop,8196,0,51,0,0.00049992,a1d024a41ed52207,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""high_contributor_acceptance_rate""]
+}
+```"
+171,173,https://github.com/mui/material-ui/pull/19072,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'clear_pr_description']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:36+00:00,0,2048,stop,8416,0,63,0,0.00051504,1c19c7e835927e6a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""clear_pr_description""]
+}
+```"
+172,174,https://github.com/mui/material-ui/pull/915,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:37+00:00,0,2048,stop,7553,0,45,0,0.00046038,fa791192ea27f746,"```json
+{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]}
+```"
+173,175,https://github.com/mui/material-ui/pull/6764,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'pr_not_aligned_with_issue']","['clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:37+00:00,0,2048,stop,7621,0,80,0,0.00047006,970dbc1a521f4b25,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description"", ""pr_not_aligned_with_issue""],
+  ""green_flags"": [""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines""]
+}
+```"
+174,176,https://github.com/mui/material-ui/pull/30114,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:38+00:00,0,2048,stop,8370,0,66,0,0.00051276,a1f9256b27489c1c,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+175,177,https://github.com/mui/material-ui/pull/2476,no,"['low_contributor_acceptance_rate', 'large_number_of_changed_lines', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:38+00:00,0,2048,stop,16402,0,80,0,0.00099692,871b3b74b8fba4b7,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""low_contributor_acceptance_rate"",
+    ""large_number_of_changed_lines"",
+    ""unclear_or_missing_commit_messages""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}
+```"
+176,178,https://github.com/mui/material-ui/pull/34408,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description']",['high_contributor_acceptance_rate'],ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:38+00:00,0,2048,stop,8188,0,51,0,0.00049944,92f01bd3945f6e8f,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""high_contributor_acceptance_rate""]
+}
+```"
+177,179,https://github.com/mui/material-ui/pull/20803,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:39+00:00,0,2048,stop,7480,0,61,0,0.00045856,850fcef56d3d8787,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+178,180,https://github.com/mui/material-ui/pull/24489,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:39+00:00,0,2048,stop,16164,0,63,0,0.00097992,0556e89d99ee05e6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+179,181,https://github.com/mui/material-ui/pull/19390,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_commit_messages']","['manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:39+00:00,0,2048,stop,7578,0,75,0,0.00046668,055412571c7f66c2,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+180,182,https://github.com/mui/material-ui/pull/22300,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:40+00:00,0,2048,stop,7430,0,49,0,0.00045364,ea96a322dea97bfb,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+181,183,https://github.com/mui/material-ui/pull/15412,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:41+00:00,0,2048,stop,11403,0,52,0,0.0006925,79f4c58bd8069cd5,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+182,184,https://github.com/mui/material-ui/pull/31136,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:41+00:00,0,2048,stop,7846,0,61,0,0.00048052,79fed443c9126030,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+183,185,https://github.com/mui/material-ui/pull/28118,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:41+00:00,0,2048,stop,7499,0,61,0,0.0004597,27a4b7801c13b1ea,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+184,186,https://github.com/mui/material-ui/pull/25689,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:42+00:00,0,2048,stop,10540,0,52,0,0.00064072,4db54ad4f923d2b7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+185,187,https://github.com/mui/material-ui/pull/23263,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:42+00:00,0,2048,stop,8832,0,57,0,0.00053904,96b1bc1f5dcb7c24,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+186,188,https://github.com/mui/material-ui/pull/1279,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:44+00:00,0,2048,stop,7684,0,52,0,0.00046936,82b4a0571bd9ddd2,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+187,189,https://github.com/mui/material-ui/pull/29888,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description', 'low_contributor_acceptance_rate', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:44+00:00,0,2048,stop,8244,0,88,0,0.00050872,a919c1d76c72891a,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+188,190,https://github.com/mui/material-ui/pull/45471,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:44+00:00,0,2048,stop,8213,0,82,0,0.0005059,8406d60e3f05e11c,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+189,191,https://github.com/mui/material-ui/pull/38989,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:44+00:00,0,2048,stop,9449,0,65,0,0.00057734,3185d146bb07c68a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}
+```"
+190,192,https://github.com/mui/material-ui/pull/45941,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:44+00:00,0,2048,stop,8111,0,75,0,0.00049866,e05a20f6fa0125e8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+191,193,https://github.com/mui/material-ui/pull/39692,yes,[],"['clear_alignment_with_issue', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:45+00:00,0,2048,stop,7845,0,38,0,0.00047678,bf817fce7d0f64d1,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title""]
+}
+```"
+192,194,https://github.com/mui/material-ui/pull/38086,no,"['pr_not_aligned_with_issue', 'breaks_compatibility', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:45+00:00,0,2048,stop,9272,0,85,0,0.00056992,ffeec4b05d7c2ae0,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""breaks_compatibility"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate""]
+}
+```"
+193,195,https://github.com/mui/material-ui/pull/19122,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:46+00:00,0,2048,stop,13897,0,49,0,0.00084166,651e9c2a7285c86b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+194,196,https://github.com/mui/material-ui/pull/17661,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:46+00:00,0,2048,stop,7887,0,52,0,0.00048154,93a6ab7a4cdd971a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+195,197,https://github.com/mui/material-ui/pull/7084,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:47+00:00,0,2048,stop,8796,0,66,0,0.00053832,ed7b646031e87a7a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+196,198,https://github.com/mui/material-ui/pull/20287,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:47+00:00,0,2048,stop,8678,0,66,0,0.00053124,bab73002bd548d00,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+197,199,https://github.com/mui/material-ui/pull/27689,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:47+00:00,0,2048,stop,8388,0,52,0,0.0005116,3598a3737d10cfed,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+198,200,https://github.com/mui/material-ui/pull/17192,no,"['pr_not_aligned_with_issue', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:47+00:00,0,2048,stop,7430,0,70,0,0.000457,623cfbd10319ef7c,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+199,201,https://github.com/mui/material-ui/pull/43640,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'low_contributor_acceptance_rate']",['clear_pr_title'],ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:48+00:00,0,2048,stop,7651,0,66,0,0.00046962,45d8134b7a8d624d,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages"", ""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_pr_title""]
+}
+```"
+200,202,https://github.com/mui/material-ui/pull/3963,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['clear_pr_title', 'manageable_number_of_changed_lines']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:48+00:00,0,2048,stop,7304,0,84,0,0.00045168,6bc7bccee3c16e26,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_pr_title"", ""manageable_number_of_changed_lines""]
+}
+```"
+201,203,https://github.com/mui/material-ui/pull/38548,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:48+00:00,0,2048,stop,8589,0,52,0,0.00052366,03a43c80c595fca8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+202,204,https://github.com/mui/material-ui/pull/37510,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:49+00:00,0,2048,stop,9334,0,79,0,0.00057268,dd43f933d11e9996,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+203,205,https://github.com/mui/material-ui/pull/23297,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:49+00:00,0,2048,stop,12480,0,69,0,0.00075984,53746ba65be4897b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title""
+  ]
+}
+```"
+204,206,https://github.com/mui/material-ui/pull/3640,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:49+00:00,0,2048,stop,7782,0,80,0,0.00047972,8edf8e008df0aeb0,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines""]
+}
+```"
+205,207,https://github.com/mui/material-ui/pull/41928,yes,[],"['manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:50+00:00,0,2048,stop,8053,0,38,0,0.00048926,6ca712c302dce13a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+206,208,https://github.com/mui/material-ui/pull/28242,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:50+00:00,0,2048,stop,10213,0,89,0,0.00062702,681b22669d74a976,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+207,209,https://github.com/mui/material-ui/pull/15953,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:50+00:00,0,2048,stop,8162,0,89,0,0.00050396,46c03bb93a41ce03,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+208,210,https://github.com/mui/material-ui/pull/11861,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:51+00:00,0,2048,stop,8011,0,52,0,0.00048898,608287d5f8fe03ad,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+209,211,https://github.com/mui/material-ui/pull/39600,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:51+00:00,0,2048,stop,8736,0,72,0,0.00053568,b8f062a1b5957aaf,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+210,212,https://github.com/mui/material-ui/pull/4595,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_pr_title', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:51+00:00,0,2048,stop,8437,0,80,0,0.00051902,e3f35a04e3c530ed,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_pr_title"", ""clear_commit_message"", ""manageable_number_of_changed_lines""]
+}
+```"
+211,213,https://github.com/mui/material-ui/pull/28735,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:52+00:00,0,2048,stop,8074,0,46,0,0.0004918,2c839e53a263a4ed,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+212,214,https://github.com/mui/material-ui/pull/16072,no,"['unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:52+00:00,0,2048,stop,8076,0,79,0,0.0004972,9d5996c7e26b8427,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+213,215,https://github.com/mui/material-ui/pull/35047,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:53+00:00,0,2048,stop,8475,0,58,0,0.00051778,57b0aa295ca033a3,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+214,216,https://github.com/mui/material-ui/pull/14358,no,"['pr_not_aligned_with_issue', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:53+00:00,0,2048,stop,8230,0,74,0,0.00050564,9fe8c463b262700a,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+215,217,https://github.com/mui/material-ui/pull/37163,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:53+00:00,0,2048,stop,9409,0,70,0,0.00057574,9ac4abf62197cee6,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+216,218,https://github.com/mui/material-ui/pull/5677,no,"['low_contributor_acceptance_rate', 'large_number_of_changed_lines', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:53+00:00,0,2048,stop,9795,0,69,0,0.00059874,f8d720fb6469e570,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""large_number_of_changed_lines"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+217,219,https://github.com/mui/material-ui/pull/24760,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases']","['clear_pr_title', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:54+00:00,0,2048,stop,9199,0,71,0,0.0005633,499be77c537bdbe0,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_pr_title"", ""clear_commit_message"", ""manageable_number_of_changed_lines""]
+}
+```"
+218,220,https://github.com/mui/material-ui/pull/19809,no,"['pr_not_aligned_with_issue', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases']","['clear_pr_title', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:55+00:00,0,2048,stop,7886,0,80,0,0.00048596,faee96a6c7e21161,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_pr_title"", ""clear_commit_message"", ""manageable_number_of_changed_lines""]
+}
+```"
+219,221,https://github.com/pallets/flask/pull/4624,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:56+00:00,0,2048,stop,15065,0,89,0,0.00091814,703fce78297b5957,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+220,222,https://github.com/pallets/flask/pull/4666,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:56+00:00,0,2048,stop,13352,0,89,0,0.00081536,8470758b1d33bde6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+221,223,https://github.com/pallets/flask/pull/2362,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:57+00:00,0,2048,stop,8603,0,67,0,0.0005269,f93a02eb6df137be,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+222,224,https://github.com/pallets/flask/pull/2223,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:57+00:00,0,2048,stop,8956,0,77,0,0.00054968,aea862e334aacf82,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+223,225,https://github.com/pallets/flask/pull/2939,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:57+00:00,0,2048,stop,8103,0,63,0,0.00049626,ac483f29e15d440e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+224,226,https://github.com/pallets/flask/pull/4935,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:58+00:00,0,2048,stop,9412,0,79,0,0.00057736,fdf1fb2a1d68d184,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+225,227,https://github.com/pallets/flask/pull/5659,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:58+00:00,0,2048,stop,9227,0,60,0,0.00056322,b23dd4031192f649,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+226,228,https://github.com/pallets/flask/pull/2350,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T17:59:59+00:00,0,2048,stop,10068,0,78,0,0.00061656,7c9c93a3207643bd,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+227,229,https://github.com/pallets/flask/pull/3985,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:00+00:00,0,2048,stop,8011,0,44,0,0.0004877,3a6aab356ad38474,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+228,230,https://github.com/pallets/flask/pull/3434,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description']","['high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:01+00:00,0,2048,stop,9349,0,70,0,0.00057214,ecb1d3e33f9eda37,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+229,231,https://github.com/pallets/flask/pull/2346,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:01+00:00,0,2048,stop,7944,0,75,0,0.00048864,cf4019eedaecbe09,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+230,232,https://github.com/pallets/flask/pull/4722,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:01+00:00,0,2048,stop,11584,0,81,0,0.000708,849a4b2ff161b58e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+231,233,https://github.com/pallets/flask/pull/3235,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:02+00:00,0,2048,stop,10506,0,89,0,0.0006446,5d2780a3f0e1e0d3,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+232,234,https://github.com/pallets/flask/pull/3391,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:02+00:00,0,2048,stop,9779,0,58,0,0.00059602,f621e0a4fbf0cb0c,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+233,235,https://github.com/pallets/flask/pull/2592,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:02+00:00,0,2048,stop,8111,0,59,0,0.0004961,e7ea438682d565a6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+234,236,https://github.com/pallets/flask/pull/1766,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:03+00:00,0,2048,stop,9575,0,60,0,0.0005841,2aa0257b78c3c7ee,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+235,237,https://github.com/pallets/flask/pull/4779,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:03+00:00,0,2048,stop,9221,0,70,0,0.00056446,68f5673a8a94f48e,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+236,238,https://github.com/pallets/flask/pull/3923,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:03+00:00,0,2048,stop,11183,0,69,0,0.00068202,db61ffffee03bfce,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+237,239,https://github.com/pallets/flask/pull/2089,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:04+00:00,0,2048,stop,7599,0,68,0,0.00046682,b9cf8531a6494ac4,"```json
+{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]}
+```"
+238,240,https://github.com/pallets/flask/pull/4998,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:04+00:00,0,2048,stop,8697,0,70,0,0.00053302,3e401a15590c54ca,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+239,241,https://github.com/pallets/flask/pull/4579,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:05+00:00,0,2048,stop,10608,0,77,0,0.0006488,575ea8eaa9708993,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+240,242,https://github.com/pallets/flask/pull/1450,yes,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:05+00:00,0,2048,stop,7712,0,70,0,0.00047392,54b0b0e91b1c8b46,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+241,243,https://github.com/pallets/flask/pull/4412,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:06+00:00,0,2048,stop,9983,0,52,0,0.0006073,5fd719c52a9ca87c,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+242,244,https://github.com/pallets/flask/pull/4577,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:07+00:00,0,2048,stop,12504,0,83,0,0.00076352,dc8d4b318ef255cd,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+243,245,https://github.com/pallets/flask/pull/3916,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:07+00:00,0,2048,stop,7502,0,52,0,0.00045844,8b9efc60d85e3a6f,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+244,246,https://github.com/pallets/flask/pull/4055,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:07+00:00,0,2048,stop,9143,0,89,0,0.00056282,7939debe7c14c8e4,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+245,247,https://github.com/pallets/flask/pull/1532,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:08+00:00,0,2048,stop,7424,0,44,0,0.00045248,3a8cd9955b397473,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+246,248,https://github.com/pallets/flask/pull/3456,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:08+00:00,0,2048,stop,8110,0,66,0,0.00049716,ac867e15215f6845,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+247,249,https://github.com/pallets/flask/pull/4318,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:08+00:00,0,2048,stop,7886,0,52,0,0.00048148,1df82a9f374b30c6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+248,250,https://github.com/pallets/flask/pull/4350,yes,"['low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:09+00:00,0,2048,stop,8199,0,75,0,0.00050394,ccb434c98a1bc5a8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+249,251,https://github.com/pallets/flask/pull/4576,yes,"['low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:09+00:00,0,2048,stop,9539,0,81,0,0.0005853,a22f830682d62f00,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+250,252,https://github.com/pallets/flask/pull/4342,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:10+00:00,0,2048,stop,7721,0,61,0,0.00047302,57295c94ffe5c0e4,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+251,253,https://github.com/pallets/flask/pull/4881,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:10+00:00,0,2048,stop,7868,0,58,0,0.00048136,0aca4bec7e9bed1d,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+252,254,https://github.com/pallets/flask/pull/1028,yes,"['low_contributor_acceptance_rate', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:10+00:00,0,2048,stop,8363,0,69,0,0.00051282,13597f8d96b1977e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}
+```"
+253,255,https://github.com/pallets/flask/pull/5200,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:10+00:00,0,2048,stop,9225,0,58,0,0.00056278,08b6a7d4f7cc2a03,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+254,256,https://github.com/pallets/flask/pull/4651,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:12+00:00,0,2048,stop,7341,0,57,0,0.00044958,efe5e6d217ccb378,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+255,257,https://github.com/pallets/flask/pull/3693,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'large_number_of_changed_lines', 'unclear_or_missing_pr_description', 'poor_code_quality']","['high_contributor_acceptance_rate', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:12+00:00,0,2048,stop,11067,0,85,0,0.00067762,870d2ac7fd806bcb,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""large_number_of_changed_lines"", ""unclear_or_missing_pr_description"", ""poor_code_quality""],
+  ""green_flags"": [""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+256,258,https://github.com/pallets/flask/pull/4407,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:12+00:00,0,2048,stop,9261,0,89,0,0.0005699,7c5339359eb60983,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+257,259,https://github.com/pallets/flask/pull/3238,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:12+00:00,0,2048,stop,7263,0,57,0,0.0004449,0a6fe66d5a1cf38f,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+258,260,https://github.com/pallets/flask/pull/3942,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:12+00:00,0,2048,stop,7740,0,75,0,0.0004764,841ae786c314ac5e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+259,261,https://github.com/pallets/flask/pull/1873,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:13+00:00,0,2048,stop,7512,0,57,0,0.00045984,7df449740fc20796,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+260,262,https://github.com/pallets/flask/pull/300,no,"['pr_not_aligned_with_issue', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']",['manageable_number_of_changed_lines'],ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:14+00:00,0,2048,stop,7361,0,65,0,0.00045206,167a643763dc3379,"```json
+{""accepted"": ""no"", ""red_flags"": [""pr_not_aligned_with_issue"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""], ""green_flags"": [""manageable_number_of_changed_lines""]}
+```"
+261,263,https://github.com/pallets/flask/pull/5544,yes,"['low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:15+00:00,0,2048,stop,8214,0,75,0,0.00050484,80a29ef3be0bc47e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+262,264,https://github.com/pallets/flask/pull/1404,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:15+00:00,0,2048,stop,8153,0,58,0,0.00049846,40c9f5fbe9c47922,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+263,265,https://github.com/pallets/flask/pull/3458,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:15+00:00,0,2048,stop,7905,0,58,0,0.00048358,8078d9400cb8a75e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+264,266,https://github.com/pallets/flask/pull/1584,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:15+00:00,0,2048,stop,8333,0,52,0,0.0005083,f99024fd22ee4a21,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+265,267,https://github.com/pallets/flask/pull/4158,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:16+00:00,0,2048,stop,8644,0,66,0,0.0005292,2e3125ae4634736f,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+266,268,https://github.com/pallets/flask/pull/2262,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:17+00:00,0,2048,stop,7750,0,57,0,0.00047412,b556e4e63ca85678,"```json
+{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_commit_message""]}
+```"
+267,269,https://github.com/pallets/flask/pull/5705,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:17+00:00,0,2048,stop,13600,0,75,0,0.000828,5f17c89165fa5981,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+268,270,https://github.com/pallets/flask/pull/2425,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:17+00:00,0,2048,stop,7417,0,49,0,0.00045286,12e76ad6b0f6bd6f,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+269,271,https://github.com/pallets/flask/pull/4202,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'clear_pr_description']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:18+00:00,0,2048,stop,7633,0,71,0,0.00046934,2234eeda14fa09d1,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""clear_pr_description""]
+}
+```"
+270,272,https://github.com/pallets/flask/pull/2463,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:18+00:00,0,2048,stop,8499,0,67,0,0.00052066,61d8959af653b0ea,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+271,273,https://github.com/react-hook-form/react-hook-form/pull/7938,no,"['low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:18+00:00,0,2048,stop,7921,0,79,0,0.0004879,36a6ceaa94bde786,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+272,274,https://github.com/react-hook-form/react-hook-form/pull/12194,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:19+00:00,0,2048,stop,18846,0,66,0,0.00114132,8ae4df2d5c1007b9,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+273,275,https://github.com/react-hook-form/react-hook-form/pull/9758,no,"['unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:19+00:00,0,2048,stop,22949,0,70,0,0.00138814,7911c7f0844bde10,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+274,276,https://github.com/react-hook-form/react-hook-form/pull/7781,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:20+00:00,0,2048,stop,10461,0,66,0,0.00063822,ed364c5d8302efe7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+275,277,https://github.com/react-hook-form/react-hook-form/pull/457,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:20+00:00,0,2048,stop,7523,0,70,0,0.00046258,ae289216a70c19af,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate"", ""clear_commit_message""]
+}
+```"
+276,278,https://github.com/react-hook-form/react-hook-form/pull/1106,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:20+00:00,0,2048,stop,7743,0,66,0,0.00047514,d2b8ccc1b0745fab,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+277,279,https://github.com/react-hook-form/react-hook-form/pull/3334,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:21+00:00,0,2048,stop,8320,0,71,0,0.00051056,05c216a3d33c6695,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+278,280,https://github.com/react-hook-form/react-hook-form/pull/4402,yes,"['low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:22+00:00,0,2048,stop,7416,0,70,0,0.00045616,c6abdfdca94eaa0a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+279,281,https://github.com/react-hook-form/react-hook-form/pull/11353,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'clear_pr_description']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:22+00:00,0,2048,stop,9238,0,63,0,0.00056436,ed9afab138851d41,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""clear_pr_description""]
+}
+```"
+280,282,https://github.com/react-hook-form/react-hook-form/pull/2586,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:23+00:00,0,2048,stop,9801,0,66,0,0.00059862,7b892676afe1b8e5,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+281,283,https://github.com/react-hook-form/react-hook-form/pull/161,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:23+00:00,0,2048,stop,8087,0,61,0,0.00049498,bcdc411fdec4e00d,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+282,284,https://github.com/react-hook-form/react-hook-form/pull/12295,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'clear_pr_description']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:23+00:00,0,2048,stop,8085,0,72,0,0.00049662,f689d7f4ec1f019d,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""clear_pr_description""]
+}
+```"
+283,285,https://github.com/react-hook-form/react-hook-form/pull/2789,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_title', 'unclear_or_missing_pr_description', 'large_number_of_changed_lines']","['includes_test_cases', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:23+00:00,0,2048,stop,18736,0,85,0,0.00113776,17cb87a2af2cfa0d,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""unclear_or_missing_pr_title"",
+    ""unclear_or_missing_pr_description"",
+    ""large_number_of_changed_lines""
+  ],
+  ""green_flags"": [
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+284,286,https://github.com/react-hook-form/react-hook-form/pull/12689,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:25+00:00,0,2048,stop,7949,0,69,0,0.00048798,da2b8b27bd1a9110,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate""]
+}
+```"
+285,287,https://github.com/react-hook-form/react-hook-form/pull/10881,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:25+00:00,0,2048,stop,7399,0,52,0,0.00045226,b3db9139c24d6d59,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+286,288,https://github.com/react-hook-form/react-hook-form/pull/2300,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:26+00:00,0,2048,stop,7949,0,66,0,0.0004875,cb1803f6ea7be11f,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+287,289,https://github.com/react-hook-form/react-hook-form/pull/3145,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:27+00:00,0,2048,stop,8131,0,71,0,0.00049922,69460b78ec1eef31,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+288,290,https://github.com/react-hook-form/react-hook-form/pull/11355,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:27+00:00,0,2048,stop,7769,0,57,0,0.00047526,11e3ab9b50eb6634,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+289,291,https://github.com/react-hook-form/react-hook-form/pull/2263,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['high_contributor_acceptance_rate', 'manageable_number_of_changed_lines']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:27+00:00,0,2048,stop,7424,0,79,0,0.00045808,1f77a063257eb4a3,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines""]
+}
+```"
+290,292,https://github.com/react-hook-form/react-hook-form/pull/12743,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:27+00:00,0,2048,stop,7943,0,79,0,0.00048922,09af983c809a4587,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+291,293,https://github.com/react-hook-form/react-hook-form/pull/1033,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:27+00:00,0,2048,stop,8055,0,76,0,0.00049546,dab5deffc53b2e93,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}
+```"
+292,294,https://github.com/react-hook-form/react-hook-form/pull/10328,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:28+00:00,0,2048,stop,8238,0,67,0,0.000505,734e65ed1e1edd05,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+293,295,https://github.com/react-hook-form/react-hook-form/pull/1407,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:28+00:00,0,2048,stop,8038,0,72,0,0.0004938,c68d3b5de4fc4683,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+294,296,https://github.com/react-hook-form/react-hook-form/pull/2085,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:28+00:00,0,2048,stop,8430,0,66,0,0.00051636,1a8445c7d792af2e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+295,297,https://github.com/react-hook-form/react-hook-form/pull/8608,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:29+00:00,0,2048,stop,7445,0,69,0,0.00045774,7b33f6af1a23eef3,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+296,298,https://github.com/react-hook-form/react-hook-form/pull/10505,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:30+00:00,0,2048,stop,7649,0,75,0,0.00047094,2a9f1e51bd07aff0,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+297,299,https://github.com/react-hook-form/react-hook-form/pull/11801,no,"['unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'poor_code_quality']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:30+00:00,0,2048,stop,30722,0,89,0,0.00185756,62be7bd50fd73897,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""unclear_or_missing_pr_description"",
+    ""unclear_or_missing_commit_messages"",
+    ""poor_code_quality""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title""
+  ]
+}
+```"
+298,300,https://github.com/react-hook-form/react-hook-form/pull/1091,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:30+00:00,0,2048,stop,7915,0,79,0,0.00048754,898a2f72dd040fcf,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+299,301,https://github.com/react-hook-form/react-hook-form/pull/12505,no,"['missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,mistralai/mistral-small-3.2-24b-instruct,DeepInfra,2026-12-25T18:00:31+00:00,0,2048,stop,11392,0,79,0,0.00069616,381cd5445a1194c0,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""solution_incorrect_or_inefficient"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"

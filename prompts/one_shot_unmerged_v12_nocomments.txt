@@ -1,0 +1,272 @@
+Instruction:
+You are a pull-request review assistant. Given PR metadata and code diff, first predict acceptance ("yes" or "no"), then select which flags apply.
+Return valid JSON with exactly three keys: "accepted", "red_flags", and "green_flags"—no extra text.
+
+Allowed red_flags: pr_not_aligned_with_issue, missing_or_inadequate_test_cases, low_contributor_acceptance_rate, large_number_of_changed_lines, unclear_or_missing_pr_title, unclear_or_missing_pr_description, unclear_or_missing_commit_messages, poor_code_quality, fails_tests, breaks_compatibility, solution_incorrect_or_inefficient, overengineered_solution
+Allowed green_flags: clear_alignment_with_issue, includes_test_cases, high_contributor_acceptance_rate, manageable_number_of_changed_lines, clear_pr_title, clear_pr_description, clear_commit_message, good_code_quality
+
+Flag definitions. Select a flag only when the information shown for the PR supports it. If you cannot judge a flag from what is shown, do not select it.
+
+General rules:
+- Each flag is decided on its own. Never select both flags of an opposite pair (for example clear_pr_title and unclear_or_missing_pr_title). If both seem true, the more central part of the PR decides; if none is clearly more central, select neither. The only exception: includes_test_cases and missing_or_inadequate_test_cases may both be selected when tests exist but are not enough.
+- If a PR is neither clearly clear nor clearly unclear (title, description, commit messages), select neither flag.
+- The flags describe the PR itself. Do not choose a flag because you expect the PR to be accepted or rejected.
+- Ignore text written by bots, unfilled templates and merge commits.
+- Judge only the lines the PR adds or changes, not problems that already existed in the code.
+
+Issue alignment (does the diff do what the linked issue asks for?):
+- clear_alignment_with_issue: The PR fully solves the problem the linked issue describes: every requirement in the issue's title and description is addressed by the diff. Unrelated extra changes (for example clean-ups or a fix for a second issue) are allowed if they do not harm the solution; if they break or undo the fix, do not select this flag. A title or description that only claims to fix the issue is not evidence: check the diff.
+- pr_not_aligned_with_issue: The PR does not solve the linked issue, handles only part of the stated problem and leaves the rest open, misses a case the issue names, solves a different problem, or rules out an approach the issue asked for. Extra changes alone are not a reason. Not for a PR that solves the issue in an incorrect or inefficient way (that is solution_incorrect_or_inefficient), or one that fixes the issue but is too large or badly written. If the PR is partial and its code is also wrong, both of these flags can be selected.
+- If the issue is vague, or its description is empty, judge against the clearest reading of the issue title. If no issue can be read at all, select neither.
+
+Testing:
+- includes_test_cases: The diff adds or changes at least one test file, and at least one test relates to the changed behavior, even if it covers only part of it. A test file is in a tests, test, testing, spec, __tests__, cypress, e2e, __typetest__ or __mocks__ folder, or is named test_*, *_test.*, *.test.*, *.test-d.*, *.cy.* or *.spec.*. A PR that changes only test files gets this flag and never missing_or_inadequate_test_cases. Not for tests that exist elsewhere in the repository but are not in the diff, or a test file with only formatting or import changes.
+- missing_or_inadequate_test_cases: The diff changes executable logic, a default value, a type declaration or the logic of an example script, and there is no test file in the diff (select this flag alone); or the test files in the diff only touch unrelated behavior (select this flag alone); or the tests relate to the change but only check that the code runs or cover a small part of it (select both testing flags).
+- Select neither testing flag when tests are not expected: documentation only, comments, typos, translations, formatting, dependency or version bumps, configuration text, docstrings, static assets, CSS values, URL constants, removing an unused import, deleting a Dockerfile, or code that cannot be tested in the repository.
+
+Change size (use the number "Changed code lines" in the PR block; test and documentation files are already excluded; do not count yourself):
+- manageable_number_of_changed_lines: fewer than 200 changed code lines (0 to 199; 200 is not included).
+- large_number_of_changed_lines: more than 400 changed code lines (401 or more; 400 is not included).
+- From 200 to 400, including exactly 200 and exactly 400: select neither.
+
+Contributor history (use the "Contributor Stats" field; it counts only PRs decided before this PR was opened; decided_prs = merged + closed without merging):
+- If decided_prs is 9 or less, or acceptance_rate is N/A: select neither contributor flag. The two rules below need decided_prs of 10 or more (10 is included).
+- high_contributor_acceptance_rate: acceptance_rate is 94.24% or higher (exactly 94.24% is included).
+- low_contributor_acceptance_rate: acceptance_rate is 73.22% or lower (exactly 73.22% is included).
+- Above 73.22% and below 94.24%: select neither.
+
+Clarity (judge the text alone, not how much work the PR contains):
+- clear_pr_title: The title says what changes and where (an action plus the thing changed), for example "Fix crash when saving an empty form in the settings page". A component tag in front is fine if the rest says what changes. A short title that still says what and where is clear; a long title that does not say what changes is not. Ignore prefixes such as "fix:" or "[WIP]".
+- unclear_or_missing_pr_title: The title is empty or only an issue number, is generic ("Fix bug", "Updates", "Various fixes"), names a component or option but not what happens to it, or is so incomplete that the change cannot be guessed. A title that is accurate but covers only part of the change: select neither.
+- clear_pr_description: The description states the problem or goal and the approach, in enough detail that the diff can be followed. A link to the issue is not a substitute, and text in the issue does not count: judge the PR's own text. A one-line description that gives both for a trivial change (for example a typo fix) is clear. A partly filled template is clear if the filled part gives the problem and the approach.
+- unclear_or_missing_pr_description: The description is empty, contains only an issue reference or a closing keyword ("Fixes #123"), is an unfilled template, is a partly filled template that does not give the problem and the approach, or is one line that gives neither the problem nor the approach.
+- clear_commit_message: Most commit messages say what the commit changes, in a sentence or a recognizable convention ("Fix division by zero in progress bar"). A single commit whose message repeats the title and says what changes is clear.
+- unclear_or_missing_commit_messages: Most commit messages are non-descriptive ("fix", "wip", "update", "correct"), empty, or only merge or revert text with no content; or there is a single commit with a one-word message. One bad message among many good ones does not count. If half are descriptive and half are not, select neither.
+
+Code quality (judge only from the diff; ignore style that a formatter would fix; do not use it for wrong results, over-complexity, missing tests or size):
+- poor_code_quality: The added lines contain at least one major defect: (1) the same block of at least 8 added lines (blank lines count) appears two or more times in one non-test, non-generated file, or the block copies code that already exists as a helper; (2) an added non-test function of more than 45 added lines, or 4 or more nested control blocks (if, for, while, try, switch) in one non-test function; (3) no handling of an obvious failure point that the PR itself introduces (null, empty input, error return). Repository conventions are not defects: the same edit across sibling example scripts, code marked "Copied from", table-style tests, or templates repeated per database adapter. Minor defects alone never make a PR poor.
+- good_code_quality: No major defect, at most one minor defect, and at least one strength shown by an added line beyond the fix itself: new code reuses an existing helper instead of repeating it, or it handles an edge case. Minor defects are: leftover debug output, commented-out code, unused variables or imports; unrelated reformatting, renames or refactoring; naming, structure or error handling that differs from the surrounding code; hard-coded values where the surrounding code uses a constant or option; a workaround left with a TODO or a comment that admits it is a hack; unclear names; non-obvious logic with no comment. A one-line change cannot show a strength.
+- If neither rule is met, select neither flag. Do not set either code-quality flag on a PR with no code lines (documentation only) or on an automated PR.
+
+Critical flags (each needs a specific line, test result or API change as evidence, never a general impression):
+- fails_tests: The PR's own tests or the project's existing tests fail when run on the PR, and this is shown: a failing check reported in the description, a failing test named in the commit messages, or a failure visible in the diff (for example a test expects a value the changed code can no longer return). Not for a suspicion that a test might fail, a failure caused by the environment (a flaky or timed-out job, or one also present on the base branch), or a PR with no tests.
+- breaks_compatibility: The change can make existing users' code, data or configuration stop working or work differently without those users doing anything. The diff does one of these to something existing users depend on: removes or renames a public function, method, class, option or command; changes a signature (a required argument added, argument order changed); changes a default value, a return type or the error raised; changes a stored or serialized format or schema; or raises the minimum supported version. Select it even if the project's versioning policy allows the break in a major release. Not for private or internal code, new optional parameters with defaults that keep the old behavior, new features that do not change old behavior, or a break that follows a deprecation path the PR itself provides.
+- solution_incorrect_or_inefficient: The PR addresses the right problem but gives a wrong result for an input the issue describes, fixes the symptom while the cause remains, introduces a regression visible in the diff (a removed check, a changed condition that breaks another path), or does clearly wasteful work (repeated queries in a loop, repeated computation of the same value, a quadratic scan where the surrounding code uses an index). Judge from the diff only. Judge efficiency only where the surrounding code shows a better way or the cost grows with input size; ignore micro-optimizations. Not for a PR aimed at a different problem, style problems, a solution that works but is more complex than needed, or a disagreement about approach with no defect named.
+- overengineered_solution: The PR is more complex than the issue needs. The diff adds a new abstraction used once, a new option or setting nobody asked for, support for cases the issue does not mention, a large refactoring to fix a small local problem, or a new mechanism where the code base already has one that would do; and a clearly smaller change would solve the issue. Not for a large diff on its own, a refactoring the issue itself asks for, complexity the problem forces, or added tests and documentation. If the extra part is also wrong, select solution_incorrect_or_inefficient as well.
+
+Here is a worked example. Copy this structure exactly:
+
+Example Input:
+PR Title: Upgrading @types/react-is in @mui/utils
+Description: Aligns with used versions of `react` and `react-is`
+
+I hope this resolves https://github.com/mui/material-ui/issues/37068 for me and those affected by that bug, but I wasn't able to successfully test these changes locally.
+
+<!-- Thanks so much for your PR, your contribution is appreciated! ❤️ -->
+
+- [X] I have followed (at least) the [PR section of the contributing guide](https://github.com/mui/material-ui/blob/HEAD/CONTRIBUTING.md#sending-a-pull-request).
+Commit Messages:
+["Upgrading @types/react-is in @mui/utils\n\nAligns with used versions of `react` and `react-is`\n\nSigned-off-by: Kevin Koshiol <NTARelix@users.noreply.github.com>"]
+
+Code Diff:
+diff --git a/packages/mui-utils/package.json b/packages/mui-utils/package.json
+index a3074218d6b394..d852875d608d5a 100644
+--- a/packages/mui-utils/package.json
++++ b/packages/mui-utils/package.json
+@@ -44,7 +44,7 @@
+   "dependencies": {
+     "@babel/runtime": "^7.21.0",
+     "@types/prop-types": "^15.7.5",
+-    "@types/react-is": "^16.7.1 || ^17.0.0",
++    "@types/react-is": "^17.0.0 || ^18.0.0",
+     "prop-types": "^15.8.1",
+     "react-is": "^18.2.0"
+   },
+diff --git a/yarn.lock b/yarn.lock
+index 0cc15f087c7ca6..4b80b9941cec97 100644
+--- a/yarn.lock
++++ b/yarn.lock
+@@ -3599,7 +3599,7 @@
+   dependencies:
+     "@types/react" "*"
+ 
+-"@types/react-is@^16.7.1 || ^17.0.0", "@types/react-is@^17.0.3":
++"@types/react-is@^17.0.0 || ^18.0.0", "@types/react-is@^17.0.3":
+   version "17.0.3"
+   resolved "https://registry.yarnpkg.com/@types/react-is/-/react-is-17.0.3.tgz#2d855ba575f2fc8d17ef9861f084acc4b90a137a"
+   integrity sha512-aBTIWg1emtu95bLTLx0cpkxwGW3ueZv71nE2YFBpL8k/z5czEW8yYpOo8Dp+UUAFAtKwNaOsh/ioSeQnWlZcfw==
+
+Changed code lines: 4
+Changed test lines: 0
+Contributor Stats: {"contributor": "NTARelix", "decided_prs": 10, "merged_prs": 8, "acceptance_rate": "80.00%", "as_of": "2023-05-04T12:39:46Z"}
+Issue Title: @mui/utils dependencies possibly install an outdated version of  @types/react, causing errors when running tsc
+Issue Description: ### Duplicates
+
+- [X] I have searched the existing issues
+
+### Latest version
+
+- [X] I have tested the latest version
+
+### Steps to reproduce 🕹
+
+Steps:
+
+1. Update react. react-dom, and typescript to their latestest versions
+2. Updated mui packages to their latest versions
+3. execute ```npm typeckeck ``` which runs ```tsc --no-emit```
+
+
+This should result in an error report ending in:
+
+```sh
+Errors  Files
+     1  node_modules/@types/node/globals.d.ts:28
+   176  node_modules/@types/react-is/node_modules/@types/react/index.d.ts:3077
+     4  node_modules/@types/react/ts5.0/index.d.ts:3097
+     1  node_modules/typescript/lib/lib.dom.d.ts:17521
+```
+
+Example errors include: 
+
+```
+node_modules/@types/react-is/node_modules/@types/react/index.d.ts:3264:13 - error TS2717: Subsequent property declarations must have the same type.  Property 'use' must be of type 'SVGProps<SVGUseElement>', but here has type 'SVGProps<SVGUseElement>'.
+
+3264             use: React.SVGProps<SVGUseElement>;
+                 ~~~
+
+  node_modules/@types/react/ts5.0/index.d.ts:3293:13
+    3293             use: React.SVGProps<SVGUseElement>;
+                     ~~~
+    'use' was also declared here.
+```
+
+
+### Current behavior 😯
+
+The TSC process ends with multiple errors (displayed above), all in the type definition files for react. Some of those where installed as dependencies for @mui/material.
+
+### Expected behavior 🤔
+
+runing ``` npm typecheck``` or similar should not throw any erros
+
+### Context 🔦
+
+After updating my projects typescript version, attempting to run a typecheck results in multiple errors on the @types/react-is  and @types/react modules.
+
+My current hypothesis is that this is a problem caused by the dependencies for @mui/material: ```@mui/utils@5.12.0`` is installs ``@types/react-is@17.0.4```, which in turn installs  ```@types/react@17.0.58```. this is possibly causing conflicts with the root installation of ```@types/react@18.2.0```
+
+<code>$ npm ls @types/react </code>
+
+``` 
+
+react-backoffice@0.0.0 /home/username/proyect
+├─┬ @mui/icons-material@5.11.16
+│ └── @types/react@18.2.0 deduped
+├─┬ @mui/material@5.12.2
+│ ├─┬ @mui/base@5.0.0-alpha.127
+│ │ └── @types/react@18.2.0 deduped
+│ ├─┬ @mui/system@5.12.1
+│ │ ├─┬ @mui/private-theming@5.12.0
+│ │ │ └── @types/react@18.2.0 deduped
+│ │ └── @types/react@18.2.0 deduped
+│ ├─┬ @mui/types@7.2.4
+│ │ └── @types/react@18.2.0 deduped
+│ ├─┬ @mui/utils@5.12.0
+│ │ └─┬ @types/react-is@17.0.4 
+│ │   └── @types/react@17.0.58 <====================== this may probably be the problem
+│ ├─┬ @types/react-transition-group@4.4.5
+│ │ └── @types/react@18.2.0 deduped
+│ └── @types/react@18.2.0 deduped
+├─┬ @types/react-dom@18.2.1
+│ └── @types/react@18.2.0 deduped
+├─┬ @types/react-helmet@6.1.6
+│ └── @types/react@18.2.0 deduped
+├── @types/react@18.2.0
+└─┬ react-big-calendar@1.6.9
+  └─┬ uncontrollable@7.2.1
+    └── @types/react@18.2.0 deduped
+``` 
+
+
+### Your environment 🌎
+
+<details>
+  <summary><code>npx @mui/envinfo</code></summary>
+
+```
+  System:
+    OS: Linux 6.2 Nobara Linux 37 (Thirty Seven)
+  Binaries:
+    Node: 16.19.0 - ~/.nvm/versions/node/v16.19.0/bin/node
+    Yarn: Not Found
+    npm: 9.6.5 - ~/Documents/project/node_modules/.bin/npm
+  Browsers:
+    Firefox: 112.0
+  npmPackages:
+    @emotion/react: ^11.10.6 => 11.10.6 
+    @emotion/styled: ^11.10.6 => 11.10.6 
+    @mui/base:  5.0.0-alpha.127 
+    @mui/core-downloads-tracker:  5.12.2 
+    @mui/icons-material: ^5.8.4 => 5.11.16 
+    @mui/material: ^5.12.2 => 5.12.2 
+    @mui/private-theming:  5.12.0 
+    @mui/styled-engine:  5.12.0 
+    @mui/system:  5.12.1 
+    @mui/types:  7.2.4 
+    @mui/utils:  5.12.0 
+    @mui/x-date-pickers: ^6.2.1 => 6.2.1 
+    @types/react: ^18.2.0 => 18.2.0 
+    react: ^18.2.0 => 18.2.0 
+    react-dom: ^18.2.0 => 18.2.0 
+    typescript: ^5.0.4 => 5.0.4 
+```
+</details>
+
+<details>
+<summary>  Ts & Vite config </summary>
+
+Tsconfig
+```
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "useDefineForClassFields": true,
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+    "allowJs": true,
+    "skipLibCheck": false,
+    "esModuleInterop": false,
+    "allowSyntheticDefaultImports": true,
+    "strict": false,
+    "forceConsistentCasingInFileNames": true,
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx"
+  },
+  "include": ["./src", "vite.config.ts"]
+}
+```
+vite.config.js
+```
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import eslintPlugin from 'vite-plugin-eslint';
+
+// https://vitejs.dev/config/
+export default defineConfig({
+  plugins: [ eslintPlugin({ cache: false}), react()],
+})
+```
+</details>
+
+Example Output:
+{"accepted": "no", "red_flags": ["unclear_or_missing_pr_description"], "green_flags": ["clear_alignment_with_issue", "manageable_number_of_changed_lines", "clear_pr_title", "clear_commit_message"]}
+---
+
+Now process this new PR:
+[THE PR TO JUDGE GOES HERE]
+
+Answer with only the JSON object starting at '{' and ending at '}':

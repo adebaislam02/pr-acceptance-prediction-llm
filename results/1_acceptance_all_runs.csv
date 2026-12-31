@@ -1,0 +1,38 @@
+run,model,condition,N,accuracy,ci_low,ci_high,macro_F1,precision_merged,recall_merged,F1_merged,precision_not_merged,recall_not_merged,F1_not_merged
+Baseline,Always merged,-,300,0.6867,0.6333,0.7367,0.4071,,,,,,
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,0.5167,0.46,0.5733,0.5147,0.7699,0.4223,0.5455,0.3636,0.7234,0.484
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,0.5686,0.5151,0.6254,0.5529,0.7533,0.5512,0.6366,0.3826,0.6064,0.4691
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,0.6187,0.5619,0.6756,0.5759,0.7447,0.6796,0.7107,0.4054,0.4839,0.4412
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,0.6453,0.5912,0.6993,0.6181,0.7849,0.665,0.72,0.4516,0.6022,0.5161
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,0.6967,0.6467,0.7467,0.5402,0.7138,0.932,0.8084,0.5484,0.1809,0.272
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,0.6522,0.5987,0.7057,0.5597,0.7186,0.8098,0.7615,0.4265,0.3085,0.358
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,0.6856,0.6321,0.7359,0.578,0.7295,0.8641,0.7911,0.4909,0.2903,0.3649
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,0.7027,0.6486,0.7568,0.6261,0.7533,0.8424,0.7953,0.5362,0.3978,0.4568
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,0.69,0.6367,0.7433,0.5126,0.7055,0.9417,0.8067,0.52,0.1383,0.2185
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,0.6689,0.6154,0.7225,0.5652,0.7208,0.8439,0.7775,0.4576,0.2872,0.3529
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,0.7224,0.6756,0.7726,0.5803,0.7303,0.9466,0.8245,0.6562,0.2258,0.336
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,0.7264,0.6757,0.777,0.6073,0.7383,0.931,0.8235,0.65,0.2796,0.391
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,0.7167,0.6667,0.7633,0.5938,0.7336,0.9223,0.8172,0.6098,0.266,0.3704
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,0.7291,0.6789,0.7793,0.5997,0.7348,0.9463,0.8273,0.6857,0.2553,0.3721
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,0.6488,0.5953,0.7023,0.5983,0.7538,0.7282,0.7407,0.44,0.4731,0.456
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,0.6858,0.6317,0.7399,0.6202,0.7546,0.803,0.778,0.5,0.4301,0.4624
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,0.6367,0.5833,0.6901,0.6304,0.8647,0.5583,0.6785,0.4551,0.8085,0.5824
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,0.7023,0.6522,0.7492,0.6931,0.8973,0.639,0.7464,0.5163,0.8404,0.6397
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,0.7425,0.6923,0.7926,0.7266,0.8909,0.7136,0.7925,0.5597,0.8065,0.6608
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,0.7399,0.6892,0.7905,0.724,0.8841,0.7143,0.7902,0.5606,0.7957,0.6578
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,0.8533,0.8133,0.8933,0.8125,0.8462,0.9612,0.9,0.8788,0.617,0.725
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,0.8462,0.806,0.8863,0.8226,0.8916,0.8829,0.8873,0.75,0.766,0.7579
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,0.8696,0.8328,0.9097,0.8425,0.8848,0.932,0.9078,0.8293,0.7312,0.7771
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,0.8311,0.7905,0.875,0.7951,0.8525,0.9113,0.881,0.7722,0.6559,0.7093
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,0.8667,0.8267,0.9067,0.8334,0.864,0.9563,0.9078,0.875,0.6702,0.759
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,0.8595,0.8227,0.8963,0.8361,0.8937,0.9024,0.8981,0.7826,0.766,0.7742
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,0.8863,0.8495,0.9231,0.8561,0.8739,0.9757,0.922,0.9275,0.6882,0.7901
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,0.8716,0.8311,0.9088,0.8373,0.8603,0.9704,0.912,0.9104,0.6559,0.7625
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,0.9167,0.8867,0.9467,0.8978,0.9058,0.9806,0.9417,0.9481,0.7766,0.8538
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,0.8963,0.8629,0.9298,0.8693,0.8783,0.9854,0.9287,0.9565,0.7021,0.8098
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,0.9197,0.8896,0.9498,0.9021,0.9136,0.9757,0.9437,0.9367,0.7957,0.8605
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,0.8986,0.8649,0.9324,0.8753,0.8914,0.9704,0.9292,0.92,0.7419,0.8214
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,0.4933,0.44,0.5533,0.4811,0.6929,0.4709,0.5607,0.3188,0.5426,0.4016
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,0.69,0.64,0.7433,0.4998,0.7025,0.9515,0.8082,0.5238,0.117,0.1913
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,0.6867,0.6333,0.74,0.491,0.7,0.9515,0.8066,0.5,0.1064,0.1754
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,0.6767,0.62,0.73,0.5589,0.7189,0.8689,0.7868,0.4706,0.2553,0.331

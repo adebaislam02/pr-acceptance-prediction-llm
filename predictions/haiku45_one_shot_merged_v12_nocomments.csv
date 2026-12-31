@@ -1,0 +1,2438 @@
+index,sheet_row,pr_url,accepted,red_flags,green_flags,status,error,model,provider,date_utc,temperature,max_tokens,finish_reason,prompt_tokens,cached_tokens,completion_tokens,reasoning_tokens,cost,prompt_sha,raw
+0,2,https://github.com/rails/rails/pull/45067,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:49+00:00,0,2048,stop,10880,0,92,0,0.01321275,257e1f0d0e3be188,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+1,3,https://github.com/rails/rails/pull/50733,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:51+00:00,0,2048,stop,9754,7491,90,0,0.0034621,ed22fa1702a12755,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+2,4,https://github.com/rails/rails/pull/45692,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:51+00:00,0,2048,stop,8773,7491,64,0,0.0023511,35625bd85232c421,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+3,5,https://github.com/rails/rails/pull/40765,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:51+00:00,0,2048,stop,9281,7491,99,0,0.0030341,0c474985e5cc6ff7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+4,6,https://github.com/rails/rails/pull/36664,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:51+00:00,0,2048,stop,11375,7491,99,0,0.0051281,18c88853231dde31,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+5,7,https://github.com/rails/rails/pull/13121,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:51+00:00,0,2048,stop,8110,7491,57,0,0.0016531,95b21d63a703add6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+6,8,https://github.com/rails/rails/pull/54713,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:51+00:00,0,2048,stop,9277,7491,90,0,0.0029851,cd2784817bf2fc22,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+8,10,https://github.com/rails/rails/pull/31571,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:51+00:00,0,2048,stop,11937,7491,90,0,0.0056451,bb6c681c7eb35355,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+9,11,https://github.com/rails/rails/pull/50261,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:51+00:00,0,2048,stop,10488,7491,90,0,0.0041961,a2c7cad3c292b3a8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+10,12,https://github.com/rails/rails/pull/19169,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:52+00:00,0,2048,stop,7881,7491,85,0,0.0015641,a2f4df810a5f0ad6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+11,13,https://github.com/rails/rails/pull/48200,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:52+00:00,0,2048,stop,13589,7491,99,0,0.0073421,9149290ccba08ff5,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+12,14,https://github.com/rails/rails/pull/48085,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:52+00:00,0,2048,stop,8912,7491,80,0,0.0025701,f6940bf1a63f255d,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+13,15,https://github.com/rails/rails/pull/18298,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:52+00:00,0,2048,stop,8538,7491,83,0,0.0022111,a7ea2d9fadf55646,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+14,16,https://github.com/rails/rails/pull/17820,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:53+00:00,0,2048,stop,11418,7491,90,0,0.0051261,a2d8cd14f4745791,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+15,17,https://github.com/rails/rails/pull/46279,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:53+00:00,0,2048,stop,10693,7491,90,0,0.0044011,17f2947443928681,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+16,18,https://github.com/rails/rails/pull/37834,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases']","['clear_pr_title', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:53+00:00,0,2048,stop,9479,7491,82,0,0.0031471,2157245b239bde19,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_pr_title"", ""clear_commit_message"", ""manageable_number_of_changed_lines""]
+}
+```"
+17,19,https://github.com/rails/rails/pull/41592,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:53+00:00,0,2048,stop,8678,7491,92,0,0.0023961,44f8a7f1a30d903d,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+18,20,https://github.com/rails/rails/pull/50284,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:53+00:00,0,2048,stop,10705,7491,99,0,0.0044581,d1b596119437a61a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+19,21,https://github.com/rails/rails/pull/23512,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:54+00:00,0,2048,stop,9036,7491,92,0,0.0027541,45e0730bd1d4261a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+20,22,https://github.com/rails/rails/pull/49677,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:54+00:00,0,2048,stop,8569,7491,90,0,0.0022771,87ec7d44e67c3d6e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+21,23,https://github.com/rails/rails/pull/44009,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:54+00:00,0,2048,stop,9050,7491,80,0,0.0027081,d8e918208296d290,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+22,24,https://github.com/rails/rails/pull/52313,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:54+00:00,0,2048,stop,9268,7491,98,0,0.0030161,fc2426f05649e470,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+23,25,https://github.com/rails/rails/pull/52670,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:54+00:00,0,2048,stop,21265,7491,105,0,0.0150481,c4b30c120d9ae1b5,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+24,26,https://github.com/rails/rails/pull/13660,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:54+00:00,0,2048,stop,8442,7491,57,0,0.0019851,cf253deee982908b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+25,27,https://github.com/rails/rails/pull/52849,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:55+00:00,0,2048,stop,12906,7491,98,0,0.0066541,9e299af2209742aa,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+26,28,https://github.com/rails/rails/pull/45353,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:55+00:00,0,2048,stop,14647,7491,99,0,0.0084001,bbfbc8d2c892bb1a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+27,29,https://github.com/rails/rails/pull/18797,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:56+00:00,0,2048,stop,8950,7491,83,0,0.0026231,99a62c8c49ba2c47,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+28,30,https://github.com/rails/rails/pull/43464,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:56+00:00,0,2048,stop,8143,7491,83,0,0.0018161,a4a401f90010f66a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+29,31,https://github.com/rails/rails/pull/14882,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:56+00:00,0,2048,stop,10871,7491,108,0,0.0046691,2d5aaed67c2b17fb,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+30,32,https://github.com/rails/rails/pull/52824,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:56+00:00,0,2048,stop,12641,7491,90,0,0.0063491,a5e4db3df93e383f,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+31,33,https://github.com/rails/rails/pull/31806,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:56+00:00,0,2048,stop,10107,7491,83,0,0.0037801,5cf55ab8e516b0a9,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+32,34,https://github.com/rails/rails/pull/51026,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'manageable_number_of_changed_lines', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:56+00:00,0,2048,stop,8347,7491,92,0,0.0020651,3b9fd99277ae99e0,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""manageable_number_of_changed_lines"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+33,35,https://github.com/rails/rails/pull/44626,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:56+00:00,0,2048,stop,9624,7491,94,0,0.0033521,cef2dda07c2ebfa2,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+34,36,https://github.com/rails/rails/pull/45522,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:57+00:00,0,2048,stop,8723,7491,64,0,0.0023011,f084306c7fa368f9,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+35,37,https://github.com/rails/rails/pull/53006,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:57+00:00,0,2048,stop,9202,7491,120,0,0.0030601,b1b31a29bfeefb29,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""clear_pr_title"",
+    ""clear_commit_message"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+36,38,https://github.com/rails/rails/pull/41642,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:57+00:00,0,2048,stop,8562,7491,99,0,0.0023151,64fa7892432dd2ba,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+37,39,https://github.com/rails/rails/pull/42166,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:57+00:00,0,2048,stop,9282,7491,90,0,0.0029901,e5a4d3c9e583efb5,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+38,40,https://github.com/rails/rails/pull/28046,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:58+00:00,0,2048,stop,10472,7491,85,0,0.0041551,1edbac821be744f7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+39,41,https://github.com/rails/rails/pull/18799,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:58+00:00,0,2048,stop,8454,7491,83,0,0.0021271,2899c971785cb801,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+40,42,https://github.com/rails/rails/pull/44349,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:58+00:00,0,2048,stop,12362,7491,90,0,0.0060701,14b6122cf2bcda98,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+41,43,https://github.com/rails/rails/pull/44993,no,"['solution_incorrect_or_inefficient', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:58+00:00,0,2048,stop,9602,7491,89,0,0.0033051,19b863a9ac0721c7,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""solution_incorrect_or_inefficient"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_commit_message""]
+}
+```"
+42,44,https://github.com/huggingface/transformers/pull/7018,no,"['unclear_or_missing_pr_description', 'pr_not_aligned_with_issue']","['clear_pr_title', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:58+00:00,0,2048,stop,9833,7491,74,0,0.0034611,64133b777b77c201,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""pr_not_aligned_with_issue""],
+  ""green_flags"": [""clear_pr_title"", ""manageable_number_of_changed_lines""]
+}
+```"
+43,45,https://github.com/huggingface/transformers/pull/12953,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:59+00:00,0,2048,stop,8976,7491,103,0,0.0027491,4c1d671047ff0c14,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+44,46,https://github.com/huggingface/transformers/pull/9532,yes,"['unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:59+00:00,0,2048,stop,9506,7491,90,0,0.0032141,2f5b37a495e9546c,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""good_code_quality""]
+}
+```"
+45,47,https://github.com/huggingface/transformers/pull/13888,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:59+00:00,0,2048,stop,8329,7491,87,0,0.0020221,9a90d12c866cb51b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+46,48,https://github.com/huggingface/transformers/pull/11569,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:59+00:00,0,2048,stop,13005,7491,92,0,0.0067231,7a54002572c47619,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+47,49,https://github.com/huggingface/transformers/pull/15482,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:06:59+00:00,0,2048,stop,11354,7491,88,0,0.0050521,fe5e9c8c935b0f54,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+48,50,https://github.com/huggingface/transformers/pull/18069,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:00+00:00,0,2048,stop,11271,7491,76,0,0.0049091,f4b71ea4ffdd6c63,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""manageable_number_of_changed_lines"", ""good_code_quality""]
+}
+```"
+49,51,https://github.com/huggingface/transformers/pull/23409,no,"['unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'missing_or_inadequate_test_cases']","['clear_pr_title', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:00+00:00,0,2048,stop,10982,7491,95,0,0.0047151,86ea70545cd8a752,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_pr_title"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+50,52,https://github.com/huggingface/transformers/pull/5792,no,"['unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'large_number_of_changed_lines']","['clear_alignment_with_issue', 'includes_test_cases', 'clear_pr_title', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:00+00:00,0,2048,stop,16877,7491,118,0,0.0107251,c555ca1c5f16c106,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""unclear_or_missing_pr_description"",
+    ""unclear_or_missing_commit_messages"",
+    ""large_number_of_changed_lines""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""clear_pr_title"",
+    ""good_code_quality""
+  ]
+}
+```"
+51,53,https://github.com/huggingface/transformers/pull/2192,no,"['unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:00+00:00,0,2048,stop,9491,7491,77,0,0.0031341,2ba95d61fce2d6e7,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines""]
+}
+```"
+52,54,https://github.com/huggingface/transformers/pull/11524,yes,['unclear_or_missing_commit_messages'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:01+00:00,0,2048,stop,8360,7491,86,0,0.0020481,f75b884264e3fe76,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}
+```"
+53,55,https://github.com/huggingface/transformers/pull/11994,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:01+00:00,0,2048,stop,12608,7491,83,0,0.0062811,06811eaddb8dbdc6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}
+```"
+54,56,https://github.com/huggingface/transformers/pull/17324,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:01+00:00,0,2048,stop,12008,7491,99,0,0.0057611,48d7f830174b85b8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+55,57,https://github.com/huggingface/transformers/pull/3100,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description']","['clear_pr_title', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:01+00:00,0,2048,stop,8787,7491,74,0,0.0024151,5c8e52969aa5612b,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_pr_title"", ""manageable_number_of_changed_lines""]
+}
+```"
+56,58,https://github.com/huggingface/transformers/pull/5558,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:01+00:00,0,2048,stop,10037,7491,92,0,0.0037551,74ee3e4fbf39d530,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+57,59,https://github.com/huggingface/transformers/pull/12514,no,"['unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:01+00:00,0,2048,stop,22334,7491,122,0,0.0162021,17d1e27afa70148a,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""unclear_or_missing_pr_description"",
+    ""unclear_or_missing_commit_messages"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""good_code_quality""
+  ]
+}
+```"
+58,60,https://github.com/huggingface/transformers/pull/24785,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:02+00:00,0,2048,stop,10948,7491,96,0,0.0046861,78469c75989879f9,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+59,61,https://github.com/huggingface/transformers/pull/19464,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:02+00:00,0,2048,stop,8641,7491,94,0,0.0023691,39b9ec9b2ae41aa2,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+60,62,https://github.com/huggingface/transformers/pull/6098,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:02+00:00,0,2048,stop,9568,7491,76,0,0.0032061,9ea49e3c6fa7f33d,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""good_code_quality""]
+}
+```"
+61,63,https://github.com/huggingface/transformers/pull/26771,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:02+00:00,0,2048,stop,9773,7491,69,0,0.0033761,35632a6849183bd3,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+62,64,https://github.com/huggingface/transformers/pull/9978,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description']","['includes_test_cases', 'manageable_number_of_changed_lines', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:03+00:00,0,2048,stop,8675,7491,99,0,0.0024281,1342e720a183c8fe,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_commit_message""
+  ]
+}
+```"
+63,65,https://github.com/huggingface/transformers/pull/23999,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:03+00:00,0,2048,stop,9357,7491,92,0,0.0030751,29bd039813fb66da,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+64,66,https://github.com/huggingface/transformers/pull/23156,yes,['large_number_of_changed_lines'],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:03+00:00,0,2048,stop,17463,7491,83,0,0.0111361,84f2f107e76410e5,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""large_number_of_changed_lines""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+65,67,https://github.com/huggingface/transformers/pull/24324,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases']","['clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:03+00:00,0,2048,stop,9017,7491,98,0,0.0027651,9c3cd9cc073a137a,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+66,68,https://github.com/huggingface/transformers/pull/6847,yes,"['unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:04+00:00,0,2048,stop,8053,7491,107,0,0.0018461,c6833d1882930de1,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+67,69,https://github.com/huggingface/transformers/pull/9673,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:05+00:00,0,2048,stop,9596,7491,94,0,0.0033241,30890f18b04dc077,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+68,70,https://github.com/huggingface/transformers/pull/17614,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:05+00:00,0,2048,stop,10353,7491,92,0,0.0040711,30f5bbf61d8635e3,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+69,71,https://github.com/huggingface/transformers/pull/29446,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:05+00:00,0,2048,stop,10527,7491,76,0,0.0041651,fe6eee5c3826f190,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}
+```"
+70,72,https://github.com/huggingface/transformers/pull/7872,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:06+00:00,0,2048,stop,11841,7491,76,0,0.0054791,a60770f039b6a7be,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+71,73,https://github.com/huggingface/transformers/pull/21772,yes,"['unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:06+00:00,0,2048,stop,11396,7491,93,0,0.0051191,5fdc8f0122c71c57,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate""]
+}
+```"
+72,74,https://github.com/huggingface/transformers/pull/9988,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:06+00:00,0,2048,stop,19751,7491,99,0,0.0135041,57c5d24c30e0fc01,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""good_code_quality""
+  ]
+}
+```"
+73,75,https://github.com/huggingface/transformers/pull/13824,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:07+00:00,0,2048,stop,11348,7491,76,0,0.0049861,1ad3b4b4b94a0531,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+74,76,https://github.com/huggingface/transformers/pull/20282,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:07+00:00,0,2048,stop,8766,7491,86,0,0.0024541,6c9bb75ce6f176da,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""good_code_quality""]
+}
+```"
+75,77,https://github.com/huggingface/transformers/pull/7947,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['includes_test_cases', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:07+00:00,0,2048,stop,9846,7491,94,0,0.0035741,345e2c2ffe3c9c20,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""includes_test_cases"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+76,78,https://github.com/huggingface/transformers/pull/598,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:08+00:00,0,2048,stop,9411,7491,69,0,0.0030141,ce929b999b628172,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+77,79,https://github.com/huggingface/transformers/pull/8016,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:08+00:00,0,2048,stop,10578,7491,96,0,0.0043161,f35c83ff1acf3b81,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+78,80,https://github.com/huggingface/transformers/pull/2955,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'clear_pr_title', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:08+00:00,0,2048,stop,8794,7491,81,0,0.0024571,20459003c4e849cb,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+79,81,https://github.com/huggingface/transformers/pull/26789,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:08+00:00,0,2048,stop,8703,7491,76,0,0.0023411,f44b63cb986e0611,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}
+```"
+80,82,https://github.com/huggingface/transformers/pull/4773,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:08+00:00,0,2048,stop,8224,7491,85,0,0.0019071,0f324dd1dfa9a8fe,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+81,83,https://github.com/huggingface/transformers/pull/18419,no,"['unclear_or_missing_commit_messages', 'large_number_of_changed_lines', 'missing_or_inadequate_test_cases']","['clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:09+00:00,0,2048,stop,11842,7491,110,0,0.0056501,493620b5b0a33a5b,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""unclear_or_missing_commit_messages"",
+    ""large_number_of_changed_lines"",
+    ""missing_or_inadequate_test_cases""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+82,84,https://github.com/huggingface/transformers/pull/5141,yes,['unclear_or_missing_commit_messages'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:10+00:00,0,2048,stop,8447,7491,81,0,0.0021101,db64264ab03fb47c,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate""]
+}
+```"
+83,85,https://github.com/huggingface/transformers/pull/21965,no,"['unclear_or_missing_commit_messages', 'missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:10+00:00,0,2048,stop,11516,7491,112,0,0.0053341,24cb4f741572c7ea,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""unclear_or_missing_commit_messages"",
+    ""missing_or_inadequate_test_cases"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""manageable_number_of_changed_lines""
+  ]
+}
+```"
+84,86,https://github.com/huggingface/transformers/pull/17656,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:10+00:00,0,2048,stop,10322,7491,85,0,0.0040051,b91a73ac3501196c,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+85,87,https://github.com/huggingface/transformers/pull/11596,yes,"['unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:10+00:00,0,2048,stop,9247,7491,91,0,0.0029601,a69bd1c8266b664f,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+86,88,https://github.com/huggingface/transformers/pull/18585,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:10+00:00,0,2048,stop,12412,7491,96,0,0.0061501,656fe54bb7e7e26b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+87,89,https://github.com/huggingface/transformers/pull/26091,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:11+00:00,0,2048,stop,8938,7491,83,0,0.0026111,526213aba4552298,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}
+```"
+88,90,https://github.com/huggingface/transformers/pull/12514,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:11+00:00,0,2048,stop,14273,7491,79,0,0.0079261,281b3ddaa4cf39b7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""good_code_quality""]
+}
+```"
+89,91,https://github.com/huggingface/transformers/pull/18051,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:11+00:00,0,2048,stop,10106,7491,85,0,0.0037891,5aba56b64bd60bc7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+90,92,https://github.com/huggingface/transformers/pull/26685,yes,['unclear_or_missing_commit_messages'],"['clear_alignment_with_issue', 'clear_pr_title', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:12+00:00,0,2048,stop,10760,7491,72,0,0.0043781,6708e642d12712df,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""manageable_number_of_changed_lines""]
+}
+```"
+91,93,https://github.com/huggingface/transformers/pull/18851,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:12+00:00,0,2048,stop,10399,7491,99,0,0.0041521,f5d89280a5470297,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+92,94,https://github.com/huggingface/transformers/pull/27141,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description']","['includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:12+00:00,0,2048,stop,11767,7491,90,0,0.0054751,d8e6faf4c246c946,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate""]
+}
+```"
+93,95,https://github.com/huggingface/transformers/pull/10920,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:12+00:00,0,2048,stop,9725,7491,92,0,0.0034431,3ef46bdbaea55838,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+94,96,https://github.com/huggingface/transformers/pull/12449,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:13+00:00,0,2048,stop,9506,7491,101,0,0.0032691,159c6af4ccbcbb14,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+95,97,https://github.com/huggingface/transformers/pull/28149,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:13+00:00,0,2048,stop,8705,7491,84,0,0.0023831,96d50a202b5be12b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""manageable_number_of_changed_lines""]
+}
+```"
+96,98,https://github.com/huggingface/transformers/pull/9584,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:14+00:00,0,2048,stop,9343,7491,99,0,0.0030961,eca59ca25430a5fe,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+97,99,https://github.com/huggingface/transformers/pull/9299,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:15+00:00,0,2048,stop,9503,7491,69,0,0.0031061,dda59dea8f38fdf3,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""manageable_number_of_changed_lines""]
+}
+```"
+98,100,https://github.com/huggingface/transformers/pull/31082,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:15+00:00,0,2048,stop,10264,7491,92,0,0.0039821,73875b91d97d57c6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+99,101,https://github.com/huggingface/transformers/pull/6929,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:15+00:00,0,2048,stop,10022,7491,101,0,0.0037851,2f208b850641ffb0,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_pr_title"", ""clear_commit_message"", ""manageable_number_of_changed_lines""]
+}
+```"
+100,102,https://github.com/huggingface/transformers/pull/13617,no,"['unclear_or_missing_commit_messages', 'breaks_compatibility', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:15+00:00,0,2048,stop,8717,7491,105,0,0.0025001,32dfccc95da7af65,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_commit_messages"", ""breaks_compatibility"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+101,103,https://github.com/huggingface/transformers/pull/28984,no,"['unclear_or_missing_pr_title', 'unclear_or_missing_commit_messages', 'missing_or_inadequate_test_cases', 'poor_code_quality', 'solution_incorrect_or_inefficient']","['clear_pr_description', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:16+00:00,0,2048,stop,12015,7491,136,0,0.0059531,1a90ef0d178ebc57,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""unclear_or_missing_pr_title"",
+    ""unclear_or_missing_commit_messages"",
+    ""missing_or_inadequate_test_cases"",
+    ""poor_code_quality"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_pr_description"",
+    ""manageable_number_of_changed_lines"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+102,104,https://github.com/huggingface/transformers/pull/7356,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:17+00:00,0,2048,stop,8640,7491,96,0,0.0023781,d4aac045f25a7ec2,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+103,105,https://github.com/huggingface/transformers/pull/22564,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:17+00:00,0,2048,stop,9393,7491,87,0,0.0030861,b0791a98fdc2a862,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+104,106,https://github.com/huggingface/transformers/pull/5310,no,"['missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:18+00:00,0,2048,stop,8500,7491,83,0,0.0021731,e5b5515897f4ae22,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}
+```"
+105,107,https://github.com/huggingface/transformers/pull/18601,no,"['solution_incorrect_or_inefficient', 'unclear_or_missing_pr_description']","['clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:19+00:00,0,2048,stop,9805,7491,84,0,0.0034831,a272c430ca29c0e2,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""solution_incorrect_or_inefficient"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}
+```"
+106,108,https://github.com/huggingface/transformers/pull/17190,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:20+00:00,0,2048,stop,10222,7491,121,0,0.0040851,c6bfe7551f502ba1,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""clear_pr_title"",
+    ""clear_commit_message"",
+    ""manageable_number_of_changed_lines""
+  ]
+}
+```"
+107,109,https://github.com/huggingface/transformers/pull/27924,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:20+00:00,0,2048,stop,16820,7491,96,0,0.0105581,a6a02facb24fbdf9,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+108,110,https://github.com/huggingface/transformers/pull/26238,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:20+00:00,0,2048,stop,10208,7491,90,0,0.0039161,cc9f8544be151971,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+109,111,https://github.com/huggingface/transformers/pull/25308,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:21+00:00,0,2048,stop,9854,7491,94,0,0.0035821,e1435ac03000dae3,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+110,112,https://github.com/huggingface/transformers/pull/18924,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:22+00:00,0,2048,stop,11240,7491,85,0,0.0049231,3fc20f6ac937e959,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""high_contributor_acceptance_rate""]
+}
+```"
+111,113,https://github.com/huggingface/transformers/pull/20707,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:22+00:00,0,2048,stop,9969,7491,92,0,0.0036871,f2a415d247ae1072,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+112,114,https://github.com/huggingface/transformers/pull/30726,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:23+00:00,0,2048,stop,9595,7491,85,0,0.0032781,88366f668c648ade,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+113,115,https://github.com/huggingface/transformers/pull/15009,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'manageable_number_of_changed_lines', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:24+00:00,0,2048,stop,10946,7491,94,0,0.0046741,428507ff2c1c5983,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""manageable_number_of_changed_lines"", ""good_code_quality""]
+}
+```"
+114,116,https://github.com/huggingface/transformers/pull/5740,no,"['breaks_compatibility', 'missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:25+00:00,0,2048,stop,15320,7491,103,0,0.0090931,fc60a5dfca5b2ba9,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""breaks_compatibility"",
+    ""missing_or_inadequate_test_cases"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}
+```"
+115,117,https://github.com/eslint/eslint/pull/13451,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:25+00:00,0,2048,stop,22483,7491,99,0,0.0162361,2ed1d0d1e7e93ee0,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+116,118,https://github.com/eslint/eslint/pull/16314,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:25+00:00,0,2048,stop,10248,7491,99,0,0.0040011,dc15193f9c59db66,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+117,119,https://github.com/eslint/eslint/pull/14580,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:25+00:00,0,2048,stop,12191,7491,83,0,0.0058641,9b0e1671c59a52e6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}
+```"
+118,120,https://github.com/eslint/eslint/pull/9348,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:27+00:00,0,2048,stop,12319,7491,99,0,0.0060721,b4f140740a62b388,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+119,121,https://github.com/eslint/eslint/pull/19417,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:27+00:00,0,2048,stop,9342,7491,92,0,0.0030601,15bd43c894fcda6d,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+120,122,https://github.com/eslint/eslint/pull/18021,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:27+00:00,0,2048,stop,14545,7491,99,0,0.0082981,e02197136b2afef3,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+121,123,https://github.com/eslint/eslint/pull/344,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:27+00:00,0,2048,stop,11590,7491,83,0,0.0052631,c7afc302bb0f6b85,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+122,124,https://github.com/eslint/eslint/pull/12205,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:27+00:00,0,2048,stop,9720,7491,99,0,0.0034731,5b9c44a525355b29,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+123,125,https://github.com/eslint/eslint/pull/15495,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:29+00:00,0,2048,stop,10736,7491,99,0,0.0044891,1e26e42fb8ea9368,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+124,126,https://github.com/eslint/eslint/pull/16539,no,['pr_not_aligned_with_issue'],"['includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:29+00:00,0,2048,stop,11067,7491,100,0,0.0048251,3c98f383a8bb440b,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue""],
+  ""green_flags"": [""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+125,127,https://github.com/eslint/eslint/pull/17945,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:29+00:00,0,2048,stop,13932,7491,119,0,0.0077851,517748ff53263c54,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+126,128,https://github.com/eslint/eslint/pull/16563,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:29+00:00,0,2048,stop,20671,7491,78,0,0.0143191,bcf870c4d651dcc6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+127,129,https://github.com/eslint/eslint/pull/18419,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:29+00:00,0,2048,stop,8586,7491,80,0,0.0022441,1d492fd0cf45eec3,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+128,130,https://github.com/eslint/eslint/pull/4424,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message', 'manageable_number_of_changed_lines', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:29+00:00,0,2048,stop,8166,7491,87,0,0.0018591,810bfe126db34a04,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_commit_message"", ""manageable_number_of_changed_lines"", ""good_code_quality""]
+}
+```"
+129,131,https://github.com/eslint/eslint/pull/18716,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:30+00:00,0,2048,stop,11751,7491,119,0,0.0056041,03b9a595784c439f,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+130,132,https://github.com/eslint/eslint/pull/17829,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'manageable_number_of_changed_lines', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:30+00:00,0,2048,stop,8557,7491,83,0,0.0022301,beccd4995b58717c,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""manageable_number_of_changed_lines"", ""good_code_quality""]
+}
+```"
+131,133,https://github.com/eslint/eslint/pull/8713,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:31+00:00,0,2048,stop,12054,7491,99,0,0.0058071,0c46fafe00fe9439,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+132,134,https://github.com/eslint/eslint/pull/915,no,"['low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:31+00:00,0,2048,stop,9159,7491,101,0,0.0029221,00d349b03ec70216,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+133,135,https://github.com/eslint/eslint/pull/12816,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:31+00:00,0,2048,stop,11554,7491,92,0,0.0052721,a10d56fccd34ba32,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+134,136,https://github.com/eslint/eslint/pull/16611,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:31+00:00,0,2048,stop,9584,7491,99,0,0.0033371,85d7e90bd81632eb,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+135,137,https://github.com/eslint/eslint/pull/10381,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:32+00:00,0,2048,stop,15088,7491,83,0,0.0087611,42fcc41fa2a874e6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+136,138,https://github.com/eslint/eslint/pull/11657,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:32+00:00,0,2048,stop,12759,7491,83,0,0.0064321,1b415043cc0d7025,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+137,139,https://github.com/eslint/eslint/pull/12987,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:32+00:00,0,2048,stop,19610,7491,87,0,0.0133031,99d163a2aaa779e6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+138,140,https://github.com/eslint/eslint/pull/19287,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:33+00:00,0,2048,stop,8995,7491,64,0,0.0025731,7aa91c0d92dae3eb,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+139,141,https://github.com/eslint/eslint/pull/19300,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:33+00:00,0,2048,stop,8987,7491,85,0,0.0026701,33cef0ba7ef501fa,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+140,142,https://github.com/eslint/eslint/pull/14702,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:33+00:00,0,2048,stop,10691,7491,99,0,0.0044441,109d544d79c33078,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+141,143,https://github.com/eslint/eslint/pull/8563,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:34+00:00,0,2048,stop,9085,7491,90,0,0.0027931,0b44d351a8a6fe0b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+142,144,https://github.com/eslint/eslint/pull/19533,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:34+00:00,0,2048,stop,10243,7491,92,0,0.0039611,9e0035f49cb6764d,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+143,145,https://github.com/eslint/eslint/pull/14335,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:34+00:00,0,2048,stop,11370,7491,83,0,0.0050431,cc2ddc15b8adfa26,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+144,146,https://github.com/eslint/eslint/pull/10571,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:34+00:00,0,2048,stop,12384,7491,99,0,0.0061371,b21c171d7ea2d8ad,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""good_code_quality""
+  ]
+}
+```"
+145,147,https://github.com/eslint/eslint/pull/18586,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:35+00:00,0,2048,stop,9208,7491,99,0,0.0029611,cb59e30697397f53,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+146,148,https://github.com/eslint/eslint/pull/17282,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:35+00:00,0,2048,stop,16123,7491,71,0,0.0097361,08582cccd0884442,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}
+```"
+147,149,https://github.com/eslint/eslint/pull/17909,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:36+00:00,0,2048,stop,13100,7491,119,0,0.0069531,d7537c1464c7d717,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+148,150,https://github.com/eslint/eslint/pull/639,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:36+00:00,0,2048,stop,9870,7491,83,0,0.0035431,f87799518f8f6617,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+149,151,https://github.com/eslint/eslint/pull/5278,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:36+00:00,0,2048,stop,20292,7491,87,0,0.0139851,1d5b3686ab532128,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+150,152,https://github.com/eslint/eslint/pull/19402,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:36+00:00,0,2048,stop,10345,7491,83,0,0.0040181,fd62ce271c588d5c,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}
+```"
+151,153,https://github.com/eslint/eslint/pull/19010,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:36+00:00,0,2048,stop,10431,7491,92,0,0.0041491,025b359c6de873d6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+152,154,https://github.com/eslint/eslint/pull/19274,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:37+00:00,0,2048,stop,8710,7491,83,0,0.0023831,57190e214fa98583,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""manageable_number_of_changed_lines""]
+}
+```"
+153,155,https://github.com/eslint/eslint/pull/12935,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:37+00:00,0,2048,stop,9929,7491,90,0,0.0036371,4725c8d3573370d7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+154,156,https://github.com/eslint/eslint/pull/18211,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:38+00:00,0,2048,stop,12916,7491,90,0,0.0066241,ca18d94840bc10bd,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+155,157,https://github.com/eslint/eslint/pull/18812,no,"['solution_incorrect_or_inefficient', 'missing_or_inadequate_test_cases']","['clear_pr_title', 'clear_pr_description', 'clear_alignment_with_issue']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:38+00:00,0,2048,stop,8059,7491,78,0,0.0017071,9f3967dcf87e6468,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""solution_incorrect_or_inefficient"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_pr_title"", ""clear_pr_description"", ""clear_alignment_with_issue""]
+}
+```"
+156,158,https://github.com/eslint/eslint/pull/4643,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:38+00:00,0,2048,stop,8141,7491,85,0,0.0018241,179ef98a17a30fbf,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+157,159,https://github.com/eslint/eslint/pull/526,no,"['unclear_or_missing_pr_title', 'unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:38+00:00,0,2048,stop,7996,7491,97,0,0.0017391,0a7c70e1120a0fb3,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_title"", ""unclear_or_missing_pr_description"", ""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines""]
+}
+```"
+158,160,https://github.com/eslint/eslint/pull/8343,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:39+00:00,0,2048,stop,15407,7491,90,0,0.0091151,27a155592ece1246,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+159,161,https://github.com/eslint/eslint/pull/11731,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:39+00:00,0,2048,stop,9255,7491,99,0,0.0030081,f847138238438ee0,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+160,162,https://github.com/eslint/eslint/pull/13056,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:39+00:00,0,2048,stop,10604,7491,90,0,0.0043121,295673993060e725,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+161,163,https://github.com/eslint/eslint/pull/19236,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:39+00:00,0,2048,stop,11342,7491,92,0,0.0050601,0becb37d93cd8c13,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+162,164,https://github.com/eslint/eslint/pull/487,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:39+00:00,0,2048,stop,10299,7491,102,0,0.0040671,c8bb060b58d6b97c,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+163,165,https://github.com/eslint/eslint/pull/964,no,"['low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:40+00:00,0,2048,stop,10135,7491,101,0,0.0038981,0465a4cf821b9653,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+164,166,https://github.com/eslint/eslint/pull/7930,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:41+00:00,0,2048,stop,9255,7491,99,0,0.0030081,46962198a96ccba8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+165,167,https://github.com/eslint/eslint/pull/12333,no,"['missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:41+00:00,0,2048,stop,9466,7491,106,0,0.0032541,384ea88943854f96,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+166,168,https://github.com/eslint/eslint/pull/1381,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:41+00:00,0,2048,stop,9879,7491,91,0,0.0035921,f7f9894d84f4c2fd,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+167,169,https://github.com/mui/material-ui/pull/19648,yes,['breaks_compatibility'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:42+00:00,0,2048,stop,15317,7491,87,0,0.0090101,3a242a2839425393,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""breaks_compatibility""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}
+```"
+168,170,https://github.com/mui/material-ui/pull/22494,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:43+00:00,0,2048,stop,9519,7491,85,0,0.0032021,629f3114e989ece0,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+169,171,https://github.com/mui/material-ui/pull/37463,yes,['unclear_or_missing_commit_messages'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:43+00:00,0,2048,stop,9069,7491,93,0,0.0027921,7129ef6bf5534692,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}
+```"
+170,172,https://github.com/mui/material-ui/pull/21458,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:43+00:00,0,2048,stop,8983,7491,66,0,0.0025711,1d11e9b110c42238,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+171,173,https://github.com/mui/material-ui/pull/19072,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:43+00:00,0,2048,stop,9296,7491,76,0,0.0029341,d0aa5c42b7c4dcd0,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""good_code_quality""]
+}
+```"
+172,174,https://github.com/mui/material-ui/pull/915,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:44+00:00,0,2048,stop,8231,7491,76,0,0.0018691,70d7884494f275fb,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""manageable_number_of_changed_lines""]
+}
+```"
+173,175,https://github.com/mui/material-ui/pull/6764,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:44+00:00,0,2048,stop,8315,7491,85,0,0.0019981,0f7636438a685477,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+174,176,https://github.com/mui/material-ui/pull/30114,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:44+00:00,0,2048,stop,9153,7491,73,0,0.0027761,06b7c3d93c75fad1,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+175,177,https://github.com/mui/material-ui/pull/2476,no,"['large_number_of_changed_lines', 'low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases']","['clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'clear_alignment_with_issue']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:45+00:00,0,2048,stop,19239,7491,117,0,0.0130821,5b237ad1b3e97a4a,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""large_number_of_changed_lines"",
+    ""low_contributor_acceptance_rate"",
+    ""missing_or_inadequate_test_cases""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""clear_alignment_with_issue""
+  ]
+}
+```"
+176,178,https://github.com/mui/material-ui/pull/34408,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate', 'good_code_quality', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:45+00:00,0,2048,stop,8801,7491,92,0,0.0025191,1f17844ca9431e4c,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate"", ""good_code_quality"", ""manageable_number_of_changed_lines""]
+}
+```"
+177,179,https://github.com/mui/material-ui/pull/20803,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:45+00:00,0,2048,stop,8104,7491,93,0,0.0018271,83d7a021919f50a5,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate""]
+}
+```"
+178,180,https://github.com/mui/material-ui/pull/24489,yes,['unclear_or_missing_commit_messages'],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:46+00:00,0,2048,stop,18417,7491,86,0,0.0121051,10d430f3e89be14d,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""manageable_number_of_changed_lines"", ""good_code_quality""]
+}
+```"
+179,181,https://github.com/mui/material-ui/pull/19390,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:46+00:00,0,2048,stop,8254,7491,89,0,0.0019571,327b82ccf2b618b7,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+180,182,https://github.com/mui/material-ui/pull/22300,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:48+00:00,0,2048,stop,8081,7491,57,0,0.0016241,bcd44a2aaba9ed43,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+181,183,https://github.com/mui/material-ui/pull/15412,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:49+00:00,0,2048,stop,12732,7491,92,0,0.0064501,6e952895497763cd,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+182,184,https://github.com/mui/material-ui/pull/31136,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:49+00:00,0,2048,stop,8536,7491,57,0,0.0020791,9c628b24292aac7b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+183,185,https://github.com/mui/material-ui/pull/28118,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:49+00:00,0,2048,stop,8165,7491,66,0,0.0017531,454bf649214fe83b,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""high_contributor_acceptance_rate""]
+}
+```"
+184,186,https://github.com/mui/material-ui/pull/25689,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:50+00:00,0,2048,stop,11801,7491,76,0,0.0054391,a4c2e7e9537474cc,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+185,187,https://github.com/mui/material-ui/pull/23263,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:50+00:00,0,2048,stop,9747,7491,103,0,0.0035201,e7c75de9e6ddc4b8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+186,188,https://github.com/mui/material-ui/pull/1279,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:51+00:00,0,2048,stop,8408,7491,79,0,0.0020611,d3dc0f0c700a1eea,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+187,189,https://github.com/mui/material-ui/pull/29888,yes,['unclear_or_missing_commit_messages'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:51+00:00,0,2048,stop,8961,7491,86,0,0.0026491,5adc110f876e3595,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""good_code_quality""]
+}
+```"
+188,190,https://github.com/mui/material-ui/pull/45471,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:51+00:00,0,2048,stop,8998,7491,119,0,0.0028511,c0cb04e207537215,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+189,191,https://github.com/mui/material-ui/pull/38989,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:51+00:00,0,2048,stop,10283,7491,101,0,0.0040461,7266dd4a236ad2d0,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""good_code_quality"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+190,192,https://github.com/mui/material-ui/pull/45941,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:51+00:00,0,2048,stop,8863,7491,85,0,0.0025461,f22947d193516bde,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+191,193,https://github.com/mui/material-ui/pull/39692,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:52+00:00,0,2048,stop,8587,7491,62,0,0.0021551,e9409045fde59382,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""manageable_number_of_changed_lines""]
+}
+```"
+192,194,https://github.com/mui/material-ui/pull/38086,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:53+00:00,0,2048,stop,10251,7491,92,0,0.0039691,7d9f6828fa7df008,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+193,195,https://github.com/mui/material-ui/pull/19122,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:53+00:00,0,2048,stop,15788,7491,64,0,0.0093661,88b1e9fad797602f,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}
+```"
+194,196,https://github.com/mui/material-ui/pull/17661,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:54+00:00,0,2048,stop,8632,7491,86,0,0.0023201,c969eb3540200875,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""good_code_quality""]
+}
+```"
+195,197,https://github.com/mui/material-ui/pull/7084,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:54+00:00,0,2048,stop,9603,7491,99,0,0.0033561,ba58a7ef6ee0931c,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+196,198,https://github.com/mui/material-ui/pull/20287,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:55+00:00,0,2048,stop,9485,7491,98,0,0.0032331,9775d2ea6a0cab12,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""manageable_number_of_changed_lines"", ""good_code_quality""]
+}
+```"
+197,199,https://github.com/mui/material-ui/pull/27689,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:56+00:00,0,2048,stop,9217,7491,92,0,0.0029351,9ac0ec6ef6b1757e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+198,200,https://github.com/mui/material-ui/pull/17192,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:56+00:00,0,2048,stop,8101,7491,89,0,0.0018041,a32452f9cf1c5f6f,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+199,201,https://github.com/mui/material-ui/pull/43640,yes,['unclear_or_missing_commit_messages'],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:56+00:00,0,2048,stop,8321,7491,86,0,0.0020091,4b330280e4c43458,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""manageable_number_of_changed_lines"", ""good_code_quality""]
+}
+```"
+200,202,https://github.com/mui/material-ui/pull/3963,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_alignment_with_issue']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:56+00:00,0,2048,stop,7951,7491,93,0,0.0016741,a5cf84e420ad0896,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_alignment_with_issue""]
+}
+```"
+201,203,https://github.com/mui/material-ui/pull/38548,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:56+00:00,0,2048,stop,9346,7491,69,0,0.0029491,3a92ac38fea77dad,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_commit_message"", ""manageable_number_of_changed_lines""]
+}
+```"
+202,204,https://github.com/mui/material-ui/pull/37510,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:57+00:00,0,2048,stop,10207,7491,81,0,0.0038701,087c6ca39f9e33d4,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate""]
+}
+```"
+203,205,https://github.com/mui/material-ui/pull/23297,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:57+00:00,0,2048,stop,14286,7491,85,0,0.0079691,b5cf26e1296735f2,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+204,206,https://github.com/mui/material-ui/pull/3640,no,"['missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'clear_commit_message', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:58+00:00,0,2048,stop,8410,7491,90,0,0.0021181,23dcf52a8c9947b0,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_pr_title"", ""clear_commit_message"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+205,207,https://github.com/mui/material-ui/pull/41928,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:58+00:00,0,2048,stop,8473,7491,69,0,0.0020761,a882c8c4a7bd77da,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+206,208,https://github.com/mui/material-ui/pull/28242,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:07:59+00:00,0,2048,stop,11450,7491,110,0,0.0052581,6bfb2c1b837b4bfc,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""good_code_quality"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+207,209,https://github.com/mui/material-ui/pull/15953,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:00+00:00,0,2048,stop,8943,7491,90,0,0.0026511,3b9cf437432cd595,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+208,210,https://github.com/mui/material-ui/pull/11861,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:00+00:00,0,2048,stop,8740,7491,87,0,0.0024331,907c7f552f2f98be,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+209,211,https://github.com/mui/material-ui/pull/39600,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:01+00:00,0,2048,stop,9610,7491,99,0,0.0033631,992431f8f7bbc898,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+210,212,https://github.com/mui/material-ui/pull/4595,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'manageable_number_of_changed_lines', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:02+00:00,0,2048,stop,9253,7491,91,0,0.0029661,495ad9eb7a776fc5,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""manageable_number_of_changed_lines"", ""good_code_quality""]
+}
+```"
+211,213,https://github.com/mui/material-ui/pull/28735,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:02+00:00,0,2048,stop,8812,7491,69,0,0.0024151,e81fda3b963d604d,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+212,214,https://github.com/mui/material-ui/pull/16072,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:02+00:00,0,2048,stop,8750,7491,78,0,0.0023981,b43be5c7670c1a46,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+213,215,https://github.com/mui/material-ui/pull/35047,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:02+00:00,0,2048,stop,9210,7491,85,0,0.0028931,a4041719d8b802a4,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+214,216,https://github.com/mui/material-ui/pull/14358,no,"['solution_incorrect_or_inefficient', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:03+00:00,0,2048,stop,8919,7491,78,0,0.0025671,ae7fde6be6afe086,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""solution_incorrect_or_inefficient"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+215,217,https://github.com/mui/material-ui/pull/37163,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:04+00:00,0,2048,stop,10273,7491,69,0,0.0038761,cb183955fe950856,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+216,218,https://github.com/mui/material-ui/pull/5677,no,"['low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'clear_pr_description', 'clear_alignment_with_issue', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:04+00:00,0,2048,stop,11002,7491,121,0,0.0048651,69b5d3b2c51bdfa2,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""low_contributor_acceptance_rate"",
+    ""missing_or_inadequate_test_cases"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines""
+  ]
+}
+```"
+217,219,https://github.com/mui/material-ui/pull/24760,no,"['fails_tests', 'unclear_or_missing_pr_description']","['clear_pr_title', 'includes_test_cases', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:04+00:00,0,2048,stop,10220,7491,75,0,0.0038531,0e8afed6eddc86e0,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""fails_tests"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_pr_title"", ""includes_test_cases"", ""manageable_number_of_changed_lines""]
+}
+```"
+218,220,https://github.com/mui/material-ui/pull/19809,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'poor_code_quality', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:05+00:00,0,2048,stop,8670,7491,112,0,0.0024881,df1d06dfefa5a003,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""poor_code_quality"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""manageable_number_of_changed_lines""
+  ]
+}
+```"
+219,221,https://github.com/pallets/flask/pull/4624,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:05+00:00,0,2048,stop,16871,7491,119,0,0.0107241,85c0c3fae8ba41da,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+220,222,https://github.com/pallets/flask/pull/4666,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:06+00:00,0,2048,stop,14692,7491,119,0,0.0085451,f4dab1a04f922263,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+221,223,https://github.com/pallets/flask/pull/2362,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:07+00:00,0,2048,stop,9385,7491,119,0,0.0032381,4516fd051dc8aae7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+222,224,https://github.com/pallets/flask/pull/2223,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:07+00:00,0,2048,stop,9844,7491,90,0,0.0035521,da2a8d4735805c5a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+223,225,https://github.com/pallets/flask/pull/2939,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:07+00:00,0,2048,stop,8797,7491,90,0,0.0025051,4a794b9be8174625,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+224,226,https://github.com/pallets/flask/pull/4935,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:08+00:00,0,2048,stop,10285,7491,99,0,0.0040381,c1230d5c85e07535,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+225,227,https://github.com/pallets/flask/pull/5659,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:08+00:00,0,2048,stop,10188,7491,94,0,0.0039161,33923a2c6eb3ba34,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+226,228,https://github.com/pallets/flask/pull/2350,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:09+00:00,0,2048,stop,11025,7491,99,0,0.0047781,bc73eb9748a4d01e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+227,229,https://github.com/pallets/flask/pull/3985,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:09+00:00,0,2048,stop,8685,7491,83,0,0.0023581,ea50f56710fe60ff,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""manageable_number_of_changed_lines""]
+}
+```"
+228,230,https://github.com/pallets/flask/pull/3434,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:09+00:00,0,2048,stop,10104,7491,92,0,0.0038221,f68ceaa964261a31,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+229,231,https://github.com/pallets/flask/pull/2346,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:09+00:00,0,2048,stop,8682,7491,92,0,0.0024001,a0718ef868ae833f,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+230,232,https://github.com/pallets/flask/pull/4722,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:10+00:00,0,2048,stop,12779,7491,92,0,0.0064971,af24aed6a1b1da8a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+231,233,https://github.com/pallets/flask/pull/3235,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:10+00:00,0,2048,stop,11383,7491,83,0,0.0050561,9594d1b77841d63e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+232,234,https://github.com/pallets/flask/pull/3391,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:10+00:00,0,2048,stop,10640,7491,85,0,0.0043231,ea7fb298fac36e28,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+233,235,https://github.com/pallets/flask/pull/2592,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:10+00:00,0,2048,stop,8884,7491,92,0,0.0026021,58596616624ea182,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+234,236,https://github.com/pallets/flask/pull/1766,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:11+00:00,0,2048,stop,10618,7491,76,0,0.0042561,3454469ce412dd8a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""manageable_number_of_changed_lines""]
+}
+```"
+235,237,https://github.com/pallets/flask/pull/4779,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:11+00:00,0,2048,stop,9901,7491,94,0,0.0036291,6b374cc0f080f07a,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+236,238,https://github.com/pallets/flask/pull/3923,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:11+00:00,0,2048,stop,12472,7491,119,0,0.0063251,52ff628f4d933f44,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+237,239,https://github.com/pallets/flask/pull/2089,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:12+00:00,0,2048,stop,8314,7491,92,0,0.0020321,f1391839cd384808,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+238,240,https://github.com/pallets/flask/pull/4998,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:12+00:00,0,2048,stop,9483,7491,110,0,0.0032911,9d2904c8c333b840,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality"",
+    ""manageable_number_of_changed_lines"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+239,241,https://github.com/pallets/flask/pull/4579,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:12+00:00,0,2048,stop,11862,7491,83,0,0.0055351,cfc4b3179d786de0,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+240,242,https://github.com/pallets/flask/pull/1450,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:13+00:00,0,2048,stop,8396,7491,87,0,0.0020891,f66a0701c78477f7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+241,243,https://github.com/pallets/flask/pull/4412,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:13+00:00,0,2048,stop,10745,7491,69,0,0.0043481,8d53e213664273ee,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+242,244,https://github.com/pallets/flask/pull/4577,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:14+00:00,0,2048,stop,13895,7491,99,0,0.0076481,59025009e205d4dc,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+243,245,https://github.com/pallets/flask/pull/3916,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:14+00:00,0,2048,stop,8139,7491,69,0,0.0017421,5b4f060e72866cd7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+244,246,https://github.com/pallets/flask/pull/4055,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:14+00:00,0,2048,stop,10004,7491,99,0,0.0037571,5e0b75acf66d4ae5,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+245,247,https://github.com/pallets/flask/pull/1532,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:14+00:00,0,2048,stop,8070,7491,69,0,0.0016731,d3936f08b93c4afd,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_commit_message"", ""manageable_number_of_changed_lines""]
+}
+```"
+246,248,https://github.com/pallets/flask/pull/3456,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:14+00:00,0,2048,stop,8830,7491,90,0,0.0025381,ff5fbef78f2c22c9,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+247,249,https://github.com/pallets/flask/pull/4318,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'manageable_number_of_changed_lines', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:14+00:00,0,2048,stop,8543,7491,83,0,0.0022161,9b84b49dc86305e5,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""manageable_number_of_changed_lines"", ""good_code_quality""]
+}
+```"
+248,250,https://github.com/pallets/flask/pull/4350,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'poor_code_quality']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:15+00:00,0,2048,stop,8903,7491,127,0,0.0027961,e178b6556dd9b83e,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""poor_code_quality""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""manageable_number_of_changed_lines""
+  ]
+}
+```"
+249,251,https://github.com/pallets/flask/pull/4576,no,"['solution_incorrect_or_inefficient', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:15+00:00,0,2048,stop,10406,7491,94,0,0.0041341,32605672b13c8ce2,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""solution_incorrect_or_inefficient"", ""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}
+```"
+250,252,https://github.com/pallets/flask/pull/4342,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:16+00:00,0,2048,stop,8363,7491,103,0,0.0021361,68aca474585a1ad2,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+251,253,https://github.com/pallets/flask/pull/4881,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:16+00:00,0,2048,stop,8530,7491,73,0,0.0021531,ad7b1cd2147e41a0,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+252,254,https://github.com/pallets/flask/pull/1028,no,"['low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases', 'poor_code_quality']","['clear_pr_title', 'clear_alignment_with_issue', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:16+00:00,0,2048,stop,9205,7491,109,0,0.0030081,1ffaaf22c0aabe02,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""low_contributor_acceptance_rate"",
+    ""missing_or_inadequate_test_cases"",
+    ""poor_code_quality""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines""
+  ]
+}
+```"
+253,255,https://github.com/pallets/flask/pull/5200,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:16+00:00,0,2048,stop,10093,7491,99,0,0.0038461,70f85d83f51965ea,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+254,256,https://github.com/pallets/flask/pull/4651,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:17+00:00,0,2048,stop,7970,7491,64,0,0.0015481,536bb4732cdf09f6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+255,257,https://github.com/pallets/flask/pull/3693,no,"['unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases', 'large_number_of_changed_lines', 'poor_code_quality', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:17+00:00,0,2048,stop,12297,7491,122,0,0.0061651,06e14519dc453f62,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""unclear_or_missing_pr_description"",
+    ""missing_or_inadequate_test_cases"",
+    ""large_number_of_changed_lines"",
+    ""poor_code_quality"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+256,258,https://github.com/pallets/flask/pull/4407,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:17+00:00,0,2048,stop,10039,7491,119,0,0.0038921,89b1f6a9da34d278,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+257,259,https://github.com/pallets/flask/pull/3238,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:18+00:00,0,2048,stop,7881,7491,69,0,0.0014841,9b3d68637ee64d93,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+258,260,https://github.com/pallets/flask/pull/3942,no,"['missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'clear_pr_title', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:18+00:00,0,2048,stop,8403,7491,112,0,0.0022211,444a32176c49edbc,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""clear_pr_title"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines""
+  ]
+}
+```"
+259,261,https://github.com/pallets/flask/pull/1873,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:19+00:00,0,2048,stop,8162,7491,64,0,0.0017401,4258dce5e5ab0dd8,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}
+```"
+260,262,https://github.com/pallets/flask/pull/300,no,"['pr_not_aligned_with_issue', 'low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases']",['manageable_number_of_changed_lines'],ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:19+00:00,0,2048,stop,8000,7491,77,0,0.0016431,94d8f52093a41b02,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""low_contributor_acceptance_rate"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""manageable_number_of_changed_lines""]
+}
+```"
+261,263,https://github.com/pallets/flask/pull/5544,no,"['solution_incorrect_or_inefficient', 'low_contributor_acceptance_rate']","['clear_pr_title', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:20+00:00,0,2048,stop,8947,7491,78,0,0.0025951,b7009c04163c7c39,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""solution_incorrect_or_inefficient"", ""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_pr_title"", ""clear_commit_message"", ""manageable_number_of_changed_lines""]
+}
+```"
+262,264,https://github.com/pallets/flask/pull/1404,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description']","['clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:20+00:00,0,2048,stop,8973,7491,69,0,0.0025761,f6569bbc922932be,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+263,265,https://github.com/pallets/flask/pull/3458,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:20+00:00,0,2048,stop,8621,7491,90,0,0.0023291,6da9e1f6bcc04a7a,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+264,266,https://github.com/pallets/flask/pull/1584,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message', 'manageable_number_of_changed_lines', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:20+00:00,0,2048,stop,9019,7491,76,0,0.0026571,7101acaec1e499db,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_commit_message"", ""manageable_number_of_changed_lines"", ""good_code_quality""]
+}
+```"
+265,267,https://github.com/pallets/flask/pull/4158,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:21+00:00,0,2048,stop,9417,7491,83,0,0.0030901,6e596fc0bc20dc8e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}
+```"
+266,268,https://github.com/pallets/flask/pull/2262,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:21+00:00,0,2048,stop,8441,7491,89,0,0.0021441,646292458a539e3e,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""high_contributor_acceptance_rate""]
+}
+```"
+267,269,https://github.com/pallets/flask/pull/5705,no,"['missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient', 'breaks_compatibility']","['clear_pr_title', 'clear_pr_description', 'clear_alignment_with_issue']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:21+00:00,0,2048,stop,15330,7491,103,0,0.0091031,dcf637839bb15236,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""solution_incorrect_or_inefficient"",
+    ""breaks_compatibility""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_alignment_with_issue""
+  ]
+}
+```"
+268,270,https://github.com/pallets/flask/pull/2425,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:22+00:00,0,2048,stop,8038,7491,71,0,0.0016511,c262b468a1d967e7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+269,271,https://github.com/pallets/flask/pull/4202,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:22+00:00,0,2048,stop,8308,7491,83,0,0.0019811,5218e7fb22178a11,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+270,272,https://github.com/pallets/flask/pull/2463,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:22+00:00,0,2048,stop,9372,7491,83,0,0.0030451,42b14b8252a1b451,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+271,273,https://github.com/react-hook-form/react-hook-form/pull/7938,no,"['unclear_or_missing_pr_description', 'low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'includes_test_cases', 'manageable_number_of_changed_lines']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:23+00:00,0,2048,stop,8673,7491,109,0,0.0024761,01815316d9f351ab,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""unclear_or_missing_pr_description"",
+    ""low_contributor_acceptance_rate"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines""
+  ]
+}
+```"
+272,274,https://github.com/react-hook-form/react-hook-form/pull/12194,yes,['large_number_of_changed_lines'],"['clear_alignment_with_issue', 'includes_test_cases', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:23+00:00,0,2048,stop,20791,7491,90,0,0.0144991,bb322bac9ef17ed7,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""large_number_of_changed_lines""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]
+}
+```"
+273,275,https://github.com/react-hook-form/react-hook-form/pull/9758,no,"['unclear_or_missing_pr_description', 'large_number_of_changed_lines', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:23+00:00,0,2048,stop,25332,7491,120,0,0.0191901,3bcdd2ada7e917fe,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""unclear_or_missing_pr_description"",
+    ""large_number_of_changed_lines"",
+    ""unclear_or_missing_commit_messages""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""good_code_quality""
+  ]
+}
+```"
+274,276,https://github.com/react-hook-form/react-hook-form/pull/7781,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:24+00:00,0,2048,stop,11579,7491,99,0,0.0053321,75400fbeab095762,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+275,277,https://github.com/react-hook-form/react-hook-form/pull/457,no,"['missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:24+00:00,0,2048,stop,8178,7491,99,0,0.0019311,9ddf4d5507f1c9f6,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+276,278,https://github.com/react-hook-form/react-hook-form/pull/1106,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:25+00:00,0,2048,stop,8441,7491,103,0,0.0022141,30dbc0602df79767,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+277,279,https://github.com/react-hook-form/react-hook-form/pull/3334,no,"['unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'includes_test_cases', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:25+00:00,0,2048,stop,9154,7491,89,0,0.0028571,1428740d4cf3038c,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_pr_title"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]
+}
+```"
+278,280,https://github.com/react-hook-form/react-hook-form/pull/4402,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:26+00:00,0,2048,stop,8084,7491,89,0,0.0017871,4e51219b7ba921da,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+279,281,https://github.com/react-hook-form/react-hook-form/pull/11353,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:26+00:00,0,2048,stop,10114,7491,83,0,0.0037871,1a98c9ba2fedc386,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+280,282,https://github.com/react-hook-form/react-hook-form/pull/2586,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:26+00:00,0,2048,stop,10917,7491,95,0,0.0046501,9870707a20e8d6b6,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+281,283,https://github.com/react-hook-form/react-hook-form/pull/161,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:27+00:00,0,2048,stop,8840,7491,94,0,0.0025681,4ac42e94e734d3ee,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+282,284,https://github.com/react-hook-form/react-hook-form/pull/12295,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:28+00:00,0,2048,stop,8811,7491,92,0,0.0025291,7b32c7e735a5a1b3,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+283,285,https://github.com/react-hook-form/react-hook-form/pull/2789,no,"['unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'large_number_of_changed_lines', 'solution_incorrect_or_inefficient']","['includes_test_cases', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:28+00:00,0,2048,stop,20366,7491,112,0,0.0141841,826c02928b329bbf,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""unclear_or_missing_pr_description"",
+    ""unclear_or_missing_commit_messages"",
+    ""large_number_of_changed_lines"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate""
+  ]
+}
+```"
+284,286,https://github.com/react-hook-form/react-hook-form/pull/12689,yes,['unclear_or_missing_commit_messages'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:28+00:00,0,2048,stop,8699,7491,95,0,0.0024321,fa623ef10d7dd810,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate"", ""good_code_quality""]
+}
+```"
+285,287,https://github.com/react-hook-form/react-hook-form/pull/10881,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:29+00:00,0,2048,stop,8023,7491,57,0,0.0015661,c34419373bd17377,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"
+286,288,https://github.com/react-hook-form/react-hook-form/pull/2300,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:29+00:00,0,2048,stop,8675,7491,86,0,0.0023631,0604ba82aeab5965,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+287,289,https://github.com/react-hook-form/react-hook-form/pull/3145,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:30+00:00,0,2048,stop,8953,7491,76,0,0.0025911,1581f4ef17dfd412,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+288,290,https://github.com/react-hook-form/react-hook-form/pull/11355,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:30+00:00,0,2048,stop,8446,7491,83,0,0.0021191,a898f1db8807eb13,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+289,291,https://github.com/react-hook-form/react-hook-form/pull/2263,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:32+00:00,0,2048,stop,8101,7491,96,0,0.0018391,4546f07551cd24b3,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+290,292,https://github.com/react-hook-form/react-hook-form/pull/12743,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:32+00:00,0,2048,stop,8692,7491,96,0,0.0024301,cce7c970ad9ab246,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+291,293,https://github.com/react-hook-form/react-hook-form/pull/1033,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:33+00:00,0,2048,stop,8767,7491,92,0,0.0024851,de657a2e5fa650d0,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+292,294,https://github.com/react-hook-form/react-hook-form/pull/10328,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:33+00:00,0,2048,stop,9048,7491,108,0,0.0028461,46040f25423444a1,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}
+```"
+293,295,https://github.com/react-hook-form/react-hook-form/pull/1407,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['manageable_number_of_changed_lines', 'clear_pr_title']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:33+00:00,0,2048,stop,8755,7491,127,0,0.0026481,8d0ce758b436a1d8,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title""
+  ]
+}
+```"
+294,296,https://github.com/react-hook-form/react-hook-form/pull/2085,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:34+00:00,0,2048,stop,9313,7491,92,0,0.0030311,97521c593621fc90,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+295,297,https://github.com/react-hook-form/react-hook-form/pull/8608,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:34+00:00,0,2048,stop,8105,7491,88,0,0.0018031,4e4a29f34b758c56,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+296,298,https://github.com/react-hook-form/react-hook-form/pull/10505,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality', 'high_contributor_acceptance_rate']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:34+00:00,0,2048,stop,8332,7491,92,0,0.0020501,1ff0f0697bd6aa01,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality"", ""high_contributor_acceptance_rate""]
+}
+```"
+297,299,https://github.com/react-hook-form/react-hook-form/pull/11801,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'large_number_of_changed_lines', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:35+00:00,0,2048,stop,32914,7491,121,0,0.0267771,645f6f164fe2ea03,"```json
+{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""large_number_of_changed_lines"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}
+```"
+298,300,https://github.com/react-hook-form/react-hook-form/pull/1091,yes,"['unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_commit_message', 'good_code_quality']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:35+00:00,0,2048,stop,8675,7491,91,0,0.0023881,b5edbb73a699c407,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_commit_message"", ""good_code_quality""]
+}
+```"
+299,301,https://github.com/react-hook-form/react-hook-form/pull/12505,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,anthropic/claude-haiku-4.5,Anthropic,2026-12-25T18:08:35+00:00,0,2048,stop,12690,7491,86,0,0.0063781,11a96120a859a319,"```json
+{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}
+```"

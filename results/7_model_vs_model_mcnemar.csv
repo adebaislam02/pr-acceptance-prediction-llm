@@ -1,0 +1,49 @@
+run,condition,N,model_A,acc_A,model_B,acc_B,only_A_right,only_B_right,p,p_holm
+A,zero_shot,300,GPT-4o-mini,0.5167,Mistral Small 3.2-24B,0.6967,51,105,0.0,0.0001
+A,zero_shot,300,GPT-4o-mini,0.5167,Claude Haiku 4.5,0.69,57,109,0.0001,0.0003
+A,zero_shot,300,GPT-4o-mini,0.5167,DeepSeek R1-0528,0.7167,51,111,0.0,0.0
+A,zero_shot,300,Mistral Small 3.2-24B,0.6967,Claude Haiku 4.5,0.69,18,16,0.8642,0.9028
+A,zero_shot,300,Mistral Small 3.2-24B,0.6967,DeepSeek R1-0528,0.7167,19,25,0.4514,0.9028
+A,zero_shot,300,Claude Haiku 4.5,0.69,DeepSeek R1-0528,0.7167,16,24,0.2682,0.8046
+A,one_shot_merged,299,GPT-4o-mini,0.5686,Mistral Small 3.2-24B,0.6522,44,69,0.0235,0.0471
+A,one_shot_merged,299,GPT-4o-mini,0.5686,Claude Haiku 4.5,0.6689,45,75,0.0078,0.0314
+A,one_shot_merged,299,GPT-4o-mini,0.5686,DeepSeek R1-0528,0.7291,40,88,0.0,0.0002
+A,one_shot_merged,299,Mistral Small 3.2-24B,0.6522,Claude Haiku 4.5,0.6689,23,28,0.5758,0.5758
+A,one_shot_merged,299,Mistral Small 3.2-24B,0.6522,DeepSeek R1-0528,0.7291,19,42,0.0044,0.0222
+A,one_shot_merged,299,Claude Haiku 4.5,0.6689,DeepSeek R1-0528,0.7291,16,34,0.0153,0.046
+A,one_shot_unmerged,299,GPT-4o-mini,0.6187,Mistral Small 3.2-24B,0.6856,31,51,0.0352,0.141
+A,one_shot_unmerged,299,GPT-4o-mini,0.6187,Claude Haiku 4.5,0.7224,30,61,0.0015,0.0091
+A,one_shot_unmerged,299,GPT-4o-mini,0.6187,DeepSeek R1-0528,0.6488,44,53,0.4168,0.5086
+A,one_shot_unmerged,299,Mistral Small 3.2-24B,0.6856,Claude Haiku 4.5,0.7224,17,28,0.1352,0.4055
+A,one_shot_unmerged,299,Mistral Small 3.2-24B,0.6856,DeepSeek R1-0528,0.6488,44,33,0.2543,0.5086
+A,one_shot_unmerged,299,Claude Haiku 4.5,0.7224,DeepSeek R1-0528,0.6488,53,31,0.0214,0.1069
+A,few_shot,296,GPT-4o-mini,0.6453,Mistral Small 3.2-24B,0.7027,37,54,0.0929,0.4647
+A,few_shot,296,GPT-4o-mini,0.6453,Claude Haiku 4.5,0.7264,43,67,0.0279,0.1671
+A,few_shot,296,GPT-4o-mini,0.6453,DeepSeek R1-0528,0.6858,49,61,0.2942,0.8827
+A,few_shot,296,Mistral Small 3.2-24B,0.7027,Claude Haiku 4.5,0.7264,22,29,0.4011,0.8827
+A,few_shot,296,Mistral Small 3.2-24B,0.7027,DeepSeek R1-0528,0.6858,32,27,0.6029,0.8827
+A,few_shot,296,Claude Haiku 4.5,0.7264,DeepSeek R1-0528,0.6858,33,21,0.1337,0.5347
+B,zero_shot,300,GPT-4o-mini,0.6367,Mistral Small 3.2-24B,0.8533,23,88,0.0,0.0
+B,zero_shot,300,GPT-4o-mini,0.6367,Claude Haiku 4.5,0.8667,21,90,0.0,0.0
+B,zero_shot,300,GPT-4o-mini,0.6367,DeepSeek R1-0528,0.9167,13,97,0.0,0.0
+B,zero_shot,300,Mistral Small 3.2-24B,0.8533,Claude Haiku 4.5,0.8667,14,18,0.5966,0.5966
+B,zero_shot,300,Mistral Small 3.2-24B,0.8533,DeepSeek R1-0528,0.9167,6,25,0.0009,0.0026
+B,zero_shot,300,Claude Haiku 4.5,0.8667,DeepSeek R1-0528,0.9167,7,22,0.0081,0.0163
+B,one_shot_merged,299,GPT-4o-mini,0.7023,Mistral Small 3.2-24B,0.8462,16,59,0.0,0.0
+B,one_shot_merged,299,GPT-4o-mini,0.7023,Claude Haiku 4.5,0.8595,17,64,0.0,0.0
+B,one_shot_merged,299,GPT-4o-mini,0.7023,DeepSeek R1-0528,0.8963,18,76,0.0,0.0
+B,one_shot_merged,299,Mistral Small 3.2-24B,0.8462,Claude Haiku 4.5,0.8595,17,21,0.6271,0.6271
+B,one_shot_merged,299,Mistral Small 3.2-24B,0.8462,DeepSeek R1-0528,0.8963,14,29,0.0315,0.0946
+B,one_shot_merged,299,Claude Haiku 4.5,0.8595,DeepSeek R1-0528,0.8963,15,26,0.1173,0.2346
+B,one_shot_unmerged,299,GPT-4o-mini,0.7425,Mistral Small 3.2-24B,0.8696,12,50,0.0,0.0
+B,one_shot_unmerged,299,GPT-4o-mini,0.7425,Claude Haiku 4.5,0.8863,16,59,0.0,0.0
+B,one_shot_unmerged,299,GPT-4o-mini,0.7425,DeepSeek R1-0528,0.9197,8,61,0.0,0.0
+B,one_shot_unmerged,299,Mistral Small 3.2-24B,0.8696,Claude Haiku 4.5,0.8863,14,19,0.4869,0.4869
+B,one_shot_unmerged,299,Mistral Small 3.2-24B,0.8696,DeepSeek R1-0528,0.9197,9,24,0.0135,0.0406
+B,one_shot_unmerged,299,Claude Haiku 4.5,0.8863,DeepSeek R1-0528,0.9197,7,17,0.0639,0.1278
+B,few_shot,296,GPT-4o-mini,0.7399,Mistral Small 3.2-24B,0.8311,19,46,0.0011,0.0044
+B,few_shot,296,GPT-4o-mini,0.7399,Claude Haiku 4.5,0.8716,19,58,0.0,0.0
+B,few_shot,296,GPT-4o-mini,0.7399,DeepSeek R1-0528,0.8986,12,59,0.0,0.0
+B,few_shot,296,Mistral Small 3.2-24B,0.8311,Claude Haiku 4.5,0.8716,12,24,0.0652,0.1305
+B,few_shot,296,Mistral Small 3.2-24B,0.8311,DeepSeek R1-0528,0.8986,8,28,0.0012,0.0044
+B,few_shot,296,Claude Haiku 4.5,0.8716,DeepSeek R1-0528,0.8986,8,16,0.1516,0.1516

@@ -1,0 +1,785 @@
+run,model,condition,N,flag,colour,group,PRs_with_flag,times_predicted,precision,recall,F1
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,pr_not_aligned_with_issue,red,13 judgement flags,16,177,0.0678,0.75,0.1244
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,missing_or_inadequate_test_cases,red,13 judgement flags,102,128,0.3828,0.4804,0.4261
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,low_contributor_acceptance_rate,red,4 number flags,24,147,0.1633,1.0,0.2807
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,large_number_of_changed_lines,red,4 number flags,4,10,0.3,0.75,0.4286
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,unclear_or_missing_pr_title,red,13 judgement flags,34,21,0.381,0.2353,0.2909
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,unclear_or_missing_pr_description,red,13 judgement flags,113,34,0.6176,0.1858,0.2857
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,unclear_or_missing_commit_messages,red,13 judgement flags,33,20,0.45,0.2727,0.3396
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,poor_code_quality,red,13 judgement flags,5,0,0.0,0.0,0.0
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,fails_tests,red,3 discussion-influenced,4,1,1.0,0.25,0.4
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,breaks_compatibility,red,3 discussion-influenced,11,4,0.5,0.1818,0.2667
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,10,0.1,0.0263,0.0417
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,clear_alignment_with_issue,green,13 judgement flags,282,117,0.9658,0.4007,0.5664
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,includes_test_cases,green,13 judgement flags,151,141,0.6738,0.6291,0.6507
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,high_contributor_acceptance_rate,green,4 number flags,59,110,0.5364,1.0,0.6982
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,manageable_number_of_changed_lines,green,4 number flags,286,176,0.9545,0.5874,0.7273
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,clear_pr_title,green,13 judgement flags,265,190,0.9211,0.6604,0.7692
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,clear_pr_description,green,13 judgement flags,186,164,0.7866,0.6935,0.7371
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,clear_commit_message,green,13 judgement flags,241,179,0.8659,0.6432,0.7381
+"A: no comments, all definitions",GPT-4o-mini,zero_shot,300,good_code_quality,green,13 judgement flags,17,150,0.0667,0.5882,0.1198
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,130,0.0769,0.625,0.137
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,74,0.473,0.3431,0.3977
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,low_contributor_acceptance_rate,red,4 number flags,24,107,0.2243,1.0,0.3664
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,large_number_of_changed_lines,red,4 number flags,4,46,0.087,1.0,0.16
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,15,0.3333,0.1471,0.2041
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,48,0.5625,0.2411,0.3375
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,12,0.5,0.1818,0.2667
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,poor_code_quality,red,13 judgement flags,5,0,0.0,0.0,0.0
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,breaks_compatibility,red,3 discussion-influenced,11,5,0.4,0.1818,0.25
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,7,0.1429,0.0263,0.0444
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,clear_alignment_with_issue,green,13 judgement flags,281,167,0.9641,0.573,0.7188
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,includes_test_cases,green,13 judgement flags,150,138,0.7754,0.7133,0.7431
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,high_contributor_acceptance_rate,green,4 number flags,59,99,0.5051,0.8475,0.6329
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,manageable_number_of_changed_lines,green,4 number flags,285,224,0.9821,0.7719,0.8644
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,clear_pr_title,green,13 judgement flags,264,279,0.8961,0.947,0.9208
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,clear_pr_description,green,13 judgement flags,186,156,0.7436,0.6237,0.6784
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,clear_commit_message,green,13 judgement flags,240,231,0.8312,0.8,0.8153
+"A: no comments, all definitions",GPT-4o-mini,one_shot_merged,299,good_code_quality,green,13 judgement flags,17,37,0.027,0.0588,0.037
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,34,0.1471,0.3125,0.2
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,36,0.5556,0.1961,0.2899
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,low_contributor_acceptance_rate,red,4 number flags,24,67,0.3582,1.0,0.5275
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,large_number_of_changed_lines,red,4 number flags,4,25,0.16,1.0,0.2759
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,4,0.25,0.0294,0.0526
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,31,0.5806,0.1607,0.2517
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,9,0.7778,0.2121,0.3333
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,poor_code_quality,red,13 judgement flags,5,0,0.0,0.0,0.0
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,breaks_compatibility,red,3 discussion-influenced,11,3,0.3333,0.0909,0.1429
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,10,0.0,0.0,0.0
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,clear_alignment_with_issue,green,13 judgement flags,281,254,0.9646,0.8719,0.9159
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,includes_test_cases,green,13 judgement flags,151,198,0.702,0.9205,0.7966
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,high_contributor_acceptance_rate,green,4 number flags,59,146,0.3904,0.9661,0.5561
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,manageable_number_of_changed_lines,green,4 number flags,285,265,0.966,0.8982,0.9309
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,clear_pr_title,green,13 judgement flags,264,290,0.8897,0.9773,0.9314
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,clear_pr_description,green,13 judgement flags,186,198,0.7374,0.7849,0.7604
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,clear_commit_message,green,13 judgement flags,240,269,0.8327,0.9333,0.8802
+"A: no comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,good_code_quality,green,13 judgement flags,17,156,0.0705,0.6471,0.1272
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,pr_not_aligned_with_issue,red,13 judgement flags,16,46,0.1957,0.5625,0.2903
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,missing_or_inadequate_test_cases,red,13 judgement flags,99,111,0.4324,0.4848,0.4571
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,low_contributor_acceptance_rate,red,4 number flags,23,110,0.1909,0.913,0.3158
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,large_number_of_changed_lines,red,4 number flags,4,4,0.5,0.5,0.5
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,unclear_or_missing_pr_title,red,13 judgement flags,34,1,0.0,0.0,0.0
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,unclear_or_missing_pr_description,red,13 judgement flags,112,102,0.4608,0.4196,0.4393
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,unclear_or_missing_commit_messages,red,13 judgement flags,31,5,0.4,0.0645,0.1111
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,poor_code_quality,red,13 judgement flags,5,0,0.0,0.0,0.0
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,fails_tests,red,3 discussion-influenced,4,1,1.0,0.25,0.4
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,breaks_compatibility,red,3 discussion-influenced,11,4,0.5,0.1818,0.2667
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,solution_incorrect_or_inefficient,red,3 discussion-influenced,37,62,0.1613,0.2703,0.202
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,clear_alignment_with_issue,green,13 judgement flags,278,261,0.954,0.8957,0.9239
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,includes_test_cases,green,13 judgement flags,150,129,0.7907,0.68,0.7312
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,high_contributor_acceptance_rate,green,4 number flags,58,127,0.4173,0.9138,0.573
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,manageable_number_of_changed_lines,green,4 number flags,282,284,0.9577,0.9645,0.9611
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,clear_pr_title,green,13 judgement flags,261,295,0.8814,0.9962,0.9353
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,clear_pr_description,green,13 judgement flags,183,181,0.6851,0.6776,0.6813
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,clear_commit_message,green,13 judgement flags,240,112,0.8036,0.375,0.5114
+"A: no comments, all definitions",GPT-4o-mini,few_shot,296,good_code_quality,green,13 judgement flags,17,2,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,pr_not_aligned_with_issue,red,13 judgement flags,16,24,0.25,0.375,0.3
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,missing_or_inadequate_test_cases,red,13 judgement flags,102,24,0.9167,0.2157,0.3492
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,low_contributor_acceptance_rate,red,4 number flags,24,24,0.5417,0.5417,0.5417
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,large_number_of_changed_lines,red,4 number flags,4,3,0.3333,0.25,0.2857
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,unclear_or_missing_pr_title,red,13 judgement flags,34,7,0.5714,0.1176,0.1951
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,unclear_or_missing_pr_description,red,13 judgement flags,113,26,0.6538,0.1504,0.2446
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,unclear_or_missing_commit_messages,red,13 judgement flags,33,22,0.4545,0.303,0.3636
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,poor_code_quality,red,13 judgement flags,5,8,0.125,0.2,0.1538
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,fails_tests,red,3 discussion-influenced,4,1,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,breaks_compatibility,red,3 discussion-influenced,11,1,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,4,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,clear_alignment_with_issue,green,13 judgement flags,282,288,0.9514,0.9716,0.9614
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,includes_test_cases,green,13 judgement flags,151,169,0.8817,0.9868,0.9312
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,high_contributor_acceptance_rate,green,4 number flags,59,191,0.3089,1.0,0.472
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,manageable_number_of_changed_lines,green,4 number flags,286,263,0.9544,0.8776,0.9144
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,clear_pr_title,green,13 judgement flags,265,265,0.9094,0.9094,0.9094
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,clear_pr_description,green,13 judgement flags,186,198,0.7727,0.8226,0.7969
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,clear_commit_message,green,13 judgement flags,241,257,0.8638,0.9212,0.8916
+"A: no comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,good_code_quality,green,13 judgement flags,17,214,0.0607,0.7647,0.1126
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,43,0.1395,0.375,0.2034
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,52,0.9231,0.4706,0.6234
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,low_contributor_acceptance_rate,red,4 number flags,24,55,0.4,0.9167,0.557
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,large_number_of_changed_lines,red,4 number flags,4,16,0.125,0.5,0.2
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,3,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,97,0.6082,0.5268,0.5646
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,37,0.3784,0.4242,0.4
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,poor_code_quality,red,13 judgement flags,5,6,0.3333,0.4,0.3636
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,breaks_compatibility,red,3 discussion-influenced,11,4,0.5,0.1818,0.2667
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,4,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,clear_alignment_with_issue,green,13 judgement flags,281,258,0.9535,0.8754,0.9128
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,includes_test_cases,green,13 judgement flags,150,146,0.9795,0.9533,0.9662
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,high_contributor_acceptance_rate,green,4 number flags,59,135,0.437,1.0,0.6082
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,manageable_number_of_changed_lines,green,4 number flags,285,256,0.9727,0.8737,0.9205
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,clear_pr_title,green,13 judgement flags,264,277,0.9097,0.9545,0.9316
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,clear_pr_description,green,13 judgement flags,186,129,0.845,0.586,0.6921
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,clear_commit_message,green,13 judgement flags,240,248,0.8548,0.8833,0.8689
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,good_code_quality,green,13 judgement flags,17,65,0.0923,0.3529,0.1463
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,6,0.5,0.1875,0.2727
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,49,0.9184,0.4412,0.596
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,low_contributor_acceptance_rate,red,4 number flags,24,27,0.4444,0.5,0.4706
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,large_number_of_changed_lines,red,4 number flags,4,9,0.3333,0.75,0.4615
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,2,1.0,0.0588,0.1111
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,36,0.6667,0.2143,0.3243
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,11,0.5455,0.1818,0.2727
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,poor_code_quality,red,13 judgement flags,5,0,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,breaks_compatibility,red,3 discussion-influenced,11,2,0.5,0.0909,0.1538
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,2,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,clear_alignment_with_issue,green,13 judgement flags,281,295,0.9424,0.9893,0.9653
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,includes_test_cases,green,13 judgement flags,151,151,0.9801,0.9801,0.9801
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,high_contributor_acceptance_rate,green,4 number flags,59,199,0.2965,1.0,0.4574
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,manageable_number_of_changed_lines,green,4 number flags,285,284,0.9754,0.9719,0.9736
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,clear_pr_title,green,13 judgement flags,264,293,0.8942,0.9924,0.9408
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,clear_pr_description,green,13 judgement flags,186,195,0.7949,0.8333,0.8136
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,clear_commit_message,green,13 judgement flags,240,274,0.8285,0.9458,0.8833
+"A: no comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,good_code_quality,green,13 judgement flags,17,147,0.0816,0.7059,0.1463
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,pr_not_aligned_with_issue,red,13 judgement flags,16,4,0.25,0.0625,0.1
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,missing_or_inadequate_test_cases,red,13 judgement flags,99,139,0.6763,0.9495,0.7899
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,low_contributor_acceptance_rate,red,4 number flags,23,28,0.3571,0.4348,0.3922
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,large_number_of_changed_lines,red,4 number flags,4,10,0.3,0.75,0.4286
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,unclear_or_missing_pr_title,red,13 judgement flags,34,2,0.5,0.0294,0.0556
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,unclear_or_missing_pr_description,red,13 judgement flags,112,46,0.5652,0.2321,0.3291
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,unclear_or_missing_commit_messages,red,13 judgement flags,31,25,0.36,0.2903,0.3214
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,poor_code_quality,red,13 judgement flags,5,2,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,breaks_compatibility,red,3 discussion-influenced,11,2,0.5,0.0909,0.1538
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,solution_incorrect_or_inefficient,red,3 discussion-influenced,37,30,0.1,0.0811,0.0896
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,clear_alignment_with_issue,green,13 judgement flags,278,291,0.945,0.9892,0.9666
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,includes_test_cases,green,13 judgement flags,150,147,0.966,0.9467,0.9562
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,high_contributor_acceptance_rate,green,4 number flags,58,195,0.2974,1.0,0.4585
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,manageable_number_of_changed_lines,green,4 number flags,282,274,0.9781,0.9504,0.964
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,clear_pr_title,green,13 judgement flags,261,290,0.8862,0.9847,0.9328
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,clear_pr_description,green,13 judgement flags,183,212,0.7406,0.8579,0.7949
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,clear_commit_message,green,13 judgement flags,240,226,0.8451,0.7958,0.8197
+"A: no comments, all definitions",Mistral Small 3.2-24B,few_shot,296,good_code_quality,green,13 judgement flags,17,7,0.0,0.0,0.0
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,pr_not_aligned_with_issue,red,13 judgement flags,16,11,0.1818,0.125,0.1481
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,missing_or_inadequate_test_cases,red,13 judgement flags,102,33,0.9091,0.2941,0.4444
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,low_contributor_acceptance_rate,red,4 number flags,24,23,0.7826,0.75,0.766
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,large_number_of_changed_lines,red,4 number flags,4,0,0.0,0.0,0.0
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,unclear_or_missing_pr_title,red,13 judgement flags,34,0,0.0,0.0,0.0
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,unclear_or_missing_pr_description,red,13 judgement flags,113,5,0.6,0.0265,0.0508
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,unclear_or_missing_commit_messages,red,13 judgement flags,33,9,0.8889,0.2424,0.381
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,poor_code_quality,red,13 judgement flags,5,3,0.0,0.0,0.0
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,breaks_compatibility,red,3 discussion-influenced,11,3,0.3333,0.0909,0.1429
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,11,0.2727,0.0789,0.1224
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,clear_alignment_with_issue,green,13 judgement flags,282,281,0.9537,0.9504,0.952
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,includes_test_cases,green,13 judgement flags,151,140,1.0,0.9272,0.9622
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,high_contributor_acceptance_rate,green,4 number flags,59,211,0.2796,1.0,0.437
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,manageable_number_of_changed_lines,green,4 number flags,286,290,0.9517,0.965,0.9583
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,clear_pr_title,green,13 judgement flags,265,291,0.9003,0.9887,0.9424
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,clear_pr_description,green,13 judgement flags,186,213,0.7934,0.9086,0.8471
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,clear_commit_message,green,13 judgement flags,241,243,0.8848,0.8921,0.8884
+"A: no comments, all definitions",Claude Haiku 4.5,zero_shot,300,good_code_quality,green,13 judgement flags,17,275,0.0618,1.0,0.1164
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,14,0.2143,0.1875,0.2
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,67,0.9403,0.6176,0.7456
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,low_contributor_acceptance_rate,red,4 number flags,24,25,0.52,0.5417,0.5306
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,large_number_of_changed_lines,red,4 number flags,4,9,0.3333,0.75,0.4615
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,2,0.5,0.0294,0.0556
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,41,0.5854,0.2143,0.3137
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,20,0.45,0.2727,0.3396
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,poor_code_quality,red,13 judgement flags,5,5,0.0,0.0,0.0
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,fails_tests,red,3 discussion-influenced,4,1,0.0,0.0,0.0
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,breaks_compatibility,red,3 discussion-influenced,11,4,0.5,0.1818,0.2667
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,28,0.2857,0.2105,0.2424
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,clear_alignment_with_issue,green,13 judgement flags,281,273,0.9524,0.9253,0.9386
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,includes_test_cases,green,13 judgement flags,150,144,1.0,0.96,0.9796
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,high_contributor_acceptance_rate,green,4 number flags,59,137,0.4307,1.0,0.602
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,manageable_number_of_changed_lines,green,4 number flags,285,260,0.9923,0.9053,0.9468
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,clear_pr_title,green,13 judgement flags,264,287,0.892,0.9697,0.9292
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,clear_pr_description,green,13 judgement flags,186,165,0.8485,0.7527,0.7977
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,clear_commit_message,green,13 judgement flags,240,208,0.8846,0.7667,0.8214
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,good_code_quality,green,13 judgement flags,17,203,0.0542,0.6471,0.1
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,8,0.125,0.0625,0.0833
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,48,0.9167,0.4314,0.5867
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,low_contributor_acceptance_rate,red,4 number flags,24,30,0.6333,0.7917,0.7037
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,large_number_of_changed_lines,red,4 number flags,4,3,0.6667,0.5,0.5714
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,2,0.5,0.0294,0.0556
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,15,0.6667,0.0893,0.1575
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,27,0.4444,0.3636,0.4
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,poor_code_quality,red,13 judgement flags,5,3,0.0,0.0,0.0
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,fails_tests,red,3 discussion-influenced,4,2,0.0,0.0,0.0
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,breaks_compatibility,red,3 discussion-influenced,11,6,0.5,0.2727,0.3529
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,14,0.2857,0.1053,0.1538
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,clear_alignment_with_issue,green,13 judgement flags,281,290,0.9448,0.9751,0.9597
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,includes_test_cases,green,13 judgement flags,151,145,1.0,0.9603,0.9797
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,high_contributor_acceptance_rate,green,4 number flags,59,194,0.3041,1.0,0.4664
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,manageable_number_of_changed_lines,green,4 number flags,285,290,0.9655,0.9825,0.9739
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,clear_pr_title,green,13 judgement flags,264,280,0.8893,0.9432,0.9154
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,clear_pr_description,green,13 judgement flags,186,174,0.8678,0.8118,0.8389
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,clear_commit_message,green,13 judgement flags,240,227,0.8811,0.8333,0.8565
+"A: no comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,good_code_quality,green,13 judgement flags,17,236,0.0593,0.8235,0.1107
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,pr_not_aligned_with_issue,red,13 judgement flags,16,2,0.5,0.0625,0.1111
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,missing_or_inadequate_test_cases,red,13 judgement flags,99,108,0.8704,0.9495,0.9082
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,low_contributor_acceptance_rate,red,4 number flags,23,22,0.5455,0.5217,0.5333
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,large_number_of_changed_lines,red,4 number flags,4,5,0.4,0.5,0.4444
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,unclear_or_missing_pr_title,red,13 judgement flags,34,1,1.0,0.0294,0.0571
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,unclear_or_missing_pr_description,red,13 judgement flags,112,21,0.7619,0.1429,0.2406
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,unclear_or_missing_commit_messages,red,13 judgement flags,31,13,0.4615,0.1935,0.2727
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,poor_code_quality,red,13 judgement flags,5,5,0.0,0.0,0.0
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,breaks_compatibility,red,3 discussion-influenced,11,3,0.3333,0.0909,0.1429
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,solution_incorrect_or_inefficient,red,3 discussion-influenced,37,34,0.2059,0.1892,0.1972
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,clear_alignment_with_issue,green,13 judgement flags,278,289,0.9481,0.9856,0.9665
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,includes_test_cases,green,13 judgement flags,150,140,1.0,0.9333,0.9655
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,high_contributor_acceptance_rate,green,4 number flags,58,145,0.4,1.0,0.5714
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,manageable_number_of_changed_lines,green,4 number flags,282,286,0.9615,0.9752,0.9683
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,clear_pr_title,green,13 judgement flags,261,292,0.887,0.9923,0.9367
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,clear_pr_description,green,13 judgement flags,183,202,0.802,0.8852,0.8416
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,clear_commit_message,green,13 judgement flags,240,265,0.8377,0.925,0.8792
+"A: no comments, all definitions",Claude Haiku 4.5,few_shot,296,good_code_quality,green,13 judgement flags,17,176,0.0568,0.5882,0.1036
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,pr_not_aligned_with_issue,red,13 judgement flags,16,28,0.2143,0.375,0.2727
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,missing_or_inadequate_test_cases,red,13 judgement flags,102,83,0.9759,0.7941,0.8757
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,low_contributor_acceptance_rate,red,4 number flags,24,24,1.0,1.0,1.0
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,large_number_of_changed_lines,red,4 number flags,4,4,1.0,1.0,1.0
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,unclear_or_missing_pr_title,red,13 judgement flags,34,10,0.7,0.2059,0.3182
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,unclear_or_missing_pr_description,red,13 judgement flags,113,104,0.8173,0.7522,0.7834
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,unclear_or_missing_commit_messages,red,13 judgement flags,33,36,0.6389,0.697,0.6667
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,poor_code_quality,red,13 judgement flags,5,5,0.2,0.2,0.2
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,breaks_compatibility,red,3 discussion-influenced,11,26,0.1154,0.2727,0.1622
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,6,0.3333,0.0526,0.0909
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,clear_alignment_with_issue,green,13 judgement flags,282,268,0.9552,0.9078,0.9309
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,includes_test_cases,green,13 judgement flags,151,147,1.0,0.9735,0.9866
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,high_contributor_acceptance_rate,green,4 number flags,59,59,1.0,1.0,1.0
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,manageable_number_of_changed_lines,green,4 number flags,286,283,1.0,0.9895,0.9947
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,clear_pr_title,green,13 judgement flags,265,284,0.912,0.9774,0.9435
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,clear_pr_description,green,13 judgement flags,186,189,0.8677,0.8817,0.8747
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,clear_commit_message,green,13 judgement flags,241,231,0.9394,0.9004,0.9195
+"A: no comments, all definitions",DeepSeek R1-0528,zero_shot,300,good_code_quality,green,13 judgement flags,17,137,0.1022,0.8235,0.1818
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,21,0.2857,0.375,0.3243
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,76,0.9868,0.7353,0.8427
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,low_contributor_acceptance_rate,red,4 number flags,24,23,1.0,0.9583,0.9787
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,large_number_of_changed_lines,red,4 number flags,4,4,1.0,1.0,1.0
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,16,0.625,0.2941,0.4
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,101,0.8812,0.7946,0.8357
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,38,0.6053,0.697,0.6479
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,poor_code_quality,red,13 judgement flags,5,2,0.0,0.0,0.0
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,breaks_compatibility,red,3 discussion-influenced,11,20,0.15,0.2727,0.1935
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,3,0.3333,0.0263,0.0488
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,clear_alignment_with_issue,green,13 judgement flags,281,278,0.9568,0.9466,0.9517
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,includes_test_cases,green,13 judgement flags,150,147,1.0,0.98,0.9899
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,high_contributor_acceptance_rate,green,4 number flags,59,59,1.0,1.0,1.0
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,manageable_number_of_changed_lines,green,4 number flags,285,284,1.0,0.9965,0.9982
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,clear_pr_title,green,13 judgement flags,264,278,0.9137,0.9621,0.9373
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,clear_pr_description,green,13 judgement flags,186,197,0.8832,0.9355,0.9086
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,clear_commit_message,green,13 judgement flags,240,237,0.9198,0.9083,0.914
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,good_code_quality,green,13 judgement flags,17,114,0.0789,0.5294,0.1374
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,22,0.2727,0.375,0.3158
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,82,0.9756,0.7843,0.8696
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,low_contributor_acceptance_rate,red,4 number flags,24,24,1.0,1.0,1.0
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,large_number_of_changed_lines,red,4 number flags,4,4,1.0,1.0,1.0
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,11,0.6364,0.2059,0.3111
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,105,0.8667,0.8125,0.8387
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,32,0.6562,0.6364,0.6462
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,poor_code_quality,red,13 judgement flags,5,9,0.1111,0.2,0.1429
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,breaks_compatibility,red,3 discussion-influenced,11,31,0.129,0.3636,0.1905
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,9,0.2222,0.0526,0.0851
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,clear_alignment_with_issue,green,13 judgement flags,281,275,0.9564,0.9359,0.946
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,includes_test_cases,green,13 judgement flags,151,149,1.0,0.9868,0.9933
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,high_contributor_acceptance_rate,green,4 number flags,59,59,1.0,1.0,1.0
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,manageable_number_of_changed_lines,green,4 number flags,285,285,1.0,1.0,1.0
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,clear_pr_title,green,13 judgement flags,264,285,0.9088,0.9811,0.9435
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,clear_pr_description,green,13 judgement flags,186,193,0.8912,0.9247,0.9077
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,clear_commit_message,green,13 judgement flags,240,241,0.9129,0.9167,0.9148
+"A: no comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,good_code_quality,green,13 judgement flags,17,121,0.1157,0.8235,0.2029
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,pr_not_aligned_with_issue,red,13 judgement flags,16,16,0.3125,0.3125,0.3125
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,missing_or_inadequate_test_cases,red,13 judgement flags,99,92,0.9239,0.8586,0.8901
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,low_contributor_acceptance_rate,red,4 number flags,23,23,0.913,0.913,0.913
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,large_number_of_changed_lines,red,4 number flags,4,4,1.0,1.0,1.0
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,unclear_or_missing_pr_title,red,13 judgement flags,34,9,0.6667,0.1765,0.2791
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,unclear_or_missing_pr_description,red,13 judgement flags,112,81,0.9136,0.6607,0.7668
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,unclear_or_missing_commit_messages,red,13 judgement flags,31,22,0.5909,0.4194,0.4906
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,poor_code_quality,red,13 judgement flags,5,4,0.0,0.0,0.0
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,breaks_compatibility,red,3 discussion-influenced,11,19,0.3158,0.5455,0.4
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,solution_incorrect_or_inefficient,red,3 discussion-influenced,37,17,0.1765,0.0811,0.1111
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,overengineered_solution,red,13 judgement flags,6,2,0.0,0.0,0.0
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,clear_alignment_with_issue,green,13 judgement flags,278,278,0.9568,0.9568,0.9568
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,includes_test_cases,green,13 judgement flags,150,145,1.0,0.9667,0.9831
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,high_contributor_acceptance_rate,green,4 number flags,58,64,0.9062,1.0,0.9508
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,manageable_number_of_changed_lines,green,4 number flags,282,286,0.986,1.0,0.993
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,clear_pr_title,green,13 judgement flags,261,284,0.9014,0.9808,0.9394
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,clear_pr_description,green,13 judgement flags,183,213,0.8216,0.9563,0.8838
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,clear_commit_message,green,13 judgement flags,240,243,0.8971,0.9083,0.9027
+"A: no comments, all definitions",DeepSeek R1-0528,few_shot,296,good_code_quality,green,13 judgement flags,17,95,0.1368,0.7647,0.2321
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,pr_not_aligned_with_issue,red,13 judgement flags,16,149,0.0805,0.75,0.1455
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,missing_or_inadequate_test_cases,red,13 judgement flags,102,108,0.3796,0.402,0.3905
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,low_contributor_acceptance_rate,red,4 number flags,24,118,0.2034,1.0,0.338
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,negative_sentiment_in_comments,red,4 comment flags,25,24,0.5,0.48,0.4898
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,large_number_of_changed_lines,red,4 number flags,4,6,0.5,0.75,0.6
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,unclear_or_missing_pr_title,red,13 judgement flags,34,14,0.2857,0.1176,0.1667
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,unclear_or_missing_pr_description,red,13 judgement flags,113,23,0.6087,0.1239,0.2059
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,unclear_or_missing_commit_messages,red,13 judgement flags,33,14,0.4286,0.1818,0.2553
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,poor_code_quality,red,13 judgement flags,5,3,0.0,0.0,0.0
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,unresponsive_after_feedback,red,4 comment flags,7,5,0.0,0.0,0.0
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,fails_tests,red,3 discussion-influenced,4,9,0.2222,0.5,0.3077
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,breaks_compatibility,red,3 discussion-influenced,11,5,0.6,0.2727,0.375
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,17,0.4118,0.1842,0.2545
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,clear_alignment_with_issue,green,13 judgement flags,282,135,0.9852,0.4716,0.6379
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,includes_test_cases,green,13 judgement flags,151,172,0.6453,0.7351,0.6873
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,high_contributor_acceptance_rate,green,4 number flags,59,142,0.4155,1.0,0.5871
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,positive_sentiment_in_comments,green,4 comment flags,140,136,0.7574,0.7357,0.7464
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,manageable_number_of_changed_lines,green,4 number flags,286,138,0.9348,0.451,0.6085
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,clear_pr_title,green,13 judgement flags,265,254,0.9094,0.8717,0.8902
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,clear_pr_description,green,13 judgement flags,186,207,0.7391,0.8226,0.7786
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,clear_commit_message,green,13 judgement flags,241,216,0.8194,0.7344,0.7746
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,good_code_quality,green,13 judgement flags,17,183,0.0601,0.6471,0.11
+"B: with comments, all definitions",GPT-4o-mini,zero_shot,300,responsive_to_feedback,green,4 comment flags,104,48,0.7292,0.3365,0.4605
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,124,0.1048,0.8125,0.1857
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,83,0.4699,0.3824,0.4216
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,low_contributor_acceptance_rate,red,4 number flags,24,74,0.2973,0.9167,0.449
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,negative_sentiment_in_comments,red,4 comment flags,25,21,0.4286,0.36,0.3913
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,large_number_of_changed_lines,red,4 number flags,4,23,0.1304,0.75,0.2222
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,27,0.2593,0.2059,0.2295
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,74,0.5135,0.3393,0.4086
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,10,0.3,0.0909,0.1395
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,poor_code_quality,red,13 judgement flags,5,0,0.0,0.0,0.0
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,unresponsive_after_feedback,red,4 comment flags,7,4,0.25,0.1429,0.1818
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,fails_tests,red,3 discussion-influenced,4,3,0.3333,0.25,0.2857
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,breaks_compatibility,red,3 discussion-influenced,11,8,0.375,0.2727,0.3158
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,6,0.5,0.0789,0.1364
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,clear_alignment_with_issue,green,13 judgement flags,281,172,0.9767,0.5979,0.7417
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,includes_test_cases,green,13 judgement flags,150,141,0.7092,0.6667,0.6873
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,high_contributor_acceptance_rate,green,4 number flags,59,105,0.4857,0.8644,0.622
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,positive_sentiment_in_comments,green,4 comment flags,140,99,0.8182,0.5786,0.6778
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,manageable_number_of_changed_lines,green,4 number flags,285,206,0.966,0.6982,0.8106
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,clear_pr_title,green,13 judgement flags,264,269,0.8996,0.9167,0.9081
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,clear_pr_description,green,13 judgement flags,186,110,0.8091,0.4785,0.6014
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,clear_commit_message,green,13 judgement flags,240,249,0.8153,0.8458,0.8303
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,good_code_quality,green,13 judgement flags,17,25,0.12,0.1765,0.1429
+"B: with comments, all definitions",GPT-4o-mini,one_shot_merged,299,responsive_to_feedback,green,4 comment flags,103,64,0.7188,0.4466,0.5509
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,64,0.1562,0.625,0.25
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,51,0.549,0.2745,0.366
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,low_contributor_acceptance_rate,red,4 number flags,24,54,0.3704,0.8333,0.5128
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,negative_sentiment_in_comments,red,4 comment flags,25,27,0.4444,0.48,0.4615
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,large_number_of_changed_lines,red,4 number flags,4,16,0.1875,0.75,0.3
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,7,0.2857,0.0588,0.0976
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,25,0.56,0.125,0.2044
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,5,0.4,0.0606,0.1053
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,poor_code_quality,red,13 judgement flags,5,1,0.0,0.0,0.0
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,unresponsive_after_feedback,red,4 comment flags,7,4,0.5,0.2857,0.3636
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,fails_tests,red,3 discussion-influenced,4,4,0.25,0.25,0.25
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,breaks_compatibility,red,3 discussion-influenced,11,7,0.4286,0.2727,0.3333
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,27,0.4815,0.3421,0.4
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,clear_alignment_with_issue,green,13 judgement flags,281,245,0.9714,0.847,0.9049
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,includes_test_cases,green,13 judgement flags,151,197,0.6751,0.8808,0.7644
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,high_contributor_acceptance_rate,green,4 number flags,59,181,0.3094,0.9492,0.4667
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,positive_sentiment_in_comments,green,4 comment flags,139,206,0.6359,0.9424,0.7594
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,manageable_number_of_changed_lines,green,4 number flags,285,267,0.9663,0.9053,0.9348
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,clear_pr_title,green,13 judgement flags,264,289,0.8893,0.9735,0.9295
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,clear_pr_description,green,13 judgement flags,186,162,0.8025,0.6989,0.7471
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,clear_commit_message,green,13 judgement flags,240,270,0.8259,0.9292,0.8745
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,good_code_quality,green,13 judgement flags,17,138,0.0725,0.5882,0.129
+"B: with comments, all definitions",GPT-4o-mini,one_shot_unmerged,299,responsive_to_feedback,green,4 comment flags,104,50,0.7,0.3365,0.4545
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,pr_not_aligned_with_issue,red,13 judgement flags,16,63,0.2063,0.8125,0.3291
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,missing_or_inadequate_test_cases,red,13 judgement flags,99,100,0.5,0.5051,0.5025
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,low_contributor_acceptance_rate,red,4 number flags,23,92,0.2174,0.8696,0.3478
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,negative_sentiment_in_comments,red,4 comment flags,25,23,0.4348,0.4,0.4167
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,large_number_of_changed_lines,red,4 number flags,4,2,0.0,0.0,0.0
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,unclear_or_missing_pr_title,red,13 judgement flags,34,4,0.5,0.0588,0.1053
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,unclear_or_missing_pr_description,red,13 judgement flags,112,90,0.4778,0.3839,0.4257
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,unclear_or_missing_commit_messages,red,13 judgement flags,31,2,0.0,0.0,0.0
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,poor_code_quality,red,13 judgement flags,5,1,0.0,0.0,0.0
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,unresponsive_after_feedback,red,4 comment flags,7,0,0.0,0.0,0.0
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,fails_tests,red,3 discussion-influenced,4,1,0.0,0.0,0.0
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,breaks_compatibility,red,3 discussion-influenced,11,5,0.6,0.2727,0.375
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,solution_incorrect_or_inefficient,red,3 discussion-influenced,37,63,0.2381,0.4054,0.3
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,clear_alignment_with_issue,green,13 judgement flags,278,244,0.9754,0.8561,0.9119
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,includes_test_cases,green,13 judgement flags,150,119,0.8655,0.6867,0.7658
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,high_contributor_acceptance_rate,green,4 number flags,58,157,0.3185,0.8621,0.4651
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,positive_sentiment_in_comments,green,4 comment flags,137,131,0.7634,0.7299,0.7463
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,manageable_number_of_changed_lines,green,4 number flags,282,279,0.9498,0.9397,0.9447
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,clear_pr_title,green,13 judgement flags,261,292,0.887,0.9923,0.9367
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,clear_pr_description,green,13 judgement flags,183,181,0.7072,0.6995,0.7033
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,clear_commit_message,green,13 judgement flags,240,91,0.7802,0.2958,0.429
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,good_code_quality,green,13 judgement flags,17,5,0.0,0.0,0.0
+"B: with comments, all definitions",GPT-4o-mini,few_shot,296,responsive_to_feedback,green,4 comment flags,102,85,0.5765,0.4804,0.5241
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,pr_not_aligned_with_issue,red,13 judgement flags,16,54,0.1852,0.625,0.2857
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,missing_or_inadequate_test_cases,red,13 judgement flags,102,34,0.6765,0.2255,0.3382
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,low_contributor_acceptance_rate,red,4 number flags,24,33,0.5152,0.7083,0.5965
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,negative_sentiment_in_comments,red,4 comment flags,25,19,0.4737,0.36,0.4091
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,large_number_of_changed_lines,red,4 number flags,4,3,0.6667,0.5,0.5714
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,unclear_or_missing_pr_title,red,13 judgement flags,34,11,0.5455,0.1765,0.2667
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,unclear_or_missing_pr_description,red,13 judgement flags,113,43,0.5814,0.2212,0.3205
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,unclear_or_missing_commit_messages,red,13 judgement flags,33,28,0.2857,0.2424,0.2623
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,poor_code_quality,red,13 judgement flags,5,11,0.0909,0.2,0.125
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,unresponsive_after_feedback,red,4 comment flags,7,11,0.1818,0.2857,0.2222
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,breaks_compatibility,red,3 discussion-influenced,11,4,0.5,0.1818,0.2667
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,21,0.5714,0.3158,0.4068
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,overengineered_solution,red,13 judgement flags,6,2,0.0,0.0,0.0
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,clear_alignment_with_issue,green,13 judgement flags,282,281,0.9537,0.9504,0.952
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,includes_test_cases,green,13 judgement flags,151,180,0.8278,0.9868,0.9003
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,high_contributor_acceptance_rate,green,4 number flags,59,198,0.298,1.0,0.4591
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,positive_sentiment_in_comments,green,4 comment flags,140,141,0.8723,0.8786,0.8754
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,manageable_number_of_changed_lines,green,4 number flags,286,249,0.9558,0.8322,0.8897
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,clear_pr_title,green,13 judgement flags,265,261,0.9157,0.9019,0.9087
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,clear_pr_description,green,13 judgement flags,186,189,0.7831,0.7957,0.7893
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,clear_commit_message,green,13 judgement flags,241,245,0.8367,0.8506,0.8436
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,good_code_quality,green,13 judgement flags,17,236,0.0593,0.8235,0.1107
+"B: with comments, all definitions",Mistral Small 3.2-24B,zero_shot,300,responsive_to_feedback,green,4 comment flags,104,172,0.4826,0.7981,0.6014
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,68,0.1912,0.8125,0.3095
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,53,0.6981,0.3627,0.4774
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,low_contributor_acceptance_rate,red,4 number flags,24,65,0.3538,0.9583,0.5169
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,negative_sentiment_in_comments,red,4 comment flags,25,12,0.5,0.24,0.3243
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,large_number_of_changed_lines,red,4 number flags,4,18,0.1111,0.5,0.1818
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,1,0.0,0.0,0.0
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,130,0.5,0.5804,0.5372
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,37,0.2973,0.3333,0.3143
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,poor_code_quality,red,13 judgement flags,5,15,0.0667,0.2,0.1
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,unresponsive_after_feedback,red,4 comment flags,7,29,0.1379,0.5714,0.2222
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,breaks_compatibility,red,3 discussion-influenced,11,5,0.6,0.2727,0.375
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,10,0.5,0.1316,0.2083
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,clear_alignment_with_issue,green,13 judgement flags,281,242,0.9793,0.8434,0.9063
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,includes_test_cases,green,13 judgement flags,150,136,0.9779,0.8867,0.9301
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,high_contributor_acceptance_rate,green,4 number flags,59,135,0.437,1.0,0.6082
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,positive_sentiment_in_comments,green,4 comment flags,140,56,0.8929,0.3571,0.5102
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,manageable_number_of_changed_lines,green,4 number flags,285,251,0.9681,0.8526,0.9067
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,clear_pr_title,green,13 judgement flags,264,274,0.9234,0.9583,0.9405
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,clear_pr_description,green,13 judgement flags,186,80,0.9,0.3871,0.5414
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,clear_commit_message,green,13 judgement flags,240,253,0.8458,0.8917,0.8682
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,good_code_quality,green,13 judgement flags,17,15,0.0667,0.0588,0.0625
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_merged,299,responsive_to_feedback,green,4 comment flags,103,141,0.5745,0.7864,0.6639
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,31,0.2581,0.5,0.3404
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,45,0.8444,0.3725,0.517
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,low_contributor_acceptance_rate,red,4 number flags,24,32,0.5,0.6667,0.5714
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,negative_sentiment_in_comments,red,4 comment flags,25,12,0.6667,0.32,0.4324
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,large_number_of_changed_lines,red,4 number flags,4,10,0.3,0.75,0.4286
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,2,0.5,0.0294,0.0556
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,52,0.6154,0.2857,0.3902
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,18,0.3889,0.2121,0.2745
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,poor_code_quality,red,13 judgement flags,5,6,0.0,0.0,0.0
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,unresponsive_after_feedback,red,4 comment flags,7,26,0.1538,0.5714,0.2424
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,fails_tests,red,3 discussion-influenced,4,2,0.0,0.0,0.0
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,breaks_compatibility,red,3 discussion-influenced,11,6,0.6667,0.3636,0.4706
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,23,0.6087,0.3684,0.459
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,overengineered_solution,red,13 judgement flags,6,1,0.0,0.0,0.0
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,clear_alignment_with_issue,green,13 judgement flags,281,273,0.9634,0.9359,0.9495
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,includes_test_cases,green,13 judgement flags,151,156,0.9167,0.947,0.9316
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,high_contributor_acceptance_rate,green,4 number flags,59,216,0.2731,1.0,0.4291
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,positive_sentiment_in_comments,green,4 comment flags,139,158,0.7785,0.8849,0.8283
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,manageable_number_of_changed_lines,green,4 number flags,285,283,0.9717,0.9649,0.9683
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,clear_pr_title,green,13 judgement flags,264,293,0.8874,0.9848,0.9336
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,clear_pr_description,green,13 judgement flags,186,170,0.8118,0.7419,0.7753
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,clear_commit_message,green,13 judgement flags,240,281,0.8256,0.9667,0.8906
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,good_code_quality,green,13 judgement flags,17,159,0.0692,0.6471,0.125
+"B: with comments, all definitions",Mistral Small 3.2-24B,one_shot_unmerged,299,responsive_to_feedback,green,4 comment flags,104,143,0.6014,0.8269,0.6964
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,pr_not_aligned_with_issue,red,13 judgement flags,16,19,0.3684,0.4375,0.4
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,missing_or_inadequate_test_cases,red,13 judgement flags,99,162,0.5926,0.9697,0.7356
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,low_contributor_acceptance_rate,red,4 number flags,23,28,0.4643,0.5652,0.5098
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,negative_sentiment_in_comments,red,4 comment flags,25,0,0.0,0.0,0.0
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,large_number_of_changed_lines,red,4 number flags,4,6,0.1667,0.25,0.2
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,unclear_or_missing_pr_title,red,13 judgement flags,34,1,0.0,0.0,0.0
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,unclear_or_missing_pr_description,red,13 judgement flags,112,52,0.5769,0.2679,0.3659
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,unclear_or_missing_commit_messages,red,13 judgement flags,31,26,0.3846,0.3226,0.3509
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,poor_code_quality,red,13 judgement flags,5,3,0.0,0.0,0.0
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,unresponsive_after_feedback,red,4 comment flags,7,19,0.1053,0.2857,0.1538
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,fails_tests,red,3 discussion-influenced,4,1,0.0,0.0,0.0
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,breaks_compatibility,red,3 discussion-influenced,11,2,0.5,0.0909,0.1538
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,solution_incorrect_or_inefficient,red,3 discussion-influenced,37,36,0.3333,0.3243,0.3288
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,overengineered_solution,red,13 judgement flags,6,2,0.5,0.1667,0.25
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,clear_alignment_with_issue,green,13 judgement flags,278,287,0.9547,0.9856,0.9699
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,includes_test_cases,green,13 judgement flags,150,152,0.9408,0.9533,0.947
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,high_contributor_acceptance_rate,green,4 number flags,58,217,0.2673,1.0,0.4218
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,positive_sentiment_in_comments,green,4 comment flags,137,132,0.7879,0.7591,0.7732
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,manageable_number_of_changed_lines,green,4 number flags,282,291,0.9622,0.9929,0.9773
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,clear_pr_title,green,13 judgement flags,261,287,0.892,0.9808,0.9343
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,clear_pr_description,green,13 judgement flags,183,204,0.7549,0.8415,0.7959
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,clear_commit_message,green,13 judgement flags,240,201,0.8507,0.7125,0.7755
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,good_code_quality,green,13 judgement flags,17,65,0.1077,0.4118,0.1707
+"B: with comments, all definitions",Mistral Small 3.2-24B,few_shot,296,responsive_to_feedback,green,4 comment flags,102,203,0.4877,0.9706,0.6492
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,pr_not_aligned_with_issue,red,13 judgement flags,16,42,0.1905,0.5,0.2759
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,missing_or_inadequate_test_cases,red,13 judgement flags,102,24,0.9583,0.2255,0.3651
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,low_contributor_acceptance_rate,red,4 number flags,24,14,0.7857,0.4583,0.5789
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,negative_sentiment_in_comments,red,4 comment flags,25,5,0.8,0.16,0.2667
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,large_number_of_changed_lines,red,4 number flags,4,1,1.0,0.25,0.4
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,unclear_or_missing_pr_title,red,13 judgement flags,34,1,0.0,0.0,0.0
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,unclear_or_missing_pr_description,red,13 judgement flags,113,6,0.8333,0.0442,0.084
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,unclear_or_missing_commit_messages,red,13 judgement flags,33,7,0.4286,0.0909,0.15
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,poor_code_quality,red,13 judgement flags,5,4,0.0,0.0,0.0
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,unresponsive_after_feedback,red,4 comment flags,7,19,0.1579,0.4286,0.2308
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,fails_tests,red,3 discussion-influenced,4,3,0.3333,0.25,0.2857
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,breaks_compatibility,red,3 discussion-influenced,11,7,0.5714,0.3636,0.4444
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,31,0.5484,0.4474,0.4928
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,clear_alignment_with_issue,green,13 judgement flags,282,243,0.9753,0.8404,0.9029
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,includes_test_cases,green,13 judgement flags,151,143,1.0,0.947,0.9728
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,high_contributor_acceptance_rate,green,4 number flags,59,225,0.2622,1.0,0.4155
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,positive_sentiment_in_comments,green,4 comment flags,140,149,0.8322,0.8857,0.8581
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,manageable_number_of_changed_lines,green,4 number flags,286,289,0.955,0.965,0.96
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,clear_pr_title,green,13 judgement flags,265,293,0.8976,0.9925,0.9427
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,clear_pr_description,green,13 judgement flags,186,218,0.789,0.9247,0.8515
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,clear_commit_message,green,13 judgement flags,241,243,0.8601,0.8672,0.8636
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,good_code_quality,green,13 judgement flags,17,237,0.0591,0.8235,0.1102
+"B: with comments, all definitions",Claude Haiku 4.5,zero_shot,300,responsive_to_feedback,green,4 comment flags,104,109,0.6972,0.7308,0.7136
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,36,0.1389,0.3125,0.1923
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,61,0.8852,0.5294,0.6626
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,low_contributor_acceptance_rate,red,4 number flags,24,21,0.5714,0.5,0.5333
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,negative_sentiment_in_comments,red,4 comment flags,25,11,0.6364,0.28,0.3889
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,large_number_of_changed_lines,red,4 number flags,4,4,0.5,0.5,0.5
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,2,0.0,0.0,0.0
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,47,0.5532,0.2321,0.327
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,13,0.5385,0.2121,0.3043
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,poor_code_quality,red,13 judgement flags,5,3,0.0,0.0,0.0
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,unresponsive_after_feedback,red,4 comment flags,7,36,0.1111,0.5714,0.186
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,fails_tests,red,3 discussion-influenced,4,3,0.6667,0.5,0.5714
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,breaks_compatibility,red,3 discussion-influenced,11,3,0.3333,0.0909,0.1429
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,44,0.3409,0.3947,0.3659
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,clear_alignment_with_issue,green,13 judgement flags,281,241,0.9751,0.8363,0.9004
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,includes_test_cases,green,13 judgement flags,150,138,1.0,0.92,0.9583
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,high_contributor_acceptance_rate,green,4 number flags,59,152,0.3882,1.0,0.5592
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,positive_sentiment_in_comments,green,4 comment flags,140,125,0.904,0.8071,0.8528
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,manageable_number_of_changed_lines,green,4 number flags,285,274,0.9781,0.9404,0.9589
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,clear_pr_title,green,13 judgement flags,264,287,0.892,0.9697,0.9292
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,clear_pr_description,green,13 judgement flags,186,160,0.8375,0.7204,0.7746
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,clear_commit_message,green,13 judgement flags,240,235,0.8511,0.8333,0.8421
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,good_code_quality,green,13 judgement flags,17,169,0.071,0.7059,0.129
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_merged,299,responsive_to_feedback,green,4 comment flags,103,106,0.6981,0.7184,0.7081
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,35,0.1429,0.3125,0.1961
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,46,0.9348,0.4216,0.5811
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,low_contributor_acceptance_rate,red,4 number flags,24,18,0.5556,0.4167,0.4762
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,negative_sentiment_in_comments,red,4 comment flags,25,4,1.0,0.16,0.2759
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,large_number_of_changed_lines,red,4 number flags,4,3,1.0,0.75,0.8571
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,2,0.5,0.0294,0.0556
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,13,0.6923,0.0804,0.144
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,11,0.6364,0.2121,0.3182
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,poor_code_quality,red,13 judgement flags,5,4,0.0,0.0,0.0
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,unresponsive_after_feedback,red,4 comment flags,7,26,0.2308,0.8571,0.3636
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,fails_tests,red,3 discussion-influenced,4,2,0.5,0.25,0.3333
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,breaks_compatibility,red,3 discussion-influenced,11,7,0.2857,0.1818,0.2222
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,30,0.4667,0.3684,0.4118
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,clear_alignment_with_issue,green,13 judgement flags,281,258,0.9651,0.8861,0.9239
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,includes_test_cases,green,13 judgement flags,151,144,0.9722,0.9272,0.9492
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,high_contributor_acceptance_rate,green,4 number flags,59,185,0.3189,1.0,0.4836
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,positive_sentiment_in_comments,green,4 comment flags,139,181,0.7348,0.9568,0.8312
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,manageable_number_of_changed_lines,green,4 number flags,285,290,0.9655,0.9825,0.9739
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,clear_pr_title,green,13 judgement flags,264,278,0.9065,0.9545,0.9299
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,clear_pr_description,green,13 judgement flags,186,149,0.8859,0.7097,0.7881
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,clear_commit_message,green,13 judgement flags,240,250,0.872,0.9083,0.8898
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,good_code_quality,green,13 judgement flags,17,215,0.0651,0.8235,0.1207
+"B: with comments, all definitions",Claude Haiku 4.5,one_shot_unmerged,299,responsive_to_feedback,green,4 comment flags,104,127,0.6457,0.7885,0.71
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,pr_not_aligned_with_issue,red,13 judgement flags,16,17,0.2941,0.3125,0.303
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,missing_or_inadequate_test_cases,red,13 judgement flags,99,112,0.8036,0.9091,0.8531
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,low_contributor_acceptance_rate,red,4 number flags,23,18,0.5556,0.4348,0.4878
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,negative_sentiment_in_comments,red,4 comment flags,25,1,1.0,0.04,0.0769
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,large_number_of_changed_lines,red,4 number flags,4,3,1.0,0.75,0.8571
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,unclear_or_missing_pr_title,red,13 judgement flags,34,2,0.0,0.0,0.0
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,unclear_or_missing_pr_description,red,13 judgement flags,112,21,0.619,0.1161,0.1955
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,unclear_or_missing_commit_messages,red,13 judgement flags,31,9,0.4444,0.129,0.2
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,poor_code_quality,red,13 judgement flags,5,3,0.0,0.0,0.0
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,unresponsive_after_feedback,red,4 comment flags,7,22,0.1364,0.4286,0.2069
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,breaks_compatibility,red,3 discussion-influenced,11,4,0.75,0.2727,0.4
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,solution_incorrect_or_inefficient,red,3 discussion-influenced,37,36,0.4722,0.4595,0.4658
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,clear_alignment_with_issue,green,13 judgement flags,278,276,0.9565,0.9496,0.9531
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,includes_test_cases,green,13 judgement flags,150,136,1.0,0.9067,0.951
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,high_contributor_acceptance_rate,green,4 number flags,58,144,0.4028,1.0,0.5743
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,positive_sentiment_in_comments,green,4 comment flags,137,132,0.8333,0.8029,0.8178
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,manageable_number_of_changed_lines,green,4 number flags,282,287,0.9617,0.9787,0.9701
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,clear_pr_title,green,13 judgement flags,261,291,0.8866,0.9885,0.9348
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,clear_pr_description,green,13 judgement flags,183,188,0.7766,0.7978,0.7871
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,clear_commit_message,green,13 judgement flags,240,230,0.8696,0.8333,0.8511
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,good_code_quality,green,13 judgement flags,17,101,0.0891,0.5294,0.1525
+"B: with comments, all definitions",Claude Haiku 4.5,few_shot,296,responsive_to_feedback,green,4 comment flags,102,113,0.6903,0.7647,0.7256
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,pr_not_aligned_with_issue,red,13 judgement flags,16,36,0.2778,0.625,0.3846
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,missing_or_inadequate_test_cases,red,13 judgement flags,102,88,0.9545,0.8235,0.8842
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,low_contributor_acceptance_rate,red,4 number flags,24,21,1.0,0.875,0.9333
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,negative_sentiment_in_comments,red,4 comment flags,25,17,0.5882,0.4,0.4762
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,large_number_of_changed_lines,red,4 number flags,4,4,1.0,1.0,1.0
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,unclear_or_missing_pr_title,red,13 judgement flags,34,15,0.6,0.2647,0.3673
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,unclear_or_missing_pr_description,red,13 judgement flags,113,106,0.8396,0.7876,0.8128
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,unclear_or_missing_commit_messages,red,13 judgement flags,33,33,0.5758,0.5758,0.5758
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,poor_code_quality,red,13 judgement flags,5,8,0.25,0.4,0.3077
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,unresponsive_after_feedback,red,4 comment flags,7,18,0.3333,0.8571,0.48
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,fails_tests,red,3 discussion-influenced,4,1,1.0,0.25,0.4
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,breaks_compatibility,red,3 discussion-influenced,11,30,0.2,0.5455,0.2927
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,15,0.4667,0.1842,0.2642
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,overengineered_solution,red,13 judgement flags,6,4,0.0,0.0,0.0
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,clear_alignment_with_issue,green,13 judgement flags,282,262,0.9733,0.9043,0.9375
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,includes_test_cases,green,13 judgement flags,151,147,1.0,0.9735,0.9866
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,high_contributor_acceptance_rate,green,4 number flags,59,59,1.0,1.0,1.0
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,positive_sentiment_in_comments,green,4 comment flags,140,148,0.8784,0.9286,0.9028
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,manageable_number_of_changed_lines,green,4 number flags,286,272,1.0,0.951,0.9749
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,clear_pr_title,green,13 judgement flags,265,272,0.9228,0.9472,0.9348
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,clear_pr_description,green,13 judgement flags,186,186,0.8817,0.8817,0.8817
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,clear_commit_message,green,13 judgement flags,241,232,0.9052,0.8714,0.8879
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,good_code_quality,green,13 judgement flags,17,143,0.0909,0.7647,0.1625
+"B: with comments, all definitions",DeepSeek R1-0528,zero_shot,300,responsive_to_feedback,green,4 comment flags,104,126,0.6984,0.8462,0.7652
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,26,0.3077,0.5,0.381
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,79,0.9747,0.7549,0.8508
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,low_contributor_acceptance_rate,red,4 number flags,24,20,1.0,0.8333,0.9091
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,negative_sentiment_in_comments,red,4 comment flags,25,12,0.5833,0.28,0.3784
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,large_number_of_changed_lines,red,4 number flags,4,4,1.0,1.0,1.0
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,13,0.6923,0.2647,0.383
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,114,0.7895,0.8036,0.7965
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,23,0.6957,0.4848,0.5714
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,poor_code_quality,red,13 judgement flags,5,2,0.0,0.0,0.0
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,unresponsive_after_feedback,red,4 comment flags,7,15,0.3333,0.7143,0.4545
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,fails_tests,red,3 discussion-influenced,4,2,0.5,0.25,0.3333
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,breaks_compatibility,red,3 discussion-influenced,11,15,0.2667,0.3636,0.3077
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,14,0.7143,0.2632,0.3846
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,overengineered_solution,red,13 judgement flags,6,1,0.0,0.0,0.0
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,clear_alignment_with_issue,green,13 judgement flags,281,270,0.9704,0.9324,0.951
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,includes_test_cases,green,13 judgement flags,150,146,1.0,0.9733,0.9865
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,high_contributor_acceptance_rate,green,4 number flags,59,59,1.0,1.0,1.0
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,positive_sentiment_in_comments,green,4 comment flags,140,137,0.9051,0.8857,0.8953
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,manageable_number_of_changed_lines,green,4 number flags,285,286,0.9965,1.0,0.9982
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,clear_pr_title,green,13 judgement flags,264,281,0.911,0.9697,0.9394
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,clear_pr_description,green,13 judgement flags,186,182,0.8846,0.8656,0.875
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,clear_commit_message,green,13 judgement flags,240,250,0.896,0.9333,0.9143
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,good_code_quality,green,13 judgement flags,17,119,0.1092,0.7647,0.1912
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_merged,299,responsive_to_feedback,green,4 comment flags,103,131,0.7023,0.8932,0.7863
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,pr_not_aligned_with_issue,red,13 judgement flags,16,29,0.3448,0.625,0.4444
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,missing_or_inadequate_test_cases,red,13 judgement flags,102,86,0.9884,0.8333,0.9043
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,low_contributor_acceptance_rate,red,4 number flags,24,21,1.0,0.875,0.9333
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,negative_sentiment_in_comments,red,4 comment flags,25,17,0.4706,0.32,0.381
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,large_number_of_changed_lines,red,4 number flags,4,4,1.0,1.0,1.0
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,unclear_or_missing_pr_title,red,13 judgement flags,34,13,0.4615,0.1765,0.2553
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,unclear_or_missing_pr_description,red,13 judgement flags,112,104,0.8846,0.8214,0.8519
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,unclear_or_missing_commit_messages,red,13 judgement flags,33,35,0.4857,0.5152,0.5
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,poor_code_quality,red,13 judgement flags,5,5,0.0,0.0,0.0
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,unresponsive_after_feedback,red,4 comment flags,7,16,0.375,0.8571,0.5217
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,fails_tests,red,3 discussion-influenced,4,2,0.5,0.25,0.3333
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,breaks_compatibility,red,3 discussion-influenced,11,25,0.28,0.6364,0.3889
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,14,0.6429,0.2368,0.3462
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,overengineered_solution,red,13 judgement flags,6,3,0.0,0.0,0.0
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,clear_alignment_with_issue,green,13 judgement flags,281,268,0.9701,0.9253,0.9472
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,includes_test_cases,green,13 judgement flags,151,148,1.0,0.9801,0.99
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,high_contributor_acceptance_rate,green,4 number flags,59,63,0.9365,1.0,0.9672
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,positive_sentiment_in_comments,green,4 comment flags,139,158,0.8418,0.9568,0.8956
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,manageable_number_of_changed_lines,green,4 number flags,285,283,0.9965,0.9895,0.993
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,clear_pr_title,green,13 judgement flags,264,282,0.9007,0.9621,0.9304
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,clear_pr_description,green,13 judgement flags,186,194,0.8969,0.9355,0.9158
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,clear_commit_message,green,13 judgement flags,240,239,0.887,0.8833,0.8852
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,good_code_quality,green,13 judgement flags,17,133,0.0977,0.7647,0.1733
+"B: with comments, all definitions",DeepSeek R1-0528,one_shot_unmerged,299,responsive_to_feedback,green,4 comment flags,104,129,0.7287,0.9038,0.8069
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,pr_not_aligned_with_issue,red,13 judgement flags,16,14,0.2857,0.25,0.2667
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,missing_or_inadequate_test_cases,red,13 judgement flags,99,85,0.9647,0.8283,0.8913
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,low_contributor_acceptance_rate,red,4 number flags,23,23,0.9565,0.9565,0.9565
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,negative_sentiment_in_comments,red,4 comment flags,25,5,1.0,0.2,0.3333
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,large_number_of_changed_lines,red,4 number flags,4,5,0.8,1.0,0.8889
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,unclear_or_missing_pr_title,red,13 judgement flags,34,9,0.6667,0.1765,0.2791
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,unclear_or_missing_pr_description,red,13 judgement flags,112,73,0.9315,0.6071,0.7351
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,unclear_or_missing_commit_messages,red,13 judgement flags,31,23,0.6087,0.4516,0.5185
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,poor_code_quality,red,13 judgement flags,5,5,0.0,0.0,0.0
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,unresponsive_after_feedback,red,4 comment flags,7,9,0.4444,0.5714,0.5
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,fails_tests,red,3 discussion-influenced,4,2,0.5,0.25,0.3333
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,breaks_compatibility,red,3 discussion-influenced,11,17,0.3529,0.5455,0.4286
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,solution_incorrect_or_inefficient,red,3 discussion-influenced,37,30,0.5667,0.4595,0.5075
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,overengineered_solution,red,13 judgement flags,6,1,1.0,0.1667,0.2857
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,clear_alignment_with_issue,green,13 judgement flags,278,277,0.9567,0.9532,0.955
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,includes_test_cases,green,13 judgement flags,150,145,1.0,0.9667,0.9831
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,high_contributor_acceptance_rate,green,4 number flags,58,67,0.8657,1.0,0.928
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,positive_sentiment_in_comments,green,4 comment flags,137,162,0.7963,0.9416,0.8629
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,manageable_number_of_changed_lines,green,4 number flags,282,289,0.9758,1.0,0.9877
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,clear_pr_title,green,13 judgement flags,261,285,0.8982,0.9808,0.9377
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,clear_pr_description,green,13 judgement flags,183,217,0.8065,0.9563,0.875
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,clear_commit_message,green,13 judgement flags,240,251,0.8924,0.9333,0.9124
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,good_code_quality,green,13 judgement flags,17,95,0.1158,0.6471,0.1964
+"B: with comments, all definitions",DeepSeek R1-0528,few_shot,296,responsive_to_feedback,green,4 comment flags,102,136,0.6618,0.8824,0.7563
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,pr_not_aligned_with_issue,red,13 judgement flags,16,157,0.0573,0.5625,0.104
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,missing_or_inadequate_test_cases,red,13 judgement flags,102,45,0.4222,0.1863,0.2585
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,low_contributor_acceptance_rate,red,4 number flags,24,125,0.192,1.0,0.3221
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,large_number_of_changed_lines,red,4 number flags,4,6,0.3333,0.5,0.4
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,unclear_or_missing_pr_title,red,13 judgement flags,34,7,0.4286,0.0882,0.1463
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,unclear_or_missing_pr_description,red,13 judgement flags,113,11,0.7273,0.0708,0.129
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,unclear_or_missing_commit_messages,red,13 judgement flags,33,4,0.5,0.0606,0.1081
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,poor_code_quality,red,13 judgement flags,5,1,0.0,0.0,0.0
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,breaks_compatibility,red,3 discussion-influenced,11,0,0.0,0.0,0.0
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,8,0.125,0.0263,0.0435
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,clear_alignment_with_issue,green,13 judgement flags,282,159,0.956,0.539,0.6893
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,includes_test_cases,green,13 judgement flags,151,172,0.6279,0.7152,0.6687
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,high_contributor_acceptance_rate,green,4 number flags,59,127,0.4646,1.0,0.6344
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,manageable_number_of_changed_lines,green,4 number flags,286,236,0.9661,0.7972,0.8736
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,clear_pr_title,green,13 judgement flags,265,240,0.9167,0.8302,0.8713
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,clear_pr_description,green,13 judgement flags,186,235,0.6638,0.8387,0.7411
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,clear_commit_message,green,13 judgement flags,241,226,0.8363,0.7842,0.8094
+"C: no comments, 6 definitions",GPT-4o-mini,zero_shot,300,good_code_quality,green,13 judgement flags,17,172,0.0756,0.7647,0.1376
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,pr_not_aligned_with_issue,red,13 judgement flags,16,19,0.1579,0.1875,0.1714
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,missing_or_inadequate_test_cases,red,13 judgement flags,102,7,0.8571,0.0588,0.1101
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,low_contributor_acceptance_rate,red,4 number flags,24,21,0.5238,0.4583,0.4889
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,large_number_of_changed_lines,red,4 number flags,4,4,0.25,0.25,0.25
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,unclear_or_missing_pr_title,red,13 judgement flags,34,1,0.0,0.0,0.0
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,unclear_or_missing_pr_description,red,13 judgement flags,113,6,0.5,0.0265,0.0504
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,unclear_or_missing_commit_messages,red,13 judgement flags,33,6,0.6667,0.1212,0.2051
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,poor_code_quality,red,13 judgement flags,5,2,0.0,0.0,0.0
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,breaks_compatibility,red,3 discussion-influenced,11,0,0.0,0.0,0.0
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,1,0.0,0.0,0.0
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,clear_alignment_with_issue,green,13 judgement flags,282,284,0.9437,0.9504,0.947
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,includes_test_cases,green,13 judgement flags,151,226,0.6416,0.9603,0.7692
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,high_contributor_acceptance_rate,green,4 number flags,59,176,0.3352,1.0,0.5021
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,manageable_number_of_changed_lines,green,4 number flags,286,294,0.9558,0.9825,0.969
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,clear_pr_title,green,13 judgement flags,265,285,0.8982,0.966,0.9309
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,clear_pr_description,green,13 judgement flags,186,256,0.6641,0.914,0.7692
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,clear_commit_message,green,13 judgement flags,241,287,0.8293,0.9876,0.9015
+"C: no comments, 6 definitions",Mistral Small 3.2-24B,zero_shot,300,good_code_quality,green,13 judgement flags,17,262,0.0649,1.0,0.1219
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,pr_not_aligned_with_issue,red,13 judgement flags,16,11,0.1818,0.125,0.1481
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,missing_or_inadequate_test_cases,red,13 judgement flags,102,31,0.9355,0.2843,0.4361
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,low_contributor_acceptance_rate,red,4 number flags,24,23,0.8261,0.7917,0.8085
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,large_number_of_changed_lines,red,4 number flags,4,2,1.0,0.5,0.6667
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,unclear_or_missing_pr_title,red,13 judgement flags,34,0,0.0,0.0,0.0
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,unclear_or_missing_pr_description,red,13 judgement flags,113,3,0.3333,0.0088,0.0172
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,unclear_or_missing_commit_messages,red,13 judgement flags,33,10,0.4,0.1212,0.186
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,poor_code_quality,red,13 judgement flags,5,2,0.0,0.0,0.0
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,fails_tests,red,3 discussion-influenced,4,1,0.0,0.0,0.0
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,breaks_compatibility,red,3 discussion-influenced,11,2,0.0,0.0,0.0
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,6,0.3333,0.0526,0.0909
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,clear_alignment_with_issue,green,13 judgement flags,282,288,0.9479,0.9681,0.9579
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,includes_test_cases,green,13 judgement flags,151,145,0.9724,0.9338,0.9527
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,high_contributor_acceptance_rate,green,4 number flags,59,203,0.2906,1.0,0.4504
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,manageable_number_of_changed_lines,green,4 number flags,286,292,0.9692,0.9895,0.9792
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,clear_pr_title,green,13 judgement flags,265,295,0.8881,0.9887,0.9357
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,clear_pr_description,green,13 judgement flags,186,278,0.6583,0.9839,0.7888
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,clear_commit_message,green,13 judgement flags,241,257,0.8521,0.9087,0.8795
+"C: no comments, 6 definitions",Claude Haiku 4.5,zero_shot,300,good_code_quality,green,13 judgement flags,17,283,0.0601,1.0,0.1133
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,pr_not_aligned_with_issue,red,13 judgement flags,16,28,0.2143,0.375,0.2727
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,missing_or_inadequate_test_cases,red,13 judgement flags,102,69,0.9565,0.6471,0.7719
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,low_contributor_acceptance_rate,red,4 number flags,24,24,1.0,1.0,1.0
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,large_number_of_changed_lines,red,4 number flags,4,4,1.0,1.0,1.0
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,unclear_or_missing_pr_title,red,13 judgement flags,34,5,0.6,0.0882,0.1538
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,unclear_or_missing_pr_description,red,13 judgement flags,113,12,0.6667,0.0708,0.128
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,unclear_or_missing_commit_messages,red,13 judgement flags,33,20,0.45,0.2727,0.3396
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,poor_code_quality,red,13 judgement flags,5,7,0.0,0.0,0.0
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,fails_tests,red,3 discussion-influenced,4,0,0.0,0.0,0.0
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,breaks_compatibility,red,3 discussion-influenced,11,7,0.2857,0.1818,0.2222
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,solution_incorrect_or_inefficient,red,3 discussion-influenced,38,8,0.125,0.0263,0.0435
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,overengineered_solution,red,13 judgement flags,6,0,0.0,0.0,0.0
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,clear_alignment_with_issue,green,13 judgement flags,282,272,0.9559,0.922,0.9386
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,includes_test_cases,green,13 judgement flags,151,142,0.993,0.9338,0.9625
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,high_contributor_acceptance_rate,green,4 number flags,59,59,1.0,1.0,1.0
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,manageable_number_of_changed_lines,green,4 number flags,286,285,1.0,0.9965,0.9982
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,clear_pr_title,green,13 judgement flags,265,288,0.8958,0.9736,0.9331
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,clear_pr_description,green,13 judgement flags,186,278,0.6475,0.9677,0.7759
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,clear_commit_message,green,13 judgement flags,241,266,0.8571,0.9461,0.8994
+"C: no comments, 6 definitions",DeepSeek R1-0528,zero_shot,300,good_code_quality,green,13 judgement flags,17,269,0.0558,0.8824,0.1049

@@ -1,0 +1,2692 @@
+index,sheet_row,pr_url,accepted,red_flags,green_flags,status,error,model,provider,date_utc,temperature,max_tokens,finish_reason,prompt_tokens,cached_tokens,completion_tokens,reasoning_tokens,cost,prompt_sha,raw
+0,2,https://github.com/rails/rails/pull/45067,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:24:40+00:00,0,16000,stop,15597,2624,1638,1614,0.00874128,f0c637ba2ee2856b,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+1,3,https://github.com/rails/rails/pull/50733,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:24:54+00:00,0,16000,stop,14719,12672,1891,1949,0.00761948,853edee2d9c0940c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+2,4,https://github.com/rails/rails/pull/45692,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:24:54+00:00,0,16000,stop,13813,12672,2484,2592,0.00827704,6d14c9936f7f3f54,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+3,5,https://github.com/rails/rails/pull/40765,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:24:54+00:00,0,16000,stop,14257,12672,1968,1870,0.00756712,933325d085b08c20,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+4,6,https://github.com/rails/rails/pull/36664,yes,['breaks_compatibility'],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:24:54+00:00,0,16000,stop,16025,12672,2783,3114,0.00967612,056b16825e51579f,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""breaks_compatibility""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+5,7,https://github.com/rails/rails/pull/13121,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:24:54+00:00,0,16000,stop,13227,12672,1385,1383,0.00615236,ca6b3be748e0137a,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+6,8,https://github.com/rails/rails/pull/54713,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:24:54+00:00,0,16000,stop,14263,12672,1605,1544,0.00694516,04ea2ba58604794b,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+7,9,https://github.com/rails/rails/pull/50983,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:24:54+00:00,0,16000,stop,16696,12672,2932,3146,0.0102008,3434342ee36b3495,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+8,10,https://github.com/rails/rails/pull/31571,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:24:54+00:00,0,16000,stop,16595,12672,1653,1625,0.00796052,86f583605bc176ab,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+9,11,https://github.com/rails/rails/pull/50261,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:25:17+00:00,0,16000,stop,15327,12672,1951,1910,0.00796588,73942bfa470c548b,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+10,12,https://github.com/rails/rails/pull/19169,no,['pr_not_aligned_with_issue'],"['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:25:21+00:00,0,16000,stop,13045,12672,4014,4450,0.01060144,4b059e8c3bde927b,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+11,13,https://github.com/rails/rails/pull/48200,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:25:21+00:00,0,16000,stop,18237,12672,1793,1766,0.00885812,dae00af8bb43bd48,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+12,14,https://github.com/rails/rails/pull/48085,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:25:25+00:00,0,16000,stop,13926,12672,1527,1571,0.0066762,61196a1495ab4b4f,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+13,15,https://github.com/rails/rails/pull/18298,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:25:26+00:00,0,16000,stop,13604,12672,4484,4644,0.01163344,f136e68022a89a04,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+14,16,https://github.com/rails/rails/pull/17820,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:25:34+00:00,0,16000,stop,16036,12672,1604,1607,0.00765264,58586badfc90df12,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+15,17,https://github.com/rails/rails/pull/46279,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:25:40+00:00,0,16000,stop,15424,12672,2456,2443,0.00887328,1ff9a5c1293c2060,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+16,18,https://github.com/rails/rails/pull/37834,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:25:41+00:00,0,16000,stop,14418,12672,3024,3194,0.00944784,2ce2869656da5859,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+17,19,https://github.com/rails/rails/pull/41592,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:25:49+00:00,0,16000,stop,13690,12672,3996,4092,0.01082848,a5e91d3d9da6741f,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""high_contributor_acceptance_rate"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+18,20,https://github.com/rails/rails/pull/50284,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:25:51+00:00,0,16000,stop,15526,12672,1419,1407,0.00713044,7060d0f62100ac1a,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+19,21,https://github.com/rails/rails/pull/23512,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:25:51+00:00,0,16000,stop,14015,12672,2382,2428,0.0081824,fbbc20d7b60d635e,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+20,22,https://github.com/rails/rails/pull/49677,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:26:03+00:00,0,16000,stop,13625,12672,2739,2762,0.00864044,663a8d58bd46153d,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+21,23,https://github.com/rails/rails/pull/44009,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:26:12+00:00,0,16000,stop,14029,12672,2222,2321,0.0079128,0f5ae670a5600554,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+22,24,https://github.com/rails/rails/pull/52313,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:26:19+00:00,0,16000,stop,14291,12672,2753,2839,0.00893092,71e0510ed56e266d,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}"
+23,25,https://github.com/rails/rails/pull/52670,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:26:25+00:00,0,16000,stop,24598,2624,2921,3098,0.01454844,31b83c10f472c433,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+24,26,https://github.com/rails/rails/pull/13660,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:26:26+00:00,0,16000,stop,13522,12672,1928,1949,0.00720432,7873ef881f996d5a,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+25,27,https://github.com/rails/rails/pull/52849,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:26:27+00:00,0,16000,stop,17688,12672,2247,2283,0.0094194,ed35ed239853605c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+26,28,https://github.com/rails/rails/pull/45353,no,['breaks_compatibility'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:26:33+00:00,0,16000,stop,18836,12672,2952,3182,0.0110912,ec99b8d11db98e42,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""breaks_compatibility""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}"
+27,29,https://github.com/rails/rails/pull/18797,yes,['pr_not_aligned_with_issue'],"['includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:26:40+00:00,0,16000,stop,13952,12672,2882,2944,0.0090172,7649d7263e915db9,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""pr_not_aligned_with_issue""],
+  ""green_flags"": [
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+28,30,https://github.com/rails/rails/pull/43464,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:26:43+00:00,0,16000,stop,13271,12672,2000,2066,0.00722776,78391d3254006fa5,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+29,31,https://github.com/rails/rails/pull/14882,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:26:46+00:00,0,16000,stop,15539,12672,2253,2254,0.00857012,3064a844c22a51cd,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+30,32,https://github.com/rails/rails/pull/52824,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:26:52+00:00,0,16000,stop,17446,12672,1713,1746,0.00840412,992b217359c9daa4,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+31,33,https://github.com/rails/rails/pull/31806,yes,['breaks_compatibility'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:26:53+00:00,0,16000,stop,14992,12672,2508,2593,0.00878992,bf2c78f1533a9506,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""breaks_compatibility""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+32,34,https://github.com/rails/rails/pull/51026,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:26:55+00:00,0,16000,stop,13458,12672,2347,2584,0.0078994,865d9b3efe8179bf,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+33,35,https://github.com/rails/rails/pull/44626,no,"['missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:26:57+00:00,0,16000,stop,14602,12672,1726,1790,0.00728888,412160e62158bcb9,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+34,36,https://github.com/rails/rails/pull/45522,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:27:10+00:00,0,16000,stop,13789,12672,1833,1889,0.00714772,44a2a394de74f138,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+35,37,https://github.com/rails/rails/pull/53006,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:27:15+00:00,0,16000,stop,14224,12672,2262,2366,0.0080596,6b5fae40b60ade6b,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+36,38,https://github.com/rails/rails/pull/41642,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:27:16+00:00,0,16000,stop,13649,12672,1857,1924,0.007133,61044fead4056d06,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+37,39,https://github.com/rails/rails/pull/42166,no,['breaks_compatibility'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:27:16+00:00,0,16000,stop,14226,12672,3024,3221,0.00937104,2ffc44185a0a83a9,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""breaks_compatibility""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+38,40,https://github.com/rails/rails/pull/28046,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:27:19+00:00,0,16000,stop,15236,12672,2691,2969,0.00920228,a209e308332d2492,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""high_contributor_acceptance_rate"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+39,41,https://github.com/rails/rails/pull/18799,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:27:20+00:00,0,16000,stop,13554,12672,2263,2253,0.00779332,dcdba660739d2242,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+40,42,https://github.com/rails/rails/pull/44349,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:27:25+00:00,0,16000,stop,17022,12672,1499,1504,0.00786644,b204e20c4e67d1bb,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+41,43,https://github.com/rails/rails/pull/44993,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:27:25+00:00,0,16000,stop,14531,12672,2617,2763,0.008793,f278095e9d3575e7,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+42,44,https://github.com/huggingface/transformers/pull/7018,yes,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:27:45+00:00,0,16000,stop,14595,12672,2900,3026,0.00930536,e232203608a3ff48,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""good_code_quality""]
+}"
+43,45,https://github.com/huggingface/transformers/pull/12953,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:27:47+00:00,0,16000,stop,13919,12672,2767,2863,0.0088062,aa8f46e9191fb170,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+44,46,https://github.com/huggingface/transformers/pull/9532,yes,"['unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:27:53+00:00,0,16000,stop,14379,12672,2475,2629,0.00848796,403f2c792ec7631b,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}"
+45,47,https://github.com/huggingface/transformers/pull/13888,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:27:56+00:00,0,16000,stop,13375,12672,2119,2150,0.00747404,ebe51fcdc7db46b3,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+46,48,https://github.com/huggingface/transformers/pull/11569,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:28:09+00:00,0,16000,stop,17652,12672,1697,1696,0.008459,f18c449dcce2cc9c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""high_contributor_acceptance_rate"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+47,49,https://github.com/huggingface/transformers/pull/15482,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:28:09+00:00,0,16000,stop,15800,12672,2384,2516,0.00889984,2645563d62bff713,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+48,50,https://github.com/huggingface/transformers/pull/18069,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:28:14+00:00,0,16000,stop,15786,12672,1787,1818,0.0078674,414a33fb18cd7bc6,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+49,51,https://github.com/huggingface/transformers/pull/23409,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:28:15+00:00,0,16000,stop,15686,12672,5667,6187,0.014501,f1022ab32d96437d,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""good_code_quality""]
+}"
+50,52,https://github.com/huggingface/transformers/pull/5792,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:28:33+00:00,0,16000,stop,20223,12672,2443,2602,0.01077052,812fe364944f9a10,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}"
+51,53,https://github.com/huggingface/transformers/pull/2192,yes,"['missing_or_inadequate_test_cases', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:28:33+00:00,0,16000,stop,14356,12672,2825,2999,0.00908076,5f69d6f6fe493ee7,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}"
+52,54,https://github.com/huggingface/transformers/pull/11524,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'high_contributor_acceptance_rate']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:28:36+00:00,0,16000,stop,13439,12672,1794,1841,0.00694064,42c641c05a00227b,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""high_contributor_acceptance_rate""]
+}"
+53,55,https://github.com/huggingface/transformers/pull/11994,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:28:36+00:00,0,16000,stop,17350,12672,3426,3544,0.01131208,fe0580f6baff4507,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}"
+54,56,https://github.com/huggingface/transformers/pull/17324,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:28:40+00:00,0,16000,stop,16719,12672,2683,2908,0.00978172,4e7f9ea00aae6553,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+55,57,https://github.com/huggingface/transformers/pull/3100,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:28:51+00:00,0,16000,stop,13740,12672,3228,3330,0.00952752,7d5a0ee80af6c1f1,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+56,58,https://github.com/huggingface/transformers/pull/5558,yes,"['unclear_or_missing_pr_title', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:28:57+00:00,0,16000,stop,14844,12672,3327,3459,0.0101394,7b4a4411c83ad5d2,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_title"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_commit_message""]
+}"
+58,60,https://github.com/huggingface/transformers/pull/24785,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:29:18+00:00,0,16000,stop,15499,12672,3301,3618,0.01035668,4a35eb13a9eee0a4,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+59,61,https://github.com/huggingface/transformers/pull/19464,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:29:32+00:00,0,16000,stop,13666,12672,2663,2934,0.00852612,bdf7bae8b9ded5a6,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+60,62,https://github.com/huggingface/transformers/pull/6098,no,"['unclear_or_missing_pr_description', 'breaks_compatibility']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:29:41+00:00,0,16000,stop,14381,12672,3548,3801,0.01033432,86ac842c025037c6,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""breaks_compatibility""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}"
+61,63,https://github.com/huggingface/transformers/pull/26771,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:29:46+00:00,0,16000,stop,14694,12672,1695,1673,0.00727236,ebd14b12854e037a,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+62,64,https://github.com/huggingface/transformers/pull/9978,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:29:59+00:00,0,16000,stop,13702,12672,2865,3027,0.00888796,82622831088c2e2e,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+63,65,https://github.com/huggingface/transformers/pull/23999,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:30:07+00:00,0,16000,stop,14242,12672,1327,1365,0.0064586,95231e9133040ee0,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+64,66,https://github.com/huggingface/transformers/pull/23156,no,"['missing_or_inadequate_test_cases', 'large_number_of_changed_lines']","['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:30:15+00:00,0,16000,stop,20867,12672,1861,1852,0.01002708,e382e853184cbe01,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""large_number_of_changed_lines""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+65,67,https://github.com/huggingface/transformers/pull/24324,no,"['missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:30:20+00:00,0,16000,stop,13986,12672,2503,2565,0.00837892,ad12f6c01663056f,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+66,68,https://github.com/huggingface/transformers/pull/6847,yes,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:30:24+00:00,0,16000,stop,13178,12672,1868,1915,0.00696352,7bbec83f5ad68618,"{
+    ""accepted"": ""yes"",
+    ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+    ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+67,69,https://github.com/huggingface/transformers/pull/9673,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:30:34+00:00,0,16000,stop,14453,12672,1344,1271,0.00657224,ae1f0fdd15c908f8,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+68,70,https://github.com/huggingface/transformers/pull/17614,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:30:38+00:00,0,16000,stop,15170,12672,2531,2616,0.00890068,f1d29f1787850856,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+69,71,https://github.com/huggingface/transformers/pull/29446,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:30:39+00:00,0,16000,stop,15295,12672,2379,2555,0.00868924,2dc3d4821b76420d,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""good_code_quality""
+  ]
+}"
+70,72,https://github.com/huggingface/transformers/pull/7872,yes,['unclear_or_missing_commit_messages'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:30:52+00:00,0,16000,stop,16368,12672,1188,1229,0.00706992,6f80a01186ecd42f,"{
+    ""accepted"": ""yes"",
+    ""red_flags"": [""unclear_or_missing_commit_messages""],
+    ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+71,73,https://github.com/huggingface/transformers/pull/21772,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:30:53+00:00,0,16000,stop,16042,12672,2116,2281,0.00853568,30e840ea4919fae2,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+72,74,https://github.com/huggingface/transformers/pull/9988,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:30:55+00:00,0,16000,stop,22396,12672,3039,3117,0.01266484,da3fa6283e3841af,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+73,75,https://github.com/huggingface/transformers/pull/13824,yes,"['missing_or_inadequate_test_cases', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:30:59+00:00,0,16000,stop,16016,12672,3465,3790,0.01084556,768be5bd30124873,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}"
+74,76,https://github.com/huggingface/transformers/pull/20282,yes,['solution_incorrect_or_inefficient'],"['includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:31:06+00:00,0,16000,stop,13753,12672,4412,4637,0.0115692,cba14f91047e2c63,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+75,77,https://github.com/huggingface/transformers/pull/7947,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_commit_messages']","['includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:31:11+00:00,0,16000,stop,14723,12672,2646,2732,0.00891968,47a9c32b1d981057,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+76,78,https://github.com/huggingface/transformers/pull/598,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:31:14+00:00,0,16000,stop,14315,12672,3230,3260,0.00976096,ee6bf36561cfddbc,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+77,79,https://github.com/huggingface/transformers/pull/8016,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:31:26+00:00,0,16000,stop,15383,12672,3102,3208,0.009968,683449178a9d1c44,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+78,80,https://github.com/huggingface/transformers/pull/2955,yes,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:31:32+00:00,0,16000,stop,13804,12672,1629,1497,0.00680284,c1f1ef6e47f3cdad,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+79,81,https://github.com/huggingface/transformers/pull/26789,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:31:32+00:00,0,16000,stop,13722,12672,1535,1594,0.00660836,b7814dc70845a0b5,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+80,82,https://github.com/huggingface/transformers/pull/4773,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:31:59+00:00,0,16000,stop,13302,12672,1760,1814,0.00682736,e2cd7667d4c12553,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+81,83,https://github.com/huggingface/transformers/pull/18419,no,['pr_not_aligned_with_issue'],"['includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:32:00+00:00,0,16000,stop,16160,12672,4372,4533,0.0124632,f175c44cc55c58a0,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue""],
+  ""green_flags"": [""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+82,84,https://github.com/huggingface/transformers/pull/5141,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:32:05+00:00,0,16000,stop,13487,12672,1861,1823,0.00707508,ffc257340d5ade7e,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+83,85,https://github.com/huggingface/transformers/pull/21965,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:32:08+00:00,0,16000,stop,16068,12672,3543,3785,0.01100052,784b02ad9d274d3e,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}"
+84,86,https://github.com/huggingface/transformers/pull/17656,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:32:10+00:00,0,16000,stop,15111,12672,2091,2180,0.00812028,510306923ee6dec1,"{
+    ""accepted"": ""yes"",
+    ""red_flags"": [""missing_or_inadequate_test_cases""],
+    ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+85,87,https://github.com/huggingface/transformers/pull/11596,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:32:16+00:00,0,16000,stop,14188,12672,2299,2319,0.00810884,4da59d0d8445e196,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+86,88,https://github.com/huggingface/transformers/pull/18585,no,"['missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:32:21+00:00,0,16000,stop,16760,12672,2884,2932,0.01014384,d9e8871c44ca0090,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+87,89,https://github.com/huggingface/transformers/pull/26091,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:32:32+00:00,0,16000,stop,13912,12672,2252,2219,0.0079176,e73248d392140ea9,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+89,91,https://github.com/huggingface/transformers/pull/18051,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:32:34+00:00,0,16000,stop,14953,12672,2879,3010,0.00941244,d06b7bc86ea8629d,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+90,92,https://github.com/huggingface/transformers/pull/26685,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:32:38+00:00,0,16000,stop,15585,12672,3697,3754,0.0110722,611398f331d396c4,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+91,93,https://github.com/huggingface/transformers/pull/18851,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:32:39+00:00,0,16000,stop,15277,12672,2723,2778,0.00927372,16f397ede1c2bd7d,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+92,94,https://github.com/huggingface/transformers/pull/27141,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:32:46+00:00,0,16000,stop,16271,12672,2525,2519,0.00933076,1ef4f8b6a2d105a9,"{
+    ""accepted"": ""yes"",
+    ""red_flags"": [],
+    ""green_flags"": [
+        ""clear_alignment_with_issue"",
+        ""includes_test_cases"",
+        ""manageable_number_of_changed_lines"",
+        ""clear_pr_title"",
+        ""clear_pr_description"",
+        ""clear_commit_message"",
+        ""good_code_quality""
+    ]
+}"
+93,95,https://github.com/huggingface/transformers/pull/10920,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:33:00+00:00,0,16000,stop,14602,12672,1656,1634,0.00716848,906ced5cbc896a42,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+94,96,https://github.com/huggingface/transformers/pull/12449,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:33:01+00:00,0,16000,stop,14477,12672,1999,1941,0.00770844,c244412f2197a8fc,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+95,97,https://github.com/huggingface/transformers/pull/28149,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:33:01+00:00,0,16000,stop,13741,12672,1589,1607,0.00670884,fca8bc012f3e9b93,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+96,98,https://github.com/huggingface/transformers/pull/9584,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:33:06+00:00,0,16000,stop,14274,12672,1771,1794,0.00723508,baa41cb08e951807,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+97,99,https://github.com/huggingface/transformers/pull/9299,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:33:09+00:00,0,16000,stop,14472,12672,1844,1963,0.00743984,4fe64ad8591b25b9,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+98,100,https://github.com/huggingface/transformers/pull/31082,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:33:18+00:00,0,16000,stop,15086,12672,1587,1577,0.0072434,a2f563733d498404,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+99,101,https://github.com/huggingface/transformers/pull/6929,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:33:23+00:00,0,16000,stop,14876,12672,3992,3967,0.011296,0b8aec15556b44bc,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+100,102,https://github.com/huggingface/transformers/pull/13617,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'breaks_compatibility', 'solution_incorrect_or_inefficient', 'unclear_or_missing_commit_messages']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:33:29+00:00,0,16000,stop,13712,12672,4414,4611,0.01155624,69c1e2c72937e625,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""breaks_compatibility"", ""solution_incorrect_or_inefficient"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+101,103,https://github.com/huggingface/transformers/pull/28984,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_commit_messages', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:33:30+00:00,0,16000,stop,16628,12672,1914,1975,0.00842264,82891dd21b2ec9d2,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_commit_messages"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+102,104,https://github.com/huggingface/transformers/pull/7356,yes,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:33:33+00:00,0,16000,stop,13688,12672,2979,3052,0.00907844,22dd6c042c251b25,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}"
+103,105,https://github.com/huggingface/transformers/pull/22564,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_title']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:33:34+00:00,0,16000,stop,14305,12672,2706,2844,0.00885568,1d03539091afedab,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_title""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+104,106,https://github.com/huggingface/transformers/pull/5310,yes,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:33:45+00:00,0,16000,stop,13569,12672,2283,2426,0.00783372,73e8a2e868bcca32,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate"", ""clear_pr_title""]
+}"
+105,107,https://github.com/huggingface/transformers/pull/18601,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_title', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'solution_incorrect_or_inefficient']",['manageable_number_of_changed_lines'],ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:33:50+00:00,0,16000,stop,14719,12672,2499,2541,0.00866524,274d034499a38a50,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_title"",
+    ""unclear_or_missing_pr_description"",
+    ""unclear_or_missing_commit_messages"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""manageable_number_of_changed_lines""
+  ]
+}"
+106,108,https://github.com/huggingface/transformers/pull/17190,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:33:56+00:00,0,16000,stop,15083,12672,3335,3637,0.01024876,8f1cb9eb78091b3c,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+107,109,https://github.com/huggingface/transformers/pull/27924,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:34:08+00:00,0,16000,stop,20288,12672,1947,2055,0.0099434,4065809e049fc49b,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+108,110,https://github.com/huggingface/transformers/pull/26238,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:34:29+00:00,0,16000,stop,15021,12672,3318,3396,0.01019472,f8e81dbe348526c4,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+109,111,https://github.com/huggingface/transformers/pull/25308,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:34:31+00:00,0,16000,stop,14704,12672,2632,2804,0.008888,ced428585bffcb83,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+110,112,https://github.com/huggingface/transformers/pull/18924,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:34:33+00:00,0,16000,stop,15866,12672,2170,2202,0.00855816,36b497bbdba6af9f,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+111,113,https://github.com/huggingface/transformers/pull/20707,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:34:36+00:00,0,16000,stop,14773,12672,1442,1420,0.0068688,7d3c31574db15d57,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+112,114,https://github.com/huggingface/transformers/pull/30726,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:34:40+00:00,0,16000,stop,14504,12672,2191,2295,0.00804948,2f0be093b981fc5e,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+113,115,https://github.com/huggingface/transformers/pull/15009,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:34:46+00:00,0,16000,stop,15702,12672,4720,5029,0.01287856,3092e4067eee7fd0,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+114,116,https://github.com/huggingface/transformers/pull/5740,no,"['breaks_compatibility', 'overengineered_solution', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:34:46+00:00,0,16000,stop,19199,12672,2472,2623,0.0104108,adc2c26e91c94edb,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""breaks_compatibility"", ""overengineered_solution"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+115,117,https://github.com/eslint/eslint/pull/13451,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:34:58+00:00,0,16000,stop,25579,12672,1684,1645,0.01160744,84598677a9277825,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+116,118,https://github.com/eslint/eslint/pull/16314,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:35:05+00:00,0,16000,stop,15073,12672,2205,2144,0.00830116,bf249261b78d53c7,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+117,119,https://github.com/eslint/eslint/pull/14580,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:35:09+00:00,0,16000,stop,16740,12672,1925,1948,0.00848636,915111654e1a0668,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+118,120,https://github.com/eslint/eslint/pull/9348,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:35:24+00:00,0,16000,stop,16733,12672,1252,1199,0.007326,cc7af93169d5df81,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+119,121,https://github.com/eslint/eslint/pull/19417,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:35:24+00:00,0,16000,stop,14222,12672,2358,2340,0.00822392,5907cf321caf5e57,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+120,122,https://github.com/eslint/eslint/pull/18021,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:35:33+00:00,0,16000,stop,18641,12672,1692,1707,0.008846,333ef5dbaff2f23a,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+121,123,https://github.com/eslint/eslint/pull/344,no,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:35:34+00:00,0,16000,stop,16075,12672,3175,3420,0.01037036,5ae9914f82f07182,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+122,124,https://github.com/eslint/eslint/pull/12205,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:35:37+00:00,0,16000,stop,14551,12672,1474,1434,0.00683504,e9744d47068811a9,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+123,125,https://github.com/eslint/eslint/pull/15495,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:35:46+00:00,0,16000,stop,15450,12672,2277,2333,0.0085758,4d54ee4382df8b1c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+124,126,https://github.com/eslint/eslint/pull/16539,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:35:48+00:00,0,16000,stop,15667,12672,1634,1666,0.00755664,11e9c2f2f677a3be,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+125,127,https://github.com/eslint/eslint/pull/17945,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:35:51+00:00,0,16000,stop,18056,12672,2222,2331,0.0095236,78114607bbff2fca,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+126,128,https://github.com/eslint/eslint/pull/16563,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:36:06+00:00,0,16000,stop,24050,12672,1676,1752,0.01098208,0a9c1bc4dafe29c4,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+127,129,https://github.com/eslint/eslint/pull/18419,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:36:06+00:00,0,16000,stop,13656,12672,1576,1577,0.00665248,d13e0e10eef694b8,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+128,130,https://github.com/eslint/eslint/pull/4424,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:36:09+00:00,0,16000,stop,13239,12672,1959,1968,0.00714444,f384469687b37f95,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+129,131,https://github.com/eslint/eslint/pull/18716,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:36:20+00:00,0,16000,stop,16248,12672,1630,1595,0.00778216,8e9a5c42d1cdb13d,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+130,132,https://github.com/eslint/eslint/pull/17829,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:36:20+00:00,0,16000,stop,13624,12672,1219,1242,0.00602564,35cc2cf2e6f465f3,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+131,133,https://github.com/eslint/eslint/pull/8713,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:36:28+00:00,0,16000,stop,16289,12672,1507,1554,0.007587,f5a3106987f0eacb,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+132,134,https://github.com/eslint/eslint/pull/915,no,"['low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:36:33+00:00,0,16000,stop,14120,12672,1983,1975,0.00753812,c7b9f80c49d6bd31,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+133,135,https://github.com/eslint/eslint/pull/12816,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:36:37+00:00,0,16000,stop,16210,12672,3278,3459,0.01060152,60e52faedd7c9e24,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+134,136,https://github.com/eslint/eslint/pull/16611,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:36:40+00:00,0,16000,stop,14532,12672,1858,1810,0.00748792,e123820634d4b448,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+135,137,https://github.com/eslint/eslint/pull/10381,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:36:40+00:00,0,16000,stop,18828,12672,2204,2216,0.00980144,8eb207314191ce8d,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+136,138,https://github.com/eslint/eslint/pull/11657,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:36:46+00:00,0,16000,stop,17116,12672,1769,1741,0.00836844,611dd81513c988c4,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+137,139,https://github.com/eslint/eslint/pull/12987,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:36:49+00:00,0,16000,stop,22694,12672,1715,1745,0.01050676,e067a758e682db22,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+138,140,https://github.com/eslint/eslint/pull/19287,yes,['pr_not_aligned_with_issue'],"['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:36:54+00:00,0,16000,stop,13975,12672,4409,4739,0.01165284,ae0c2b4d215b1ea1,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""pr_not_aligned_with_issue""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+139,141,https://github.com/eslint/eslint/pull/19300,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:37:00+00:00,0,16000,stop,13981,12672,1558,1553,0.00675152,eb91a5995d110d7c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+141,143,https://github.com/eslint/eslint/pull/8563,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:37:14+00:00,0,16000,stop,14050,12672,1970,1935,0.00748776,bf435e979184a259,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+142,144,https://github.com/eslint/eslint/pull/19533,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:37:16+00:00,0,16000,stop,15189,12672,1626,1636,0.00735168,a26373990ae933ee,"{
+    ""accepted"": ""yes"",
+    ""red_flags"": [],
+    ""green_flags"": [
+        ""clear_alignment_with_issue"",
+        ""high_contributor_acceptance_rate"",
+        ""manageable_number_of_changed_lines"",
+        ""clear_pr_title"",
+        ""clear_pr_description"",
+        ""clear_commit_message""
+    ]
+}"
+143,145,https://github.com/eslint/eslint/pull/14335,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:37:20+00:00,0,16000,stop,15833,12672,1770,1776,0.00785696,6a976c9c4708b6b0,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+144,146,https://github.com/eslint/eslint/pull/10571,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:37:22+00:00,0,16000,stop,16770,12672,1879,1934,0.00841924,f7276c82fd898f5d,"{
+    ""accepted"": ""yes"",
+    ""red_flags"": [],
+    ""green_flags"": [
+        ""clear_alignment_with_issue"",
+        ""includes_test_cases"",
+        ""manageable_number_of_changed_lines"",
+        ""clear_pr_title"",
+        ""clear_pr_description"",
+        ""clear_commit_message"",
+        ""good_code_quality""
+    ]
+}"
+145,147,https://github.com/eslint/eslint/pull/18586,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:37:22+00:00,0,16000,stop,14178,12672,2117,2124,0.0077918,0bc5d327fe2d00e3,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+146,148,https://github.com/eslint/eslint/pull/17282,no,"['pr_not_aligned_with_issue', 'low_contributor_acceptance_rate']","['includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:37:28+00:00,0,16000,stop,19959,12672,3868,3937,0.01311592,67e0f105d46b8e6d,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""low_contributor_acceptance_rate""],
+  ""green_flags"": [""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}"
+147,149,https://github.com/eslint/eslint/pull/17909,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:37:39+00:00,0,16000,stop,17348,12672,2213,2308,0.00922492,1f3454aa51109249,"{
+    ""accepted"": ""yes"",
+    ""red_flags"": [],
+    ""green_flags"": [
+        ""clear_alignment_with_issue"",
+        ""includes_test_cases"",
+        ""high_contributor_acceptance_rate"",
+        ""manageable_number_of_changed_lines"",
+        ""clear_pr_title"",
+        ""clear_pr_description"",
+        ""clear_commit_message"",
+        ""good_code_quality""
+    ]
+}"
+148,150,https://github.com/eslint/eslint/pull/639,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:37:46+00:00,0,16000,stop,14651,12672,2352,2368,0.0083852,dd3cb4faa0bb2888,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+149,151,https://github.com/eslint/eslint/pull/5278,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:37:52+00:00,0,16000,stop,23284,12672,2243,2290,0.01165092,8dcd642ede2b6a3e,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+150,152,https://github.com/eslint/eslint/pull/19402,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:38:00+00:00,0,16000,stop,15142,12672,3974,4412,0.01137144,3d823c279e674f90,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+151,153,https://github.com/eslint/eslint/pull/19010,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:38:04+00:00,0,16000,stop,15256,12672,1453,1419,0.00708092,4ca060287752d734,"{
+    ""accepted"": ""yes"",
+    ""red_flags"": [],
+    ""green_flags"": [
+        ""clear_alignment_with_issue"",
+        ""includes_test_cases"",
+        ""manageable_number_of_changed_lines"",
+        ""clear_pr_title"",
+        ""clear_pr_description"",
+        ""clear_commit_message"",
+        ""good_code_quality""
+    ]
+}"
+152,154,https://github.com/eslint/eslint/pull/19274,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:38:08+00:00,0,16000,stop,13733,12672,1857,1959,0.0071666,caf32e801d2bf2cf,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+153,155,https://github.com/eslint/eslint/pull/12935,yes,['unclear_or_missing_commit_messages'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:38:26+00:00,0,16000,stop,14826,12672,1934,1932,0.00773624,fb4269c1edf2e01a,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_commit_messages""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""good_code_quality""
+  ]
+}"
+154,156,https://github.com/eslint/eslint/pull/18211,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:38:27+00:00,0,16000,stop,17196,12672,3024,3047,0.01055904,c4d60d05b37afa19,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+155,157,https://github.com/eslint/eslint/pull/18812,no,"['pr_not_aligned_with_issue', 'solution_incorrect_or_inefficient']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:38:32+00:00,0,16000,stop,13180,12672,2731,2854,0.00844868,d6abb2bfe6272270,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+156,158,https://github.com/eslint/eslint/pull/4643,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:38:34+00:00,0,16000,stop,13245,12672,1696,1663,0.00669448,0edf050472b089a8,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+157,159,https://github.com/eslint/eslint/pull/526,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_title', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:38:35+00:00,0,16000,stop,13112,12672,2305,2376,0.00768876,3a415cd6b3bcddfe,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_title"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines""
+  ]
+}"
+158,160,https://github.com/eslint/eslint/pull/8343,no,"['low_contributor_acceptance_rate', 'breaks_compatibility']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:38:41+00:00,0,16000,stop,19265,12672,2885,3065,0.01114756,7baa4fb952d34c0c,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""breaks_compatibility""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+159,161,https://github.com/eslint/eslint/pull/11731,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:38:42+00:00,0,16000,stop,14171,12672,1825,1735,0.00728676,8d36b2ed58d6cb63,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+160,162,https://github.com/eslint/eslint/pull/13056,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:38:56+00:00,0,16000,stop,15387,12672,1770,1785,0.00767856,39658580a0324e35,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+161,163,https://github.com/eslint/eslint/pull/19236,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:39:02+00:00,0,16000,stop,15840,12672,2326,2418,0.00881608,8687db665fabb384,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+162,164,https://github.com/eslint/eslint/pull/487,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:39:06+00:00,0,16000,stop,14988,12672,1772,1809,0.0075224,a88d1099b9daae8f,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+163,165,https://github.com/eslint/eslint/pull/964,no,"['low_contributor_acceptance_rate', 'breaks_compatibility']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:39:09+00:00,0,16000,stop,14908,12672,2881,2898,0.00939788,fbb60a683b534ad9,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""breaks_compatibility""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+164,166,https://github.com/eslint/eslint/pull/7930,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:39:10+00:00,0,16000,stop,14215,12672,1814,1766,0.00728544,cd901b49aabba97d,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+165,167,https://github.com/eslint/eslint/pull/12333,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:39:14+00:00,0,16000,stop,14400,12672,3004,3109,0.00940624,a1966aa5d88b768c,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+166,168,https://github.com/eslint/eslint/pull/1381,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:39:16+00:00,0,16000,stop,14740,12672,1815,1829,0.00749716,1cfe0d316c834214,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+167,169,https://github.com/mui/material-ui/pull/19648,no,['breaks_compatibility'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:39:17+00:00,0,16000,stop,19276,12672,4657,4954,0.0141998,fcacdc5367ec2b13,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""breaks_compatibility""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+168,170,https://github.com/mui/material-ui/pull/22494,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:39:25+00:00,0,16000,stop,14407,12672,2393,2488,0.00835812,6fffe5280789118a,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+169,171,https://github.com/mui/material-ui/pull/37463,yes,"['unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:39:35+00:00,0,16000,stop,14030,12672,2044,2097,0.00760704,fe7e48153c09bafd,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}"
+170,172,https://github.com/mui/material-ui/pull/21458,no,['pr_not_aligned_with_issue'],"['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:39:39+00:00,0,16000,stop,13956,12672,1768,1940,0.00710272,42ccdcabc0d1ec27,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+171,173,https://github.com/mui/material-ui/pull/19072,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:39:39+00:00,0,16000,stop,14136,12672,1854,1864,0.00732264,b8fbc65924a1d8b6,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""good_code_quality""]
+}"
+172,174,https://github.com/mui/material-ui/pull/915,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:39:53+00:00,0,16000,stop,13336,12672,1465,1458,0.00633356,a6abf37db1ebd723,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+173,175,https://github.com/mui/material-ui/pull/6764,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:39:56+00:00,0,16000,stop,13396,12672,3105,3274,0.00917836,ff2cff00762163f7,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+174,176,https://github.com/mui/material-ui/pull/30114,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:40:04+00:00,0,16000,stop,14157,12672,2058,2168,0.00768192,c33a7d7eaf44e990,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+175,177,https://github.com/mui/material-ui/pull/2476,no,"['missing_or_inadequate_test_cases', 'large_number_of_changed_lines']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:40:15+00:00,0,16000,stop,22141,12672,2663,2736,0.01191612,bb5a07f69c3afbd0,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""large_number_of_changed_lines""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+176,178,https://github.com/mui/material-ui/pull/34408,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:40:16+00:00,0,16000,stop,13824,12672,2209,2316,0.00780844,4e3b60ba719a0c32,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+177,179,https://github.com/mui/material-ui/pull/20803,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:40:17+00:00,0,16000,stop,13207,12672,2439,2547,0.00795724,cc72b5e72cfb0433,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+178,180,https://github.com/mui/material-ui/pull/24489,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:40:17+00:00,0,16000,stop,21650,12672,2148,2208,0.01083392,513d5569a94ae176,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}"
+179,181,https://github.com/mui/material-ui/pull/19390,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:40:26+00:00,0,16000,stop,13352,12672,2744,2940,0.00853984,434c8447911d973e,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+180,182,https://github.com/mui/material-ui/pull/22300,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:40:49+00:00,0,16000,stop,13194,12672,2679,2791,0.00836484,867e87924fbd3e11,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+181,183,https://github.com/mui/material-ui/pull/15412,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:40:57+00:00,0,16000,stop,17111,12672,4636,5090,0.01329768,df68ab60276f75d8,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+182,184,https://github.com/mui/material-ui/pull/31136,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:41:02+00:00,0,16000,stop,13602,12672,1693,1687,0.00683212,db876a85d3b111b1,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+183,185,https://github.com/mui/material-ui/pull/28118,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:41:02+00:00,0,16000,stop,13269,12672,1436,1464,0.00625688,cd2bd7348ed7f904,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+184,186,https://github.com/mui/material-ui/pull/25689,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:41:04+00:00,0,16000,stop,16165,12672,2070,2111,0.00850576,7f7831b8090eed1f,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+185,187,https://github.com/mui/material-ui/pull/23263,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:41:05+00:00,0,16000,stop,14554,12672,2391,2504,0.00841348,3ffd55ddbcc0c888,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+186,188,https://github.com/mui/material-ui/pull/1279,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:41:07+00:00,0,16000,stop,13433,12672,1749,1832,0.00686084,46d071bb2c0c3a48,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+187,189,https://github.com/mui/material-ui/pull/29888,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:41:22+00:00,0,16000,stop,13965,12672,2751,2778,0.00879708,67f9e9db30b16516,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+188,190,https://github.com/mui/material-ui/pull/45471,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:41:28+00:00,0,16000,stop,13961,12672,1665,1590,0.00692756,bce8547b9429215c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+189,191,https://github.com/mui/material-ui/pull/38989,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:41:33+00:00,0,16000,stop,15086,12672,2352,2451,0.0085592,43d859fea88d2e01,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""good_code_quality""
+  ]
+}"
+190,192,https://github.com/mui/material-ui/pull/45941,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:41:34+00:00,0,16000,stop,13873,12672,2286,2359,0.00796048,82ac6a7496474b99,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+191,193,https://github.com/mui/material-ui/pull/39692,yes,['unclear_or_missing_commit_messages'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:41:42+00:00,0,16000,stop,13580,12672,2354,2410,0.00796024,3e824a7befbaf130,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+192,194,https://github.com/mui/material-ui/pull/38086,no,['breaks_compatibility'],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:41:42+00:00,0,16000,stop,14962,12672,7060,6691,0.01660736,0c8f99540498da6d,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""breaks_compatibility""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+193,195,https://github.com/mui/material-ui/pull/19122,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:41:48+00:00,0,16000,stop,19780,12672,1787,1833,0.009465,2274192b190c90ef,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+194,196,https://github.com/mui/material-ui/pull/17661,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:42:05+00:00,0,16000,stop,13635,12672,1650,1642,0.00677136,457806d2561919df,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+195,197,https://github.com/mui/material-ui/pull/7084,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:42:19+00:00,0,16000,stop,14517,12672,1940,1977,0.00762296,9d335ac1fc3acb07,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+196,198,https://github.com/mui/material-ui/pull/20287,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:42:23+00:00,0,16000,stop,14381,12672,1604,1652,0.00699064,4b574ec35d3fada1,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+197,199,https://github.com/mui/material-ui/pull/27689,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:42:25+00:00,0,16000,stop,14118,12672,1504,1544,0.00671344,8185f93101e41337,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+198,200,https://github.com/mui/material-ui/pull/17192,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:42:25+00:00,0,16000,stop,13210,12672,2236,2254,0.00760928,9d5134361a67af7b,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+199,201,https://github.com/mui/material-ui/pull/43640,yes,['unclear_or_missing_commit_messages'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:42:29+00:00,0,16000,stop,13373,12672,3641,3791,0.01009108,a48fd0fa85684de9,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+200,202,https://github.com/mui/material-ui/pull/3963,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:42:30+00:00,0,16000,stop,13074,12672,2117,2212,0.0073502,910f0465b94c65fa,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+201,203,https://github.com/mui/material-ui/pull/38548,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:42:38+00:00,0,16000,stop,14246,12672,1912,2015,0.0074664,d3ccac6df900f018,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+202,204,https://github.com/mui/material-ui/pull/37510,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:42:50+00:00,0,16000,stop,14928,12672,2078,2136,0.00802472,5674a46820f5c4cc,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+203,205,https://github.com/mui/material-ui/pull/23297,no,"['unclear_or_missing_pr_description', 'breaks_compatibility']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:42:57+00:00,0,16000,stop,18178,12672,3902,4263,0.012462,4dfcdc642eb8b0e4,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""breaks_compatibility""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}"
+204,206,https://github.com/mui/material-ui/pull/3640,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:42:58+00:00,0,16000,stop,13504,12672,3540,3782,0.00996976,d9e401be72842c06,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+205,207,https://github.com/mui/material-ui/pull/41928,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:43:08+00:00,0,16000,stop,13566,12672,1622,1587,0.0066956,ce505640d096f00f,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+206,208,https://github.com/mui/material-ui/pull/28242,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:43:09+00:00,0,16000,stop,15921,12672,1848,1919,0.00802632,53bba6f6689e89b6,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+207,209,https://github.com/mui/material-ui/pull/15953,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:43:11+00:00,0,16000,stop,13908,12672,2111,2259,0.00767348,4c9332f6287379a8,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+208,210,https://github.com/mui/material-ui/pull/11861,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:43:23+00:00,0,16000,stop,13762,12672,1692,1685,0.0068944,9aa1336ef46b9a0a,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+209,211,https://github.com/mui/material-ui/pull/39600,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:43:28+00:00,0,16000,stop,14499,12672,2193,2201,0.00805092,e5822353f1fe4412,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+210,212,https://github.com/mui/material-ui/pull/4595,no,"['missing_or_inadequate_test_cases', 'breaks_compatibility', 'poor_code_quality']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:43:28+00:00,0,16000,stop,14159,12672,2592,2771,0.0086012,a6c16bda6098c888,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""breaks_compatibility"", ""poor_code_quality""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+211,213,https://github.com/mui/material-ui/pull/28735,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:43:30+00:00,0,16000,stop,13818,12672,1864,1897,0.00721264,32e1f9355ba100fc,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+212,214,https://github.com/mui/material-ui/pull/16072,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:43:33+00:00,0,16000,stop,13809,12672,2279,2399,0.00792284,96b8b8c7bcc8b976,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+213,215,https://github.com/mui/material-ui/pull/35047,yes,['unclear_or_missing_commit_messages'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:43:40+00:00,0,16000,stop,14154,12672,1911,1951,0.00742788,8ff2c6f4b5c1e641,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_commit_messages""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+214,216,https://github.com/mui/material-ui/pull/14358,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:43:43+00:00,0,16000,stop,13913,12672,1877,1946,0.007273,26c24028efebaa43,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+215,217,https://github.com/mui/material-ui/pull/37163,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:43:46+00:00,0,16000,stop,15046,12672,3565,3519,0.01062956,bacc4199c4851c6f,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+216,218,https://github.com/mui/material-ui/pull/5677,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:43:55+00:00,0,16000,stop,15471,12672,2910,3070,0.00967296,5b1146c45b15cb86,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}"
+217,219,https://github.com/mui/material-ui/pull/24760,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:43:56+00:00,0,16000,stop,14934,12672,4321,4575,0.01188508,ddd49e83644e2a0c,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}"
+218,220,https://github.com/mui/material-ui/pull/19809,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:44:09+00:00,0,16000,stop,13634,12672,2431,2529,0.00811428,1665f8986f976d0c,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+219,221,https://github.com/pallets/flask/pull/4624,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:44:14+00:00,0,16000,stop,20801,12672,2080,2107,0.01037736,437dd3394e4607b1,"{
+    ""accepted"": ""yes"",
+    ""red_flags"": [],
+    ""green_flags"": [
+        ""clear_alignment_with_issue"",
+        ""includes_test_cases"",
+        ""high_contributor_acceptance_rate"",
+        ""manageable_number_of_changed_lines"",
+        ""clear_pr_title"",
+        ""clear_pr_description"",
+        ""clear_commit_message"",
+        ""good_code_quality""
+    ]
+}"
+220,222,https://github.com/pallets/flask/pull/4666,yes,['breaks_compatibility'],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:44:18+00:00,0,16000,stop,18907,12672,2247,2409,0.009907,02d5532abeb8d368,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""breaks_compatibility""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+221,223,https://github.com/pallets/flask/pull/2362,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:44:19+00:00,0,16000,stop,14306,12672,2122,2226,0.0078516,5d62f179c79613b9,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+222,224,https://github.com/pallets/flask/pull/2223,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:44:22+00:00,0,16000,stop,14693,12672,2252,2236,0.00823,f5c1df39cb887c9f,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+223,225,https://github.com/pallets/flask/pull/2939,no,['breaks_compatibility'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:44:40+00:00,0,16000,stop,13828,12672,4020,4076,0.01092496,0f1b785400c10f26,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""breaks_compatibility""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+224,226,https://github.com/pallets/flask/pull/4935,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:44:47+00:00,0,16000,stop,15054,12672,2239,2264,0.00835204,b3e2fa13d1ed5c99,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+225,227,https://github.com/pallets/flask/pull/5659,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:44:50+00:00,0,16000,stop,14991,12672,2778,2822,0.00925392,5c6ec68e1fe07668,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+226,228,https://github.com/pallets/flask/pull/2350,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:44:50+00:00,0,16000,stop,15732,12672,3425,3713,0.01066316,fa28fad87ea1b06b,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+227,229,https://github.com/pallets/flask/pull/3985,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:44:56+00:00,0,16000,stop,13785,12672,2684,2736,0.00860984,4360351720c8630a,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+228,230,https://github.com/pallets/flask/pull/3434,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:45:01+00:00,0,16000,stop,15054,12672,2985,2988,0.00963516,23fcc9b1d52d19b9,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+229,231,https://github.com/pallets/flask/pull/2346,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:45:05+00:00,0,16000,stop,13677,12672,2559,2677,0.00835164,0fbbc921b24f1fe8,"{
+    ""accepted"": ""yes"",
+    ""red_flags"": [""unclear_or_missing_pr_description""],
+    ""green_flags"": [
+        ""clear_alignment_with_issue"",
+        ""includes_test_cases"",
+        ""high_contributor_acceptance_rate"",
+        ""manageable_number_of_changed_lines"",
+        ""clear_pr_title"",
+        ""clear_commit_message"",
+        ""good_code_quality""
+    ]
+}"
+230,232,https://github.com/pallets/flask/pull/4722,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:45:22+00:00,0,16000,stop,17244,12672,2368,2491,0.00944992,74eb649b30691f4a,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+231,233,https://github.com/pallets/flask/pull/3235,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:45:39+00:00,0,16000,stop,16082,12672,2355,2503,0.00896276,57cea9b90bd14d28,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+232,234,https://github.com/pallets/flask/pull/3391,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:45:46+00:00,0,16000,stop,15457,12672,1427,1423,0.0071166,dba8110854aa1a53,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""high_contributor_acceptance_rate"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+233,235,https://github.com/pallets/flask/pull/2592,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:45:48+00:00,0,16000,stop,13880,12672,2545,2704,0.00840876,6186f135e79946ca,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""high_contributor_acceptance_rate"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+234,236,https://github.com/pallets/flask/pull/1766,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:45:56+00:00,0,16000,stop,15370,12672,2285,2292,0.00855756,6ea9e6242015bfd8,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+235,237,https://github.com/pallets/flask/pull/4779,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:46:06+00:00,0,16000,stop,14816,12672,2210,2265,0.00820696,4a82e3b2d57140fa,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+236,238,https://github.com/pallets/flask/pull/3923,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:46:07+00:00,0,16000,stop,16850,12672,1911,1982,0.00850628,7a36133f817cb6b7,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+237,239,https://github.com/pallets/flask/pull/2089,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:46:10+00:00,0,16000,stop,13387,12672,1530,1499,0.00646576,ea68490472bf738c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+238,240,https://github.com/pallets/flask/pull/4998,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:46:11+00:00,0,16000,stop,14439,12672,2436,2500,0.00844488,d3069673e9f2aca9,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+239,241,https://github.com/pallets/flask/pull/4579,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:46:20+00:00,0,16000,stop,16351,12672,3120,3283,0.01038616,80896a523c335d88,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+240,242,https://github.com/pallets/flask/pull/1450,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:46:28+00:00,0,16000,stop,13454,12672,4196,4343,0.01107808,da9db85bad04b5af,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+241,243,https://github.com/pallets/flask/pull/4412,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:46:39+00:00,0,16000,stop,15561,12672,1294,1265,0.00692944,1d0e549c0a68ee41,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+242,244,https://github.com/pallets/flask/pull/4577,no,"['breaks_compatibility', 'unclear_or_missing_pr_title']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:46:40+00:00,0,16000,stop,18102,12672,2916,3171,0.01073568,a9d6e28d41507629,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""breaks_compatibility"", ""unclear_or_missing_pr_title""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}"
+243,245,https://github.com/pallets/flask/pull/3916,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:46:43+00:00,0,16000,stop,13261,12672,2119,2201,0.00742844,33474705521f7878,"{
+    ""accepted"": ""yes"",
+    ""red_flags"": [""unclear_or_missing_pr_description""],
+    ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+244,246,https://github.com/pallets/flask/pull/4055,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:46:45+00:00,0,16000,stop,14817,12672,2024,2184,0.00788744,d4f0fd9e81b2d283,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+245,247,https://github.com/pallets/flask/pull/1532,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:46:50+00:00,0,16000,stop,13186,12672,1312,1288,0.0060104,a5fc69760f7b47d4,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+246,248,https://github.com/pallets/flask/pull/3456,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:46:58+00:00,0,16000,stop,13858,12672,2064,2092,0.00757264,d09b60bdbc85d3cc,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+247,249,https://github.com/pallets/flask/pull/4318,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:47:06+00:00,0,16000,stop,13620,12672,1272,1307,0.0061152,7b1990d587575ce2,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+248,250,https://github.com/pallets/flask/pull/4350,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:47:17+00:00,0,16000,stop,13941,12672,3604,3809,0.01025464,6bfae7363e6b264f,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+249,251,https://github.com/pallets/flask/pull/4576,yes,['unclear_or_missing_commit_messages'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:47:21+00:00,0,16000,stop,15226,12672,2225,2193,0.00839676,841b60d4787f0f21,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_commit_messages""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""good_code_quality""
+  ]
+}"
+250,252,https://github.com/pallets/flask/pull/4342,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:47:25+00:00,0,16000,stop,13451,12672,2028,2094,0.00734792,49ada919bf15268e,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+251,253,https://github.com/pallets/flask/pull/4881,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:47:30+00:00,0,16000,stop,13589,12672,2318,2452,0.00790192,c9d562c6571f3ded,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_commit_message""]
+}"
+252,254,https://github.com/pallets/flask/pull/1028,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_commit_messages', 'poor_code_quality']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:47:39+00:00,0,16000,stop,14103,12672,2180,2177,0.00787016,99adba3e8113a81e,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_commit_messages"", ""poor_code_quality""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+253,255,https://github.com/pallets/flask/pull/5200,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:47:52+00:00,0,16000,stop,14893,12672,2225,2239,0.00826356,8a37daacbc6f0c55,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+254,256,https://github.com/pallets/flask/pull/4651,yes,"['unclear_or_missing_pr_title', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:47:52+00:00,0,16000,stop,13113,12672,1709,1726,0.00666404,a68317ef2700a638,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_title"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_description""]
+}"
+255,257,https://github.com/pallets/flask/pull/3693,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'poor_code_quality', 'breaks_compatibility', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'manageable_number_of_changed_lines', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:48:07+00:00,0,16000,stop,16792,12672,2505,2663,0.00950476,f45cc66215aa19a7,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""unclear_or_missing_pr_description"",
+    ""poor_code_quality"",
+    ""breaks_compatibility"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_commit_message""
+  ]
+}"
+256,258,https://github.com/pallets/flask/pull/4407,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:48:21+00:00,0,16000,stop,14952,12672,2497,2564,0.008755,016bd25bdd74badf,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+257,259,https://github.com/pallets/flask/pull/3238,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:48:25+00:00,0,16000,stop,13017,12672,2191,2274,0.00745468,63498a4b2381c243,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+258,260,https://github.com/pallets/flask/pull/3942,no,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:48:32+00:00,0,16000,stop,13485,12672,2095,2168,0.00747676,3e71728aa2633e9a,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""high_contributor_acceptance_rate"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+259,261,https://github.com/pallets/flask/pull/1873,no,"['pr_not_aligned_with_issue', 'low_contributor_acceptance_rate']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:48:34+00:00,0,16000,stop,13282,12672,2146,2254,0.00748328,6dd26bf46f4f3f23,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""low_contributor_acceptance_rate""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+260,262,https://github.com/pallets/flask/pull/300,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_title', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages', 'solution_incorrect_or_inefficient']",['manageable_number_of_changed_lines'],ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:48:34+00:00,0,16000,stop,13119,12672,2450,2600,0.00794096,530a1fb792b0dc77,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_title"",
+    ""unclear_or_missing_pr_description"",
+    ""unclear_or_missing_commit_messages"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""manageable_number_of_changed_lines""
+  ]
+}"
+262,264,https://github.com/pallets/flask/pull/1404,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description']","['includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:48:38+00:00,0,16000,stop,13967,12672,2352,2410,0.0081116,6dde63d3a7fc4386,"{
+    ""accepted"": ""no"",
+    ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description""],
+    ""green_flags"": [""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+263,265,https://github.com/pallets/flask/pull/3458,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:48:42+00:00,0,16000,stop,13639,12672,3451,3604,0.00987068,5955f29777573a88,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+264,266,https://github.com/pallets/flask/pull/1584,no,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:48:46+00:00,0,16000,stop,14103,12672,3184,3466,0.00959704,03fdba083bcd5762,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+265,267,https://github.com/pallets/flask/pull/4158,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:48:56+00:00,0,16000,stop,14367,12672,2288,2372,0.00816152,7aab973e50878011,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+266,268,https://github.com/pallets/flask/pull/2262,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'poor_code_quality', 'solution_incorrect_or_inefficient']","['high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:49:00+00:00,0,16000,stop,13489,12672,2628,2631,0.00839512,acb6a7c2defe5f17,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""poor_code_quality"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+267,269,https://github.com/pallets/flask/pull/5705,no,"['missing_or_inadequate_test_cases', 'large_number_of_changed_lines', 'breaks_compatibility']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:49:01+00:00,0,16000,stop,19350,12672,2180,2310,0.00996896,5de15c276ebe3641,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""large_number_of_changed_lines"", ""breaks_compatibility""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+268,270,https://github.com/pallets/flask/pull/2425,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:49:05+00:00,0,16000,stop,13189,12672,1312,1309,0.0060116,1eedefeaa0236c11,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+269,271,https://github.com/pallets/flask/pull/4202,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:49:08+00:00,0,16000,stop,13394,12672,1692,1631,0.0067472,fc42f1dc528e76ac,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+270,272,https://github.com/pallets/flask/pull/2463,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:49:08+00:00,0,16000,stop,14298,12672,2034,2074,0.00769704,5fc243052506fe07,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+271,273,https://github.com/react-hook-form/react-hook-form/pull/7938,yes,"['low_contributor_acceptance_rate', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:49:23+00:00,0,16000,stop,13689,12672,2884,3006,0.00891544,9fcab1208cb60ae8,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""low_contributor_acceptance_rate"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+272,274,https://github.com/react-hook-form/react-hook-form/pull/12194,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:49:24+00:00,0,16000,stop,24012,12672,3149,3162,0.01350044,cdebfc732de7cd1a,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+273,275,https://github.com/react-hook-form/react-hook-form/pull/9758,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:49:27+00:00,0,16000,stop,27886,12672,2529,2589,0.01398364,70aa52f11965900b,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""good_code_quality""
+  ]
+}"
+274,276,https://github.com/react-hook-form/react-hook-form/pull/7781,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:49:28+00:00,0,16000,stop,16092,12672,1406,1383,0.00733448,beabf17a7cf82d6c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message"", ""good_code_quality""]
+}"
+275,277,https://github.com/react-hook-form/react-hook-form/pull/457,no,"['missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:49:31+00:00,0,16000,stop,13289,12672,1915,2042,0.00708876,f154488decd73a4b,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+276,278,https://github.com/react-hook-form/react-hook-form/pull/1106,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:49:33+00:00,0,16000,stop,13481,12672,1981,2052,0.00727908,32ff78a579e09cf2,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""high_contributor_acceptance_rate"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""good_code_quality""
+  ]
+}"
+277,279,https://github.com/react-hook-form/react-hook-form/pull/3334,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:49:36+00:00,0,16000,stop,14049,12672,1751,1803,0.00711068,78987994c0e60f47,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+278,280,https://github.com/react-hook-form/react-hook-form/pull/4402,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:49:39+00:00,0,16000,stop,13183,12672,2982,3101,0.0088816,b6f0efcd7dc44f2f,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""good_code_quality""]
+}"
+279,281,https://github.com/react-hook-form/react-hook-form/pull/11353,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:49:55+00:00,0,16000,stop,14920,12672,2345,2435,0.00848076,5add0f4ddfc0330c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+280,282,https://github.com/react-hook-form/react-hook-form/pull/2586,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:50:08+00:00,0,16000,stop,15478,12672,3458,3687,0.01061832,7acfc8530b880556,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+281,283,https://github.com/react-hook-form/react-hook-form/pull/161,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'overengineered_solution']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:50:13+00:00,0,16000,stop,13836,12672,3914,4218,0.01074584,b7fc9b931a429346,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""overengineered_solution""],
+  ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]
+}"
+282,284,https://github.com/react-hook-form/react-hook-form/pull/12295,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:50:13+00:00,0,16000,stop,13807,12672,2208,2300,0.00779992,a5a5f307508f3706,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+283,285,https://github.com/react-hook-form/react-hook-form/pull/2789,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:50:20+00:00,0,16000,stop,23642,12672,3117,3176,0.0132974,7d7f0c8f662ba069,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]
+}"
+284,286,https://github.com/react-hook-form/react-hook-form/pull/12689,yes,"['unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:50:20+00:00,0,16000,stop,13705,12672,2091,2044,0.00755788,9b2145336b1e2e08,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}"
+285,287,https://github.com/react-hook-form/react-hook-form/pull/10881,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:50:27+00:00,0,16000,stop,13161,12672,1322,1233,0.0060176,e7e510ff23f1b70b,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+286,288,https://github.com/react-hook-form/react-hook-form/pull/2300,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:50:45+00:00,0,16000,stop,13666,12672,2912,2988,0.0089544,264ccac0e4ea9a6a,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+287,289,https://github.com/react-hook-form/react-hook-form/pull/3145,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:50:47+00:00,0,16000,stop,13881,12672,1890,1957,0.00728256,fb48a06e36766d46,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description"", ""unclear_or_missing_commit_messages""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines""]
+}"
+288,290,https://github.com/react-hook-form/react-hook-form/pull/11355,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:50:56+00:00,0,16000,stop,13507,12672,2470,2498,0.00813056,30b305e51fcc91f9,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+289,291,https://github.com/react-hook-form/react-hook-form/pull/2263,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:51:06+00:00,0,16000,stop,13200,12672,3515,3717,0.00980516,04a2b005454f661f,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""high_contributor_acceptance_rate"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+290,292,https://github.com/react-hook-form/react-hook-form/pull/12743,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:51:11+00:00,0,16000,stop,13717,12672,2622,2798,0.008476,cf942fe2318727ba,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+291,293,https://github.com/react-hook-form/react-hook-form/pull/1033,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:51:25+00:00,0,16000,stop,13768,12672,2028,2066,0.00747472,fa55602a95ca0e8f,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+292,294,https://github.com/react-hook-form/react-hook-form/pull/10328,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:51:27+00:00,0,16000,stop,13975,12672,1722,1777,0.0070312,a6095b110f6e8141,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message"",
+    ""good_code_quality""
+  ]
+}"
+293,295,https://github.com/react-hook-form/react-hook-form/pull/1407,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:51:27+00:00,0,16000,stop,13773,12672,2132,2191,0.0076556,6579ac914c97e8d5,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title""]
+}"
+294,296,https://github.com/react-hook-form/react-hook-form/pull/2085,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:51:34+00:00,0,16000,stop,14164,12672,1193,1134,0.00619692,e3f884b87fc111e7,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+295,297,https://github.com/react-hook-form/react-hook-form/pull/8608,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_title', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:51:42+00:00,0,16000,stop,13227,12672,2041,2041,0.00728068,2cea80e471f4d5cf,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_title"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines""]
+}"
+296,298,https://github.com/react-hook-form/react-hook-form/pull/10505,yes,['unclear_or_missing_pr_description'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:51:42+00:00,0,16000,stop,13413,12672,2700,2827,0.00848856,d36c6570484f1fe7,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""unclear_or_missing_pr_description""],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+297,299,https://github.com/react-hook-form/react-hook-form/pull/11801,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'large_number_of_changed_lines']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:51:50+00:00,0,16000,stop,34752,12672,3213,3250,0.01790652,52ba4b6b79d6947f,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""large_number_of_changed_lines""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""good_code_quality""]
+}"
+298,300,https://github.com/react-hook-form/react-hook-form/pull/1091,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_title', 'unclear_or_missing_pr_description', 'breaks_compatibility']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_commit_message', 'good_code_quality']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:51:52+00:00,0,16000,stop,13681,12672,2766,2906,0.00870928,a4c4d76824691d28,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_title"", ""unclear_or_missing_pr_description"", ""breaks_compatibility""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_commit_message"", ""good_code_quality""]
+}"
+299,301,https://github.com/react-hook-form/react-hook-form/pull/12505,no,"['missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,deepseek/deepseek-r1-0528,DeepInfra,2026-12-25T19:51:52+00:00,0,16000,stop,17087,12672,2355,2408,0.00936476,1e6635fb25e88f62,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""solution_incorrect_or_inefficient""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"

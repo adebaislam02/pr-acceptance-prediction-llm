@@ -1,0 +1,1902 @@
+index,sheet_row,pr_url,accepted,red_flags,green_flags,status,error,model,provider,date_utc,temperature,max_tokens,finish_reason,prompt_tokens,cached_tokens,completion_tokens,reasoning_tokens,cost,prompt_sha,raw
+0,2,https://github.com/rails/rails/pull/45067,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_messages']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:33+00:00,0,2048,stop,14796,2176,83,0,0.002106,8000943df26d29e2,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_messages""
+  ]
+}"
+1,3,https://github.com/rails/rails/pull/50733,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:36+00:00,0,2048,stop,13961,2176,90,0,0.00198495,66d2f9990dae9edf,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+2,4,https://github.com/rails/rails/pull/45692,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:36+00:00,0,2048,stop,13105,2176,43,0,0.00182835,2487a8a40c106b59,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""missing_or_inadequate_test_cases"",""unclear_or_missing_pr_description""],""green_flags"":[""clear_pr_title"",""clear_commit_message""]}"
+3,5,https://github.com/rails/rails/pull/40765,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:36+00:00,0,2048,stop,13495,4224,65,0,0.00174645,5f85ff2511badbbd,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+4,6,https://github.com/rails/rails/pull/36664,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:36+00:00,0,2048,stop,15214,2176,43,0,0.0021447,988b8d5966b43bd5,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+5,7,https://github.com/rails/rails/pull/13121,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description', 'low_contributor_acceptance_rate']","['clear_pr_title', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:36+00:00,0,2048,stop,12537,0,51,0,0.00191115,ab5e57dde0995aa4,"{""accepted"": ""no"", ""red_flags"": [""pr_not_aligned_with_issue"", ""unclear_or_missing_pr_description"", ""low_contributor_acceptance_rate""], ""green_flags"": [""clear_pr_title"", ""manageable_number_of_changed_lines""]}"
+6,8,https://github.com/rails/rails/pull/54713,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:36+00:00,0,2048,stop,13523,11904,56,0,0.00116925,a74c71ba1ad20a67,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+7,9,https://github.com/rails/rails/pull/50983,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:36+00:00,0,2048,stop,15823,2176,65,0,0.00224925,6f7e053d198cb98b,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+8,10,https://github.com/rails/rails/pull/31571,no,"['low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:36+00:00,0,2048,stop,15550,0,63,0,0.0023703,e5da35af6f0d0f7d,"{""accepted"": ""no"", ""red_flags"": [""low_contributor_acceptance_rate"", ""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+9,11,https://github.com/rails/rails/pull/50261,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:38+00:00,0,2048,stop,14493,11392,56,0,0.00135315,829640ae77d970fd,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+10,12,https://github.com/rails/rails/pull/19169,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:38+00:00,0,2048,stop,12353,11392,52,0,0.00102975,67efe19271a8a45b,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]}"
+11,13,https://github.com/rails/rails/pull/48200,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:38+00:00,0,2048,stop,17168,11392,56,0,0.0017544,25b13a06e17476f0,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+12,14,https://github.com/rails/rails/pull/48085,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:39+00:00,0,2048,stop,13213,11392,59,0,0.00116295,a3144e66f250ad12,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""high_contributor_acceptance_rate"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""manageable_number_of_changed_lines""
+  ]
+}"
+13,15,https://github.com/rails/rails/pull/18298,no,"['solution_incorrect_or_inefficient', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:39+00:00,0,2048,stop,12851,11392,64,0,0.00111165,7ba3961c096eacee,"{""accepted"": ""no"", ""red_flags"": [""solution_incorrect_or_inefficient"", ""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+14,16,https://github.com/rails/rails/pull/17820,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:39+00:00,0,2048,stop,15120,11392,81,0,0.0014622,21c1370235b8545b,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+15,17,https://github.com/rails/rails/pull/46279,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:39+00:00,0,2048,stop,14617,2176,65,0,0.00206835,b533b1e77dfba822,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""high_contributor_acceptance_rate""
+  ]
+}"
+16,18,https://github.com/rails/rails/pull/37834,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:40+00:00,0,2048,stop,13637,11392,56,0,0.00122475,341f40615fdecb6c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+17,19,https://github.com/rails/rails/pull/41592,no,"['missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:40+00:00,0,2048,stop,12993,11904,72,0,0.00109935,0397ede96ebebedf,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+18,20,https://github.com/rails/rails/pull/50284,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:40+00:00,0,2048,stop,14711,11392,56,0,0.00138585,c4cfb82c06d5f663,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+19,21,https://github.com/rails/rails/pull/23512,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:42+00:00,0,2048,stop,13255,11392,43,0,0.00115965,009e09638829459f,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+20,22,https://github.com/rails/rails/pull/49677,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:42+00:00,0,2048,stop,12922,11392,47,0,0.0011121,9836b63971190304,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description"",""clear_commit_message""]}"
+21,23,https://github.com/rails/rails/pull/44009,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:42+00:00,0,2048,stop,13316,11392,65,0,0.001182,39da96b1235dd5f9,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""manageable_number_of_changed_lines"",
+    ""high_contributor_acceptance_rate"",
+    ""clear_commit_message""
+  ]
+}"
+22,24,https://github.com/rails/rails/pull/52313,no,"['low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:42+00:00,0,2048,stop,13505,11392,71,0,0.00121395,5d9bec5951c0e101,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""low_contributor_acceptance_rate"",
+    ""missing_or_inadequate_test_cases""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+23,25,https://github.com/rails/rails/pull/52670,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:42+00:00,0,2048,stop,23397,11392,65,0,0.00269415,fca2edc592ceccae,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+24,26,https://github.com/rails/rails/pull/13660,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:42+00:00,0,2048,stop,12813,11392,48,0,0.00109635,223b714474bae0c5,"{""accepted"":""no"",""red_flags"":[""missing_or_inadequate_test_cases"",""unclear_or_missing_pr_description""],""green_flags"":[""clear_alignment_with_issue"",""clear_pr_title"",""clear_commit_message"",""high_contributor_acceptance_rate""]}"
+25,27,https://github.com/rails/rails/pull/52849,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:43+00:00,0,2048,stop,16636,11904,81,0,0.0016512,5416491dbe3c35b5,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+26,28,https://github.com/rails/rails/pull/45353,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:43+00:00,0,2048,stop,17871,0,65,0,0.00271965,7e308c8431ee206e,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+27,29,https://github.com/rails/rails/pull/18797,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:43+00:00,0,2048,stop,13193,11392,61,0,0.00116115,2cd7c498f9cfef31,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description""],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_commit_message""]}"
+28,30,https://github.com/rails/rails/pull/43464,no,"['pr_not_aligned_with_issue', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:44+00:00,0,2048,stop,12573,11392,53,0,0.00106335,830c8dec0d0c07df,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description""],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_commit_message""]}"
+29,31,https://github.com/rails/rails/pull/14882,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:44+00:00,0,2048,stop,14750,11392,52,0,0.0013893,7827e5361159c5bc,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+30,32,https://github.com/rails/rails/pull/52824,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:45+00:00,0,2048,stop,16420,11392,62,0,0.0016458,381d106b633d2253,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+31,33,https://github.com/rails/rails/pull/31806,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:45+00:00,0,2048,stop,14183,11392,81,0,0.00132165,de290311f1a86594,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+32,34,https://github.com/rails/rails/pull/51026,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:45+00:00,0,2048,stop,12713,11392,36,0,0.00107415,2cb965b476caa50a,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description"",""clear_commit_message""]}"
+33,35,https://github.com/rails/rails/pull/44626,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'includes_test_cases', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:46+00:00,0,2048,stop,13831,11392,43,0,0.00124605,ae8ae6c85cfc2208,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description"",""includes_test_cases"",""high_contributor_acceptance_rate""]}"
+34,36,https://github.com/rails/rails/pull/45522,no,"['unclear_or_missing_pr_description', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:46+00:00,0,2048,stop,13078,11904,54,0,0.0011013,961d45efc22244ca,"{""accepted"": ""no"", ""red_flags"": [""unclear_or_missing_pr_description"", ""low_contributor_acceptance_rate""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+35,37,https://github.com/rails/rails/pull/53006,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:46+00:00,0,2048,stop,13499,11392,65,0,0.00120945,d4cacfe5abc4706c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+36,38,https://github.com/rails/rails/pull/41642,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:46+00:00,0,2048,stop,12909,11392,72,0,0.00112515,8a6d2a38b94a2ebf,"{""accepted"": ""no"", ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description"", ""solution_incorrect_or_inefficient""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+37,39,https://github.com/rails/rails/pull/42166,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:47+00:00,0,2048,stop,13486,11392,44,0,0.0011949,20ac7da787ee46f2,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+38,40,https://github.com/rails/rails/pull/28046,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'includes_test_cases', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:47+00:00,0,2048,stop,14434,11392,65,0,0.0013497,801c46f4c37de5b0,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate""
+  ]
+}"
+39,41,https://github.com/rails/rails/pull/18799,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:48+00:00,0,2048,stop,12840,11392,55,0,0.0011046,78ca701c4ddcb379,"{""accepted"":""no"",""red_flags"":[""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""solution_incorrect_or_inefficient""],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_commit_message""]}"
+40,42,https://github.com/rails/rails/pull/44349,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:48+00:00,0,2048,stop,16084,11392,83,0,0.001608,bfcb376295c26ca1,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+41,43,https://github.com/rails/rails/pull/44993,no,"['unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'includes_test_cases']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:48+00:00,0,2048,stop,13746,11392,80,0,0.0012555,e96dc0b12388e7fd,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient"",
+    ""low_contributor_acceptance_rate""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""includes_test_cases""
+  ]
+}"
+42,44,https://github.com/huggingface/transformers/pull/7018,no,"['unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate']","['manageable_number_of_changed_lines', 'clear_pr_title']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:48+00:00,0,2048,stop,13797,11392,45,0,0.00124215,84d2980881971514,"{""accepted"":""no"",""red_flags"":[""unclear_or_missing_pr_description"",""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate""],""green_flags"":[""manageable_number_of_changed_lines"",""clear_pr_title""]}"
+43,45,https://github.com/huggingface/transformers/pull/12953,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:48+00:00,0,2048,stop,13191,11392,52,0,0.00115545,3bddffb6eba40c83,"{""accepted"": ""yes"", ""red_flags"": [""missing_or_inadequate_test_cases""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]}"
+44,46,https://github.com/huggingface/transformers/pull/9532,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:49+00:00,0,2048,stop,13568,11392,50,0,0.0012108,6ded23d7620f268d,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+45,47,https://github.com/huggingface/transformers/pull/13888,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:49+00:00,0,2048,stop,12672,11392,39,0,0.0010698,c38c41429ae7ede4,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+46,48,https://github.com/huggingface/transformers/pull/11569,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:49+00:00,0,2048,stop,16781,11904,59,0,0.00165975,3faccacfa7abae41,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""high_contributor_acceptance_rate""
+  ]
+}"
+47,49,https://github.com/huggingface/transformers/pull/15482,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'includes_test_cases', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:49+00:00,0,2048,stop,14977,11392,52,0,0.00142335,fe3615c7c9690741,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""includes_test_cases"", ""high_contributor_acceptance_rate""]}"
+48,50,https://github.com/huggingface/transformers/pull/18069,no,"['low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:51+00:00,0,2048,stop,14798,11392,80,0,0.0014133,e1c69d454346ca1d,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+49,51,https://github.com/huggingface/transformers/pull/23409,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'includes_test_cases', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:51+00:00,0,2048,stop,14828,11392,65,0,0.0014088,e18b99da3a33c60e,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate""
+  ]
+}"
+50,52,https://github.com/huggingface/transformers/pull/5792,no,"['unclear_or_missing_pr_title', 'unclear_or_missing_pr_description', 'low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:51+00:00,0,2048,stop,18969,11392,66,0,0.00203055,48fb54f413750ef4,"{""accepted"": ""no"", ""red_flags"": [""unclear_or_missing_pr_title"", ""unclear_or_missing_pr_description"", ""low_contributor_acceptance_rate"", ""missing_or_inadequate_test_cases""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_commit_message""]}"
+51,53,https://github.com/huggingface/transformers/pull/2192,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:51+00:00,0,2048,stop,13542,11392,50,0,0.0012069,a6abbb6da47580e5,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+52,54,https://github.com/huggingface/transformers/pull/11524,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'includes_test_cases', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:51+00:00,0,2048,stop,12690,11392,52,0,0.0010803,560a8fb67f8a1e60,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""includes_test_cases"", ""high_contributor_acceptance_rate""]}"
+53,55,https://github.com/huggingface/transformers/pull/11994,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:51+00:00,0,2048,stop,16701,11392,72,0,0.00169395,94abfc20da9848f7,"{""accepted"": ""no"", ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description"", ""solution_incorrect_or_inefficient""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+54,56,https://github.com/huggingface/transformers/pull/17324,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'manageable_number_of_changed_lines', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:51+00:00,0,2048,stop,15895,11392,92,0,0.00158505,58ea9453f3fc7487,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_commit_message""
+  ]
+}"
+55,57,https://github.com/huggingface/transformers/pull/3100,no,"['pr_not_aligned_with_issue', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:51+00:00,0,2048,stop,13030,11392,56,0,0.0011337,b9d98aef853cb5e8,"{""accepted"": ""no"", ""red_flags"": [""pr_not_aligned_with_issue"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""], ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+56,58,https://github.com/huggingface/transformers/pull/5558,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:53+00:00,0,2048,stop,14030,11392,82,0,0.0012993,5078171f262bb7f1,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+58,60,https://github.com/huggingface/transformers/pull/24785,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:53+00:00,0,2048,stop,14647,11392,59,0,0.00137805,3e2e1785e576c54c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""high_contributor_acceptance_rate""
+  ]
+}"
+59,61,https://github.com/huggingface/transformers/pull/19464,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'good_code_quality']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:53+00:00,0,2048,stop,12950,11392,44,0,0.0011145,ba257b1d88cd8fc7,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""good_code_quality""]}"
+60,62,https://github.com/huggingface/transformers/pull/6098,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:53+00:00,0,2048,stop,13611,11392,36,0,0.00120885,cab09f37ee0781a4,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_commit_message""]}"
+61,63,https://github.com/huggingface/transformers/pull/26771,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_pr_title', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:53+00:00,0,2048,stop,13946,11392,60,0,0.0012735,3f61bf6108cc6446,"{""accepted"": ""no"", ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""], ""green_flags"": [""clear_pr_title"", ""manageable_number_of_changed_lines""]}"
+62,64,https://github.com/huggingface/transformers/pull/9978,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:54+00:00,0,2048,stop,12976,11392,52,0,0.0011232,3531ddc44ff2835c,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+63,65,https://github.com/huggingface/transformers/pull/23999,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:54+00:00,0,2048,stop,13481,11392,65,0,0.00120675,1e7dafcfb1bc4545,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+64,66,https://github.com/huggingface/transformers/pull/23156,no,"['pr_not_aligned_with_issue', 'large_number_of_changed_lines', 'missing_or_inadequate_test_cases']","['clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:54+00:00,0,2048,stop,19570,11392,73,0,0.0021249,bbba3432972661a1,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""large_number_of_changed_lines"",
+    ""missing_or_inadequate_test_cases""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""high_contributor_acceptance_rate""
+  ]
+}"
+65,67,https://github.com/huggingface/transformers/pull/24324,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'includes_test_cases', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:55+00:00,0,2048,stop,13240,11392,65,0,0.0011706,fcf7d6e8cff0d8e4,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate""
+  ]
+}"
+66,68,https://github.com/huggingface/transformers/pull/6847,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:55+00:00,0,2048,stop,12470,11392,52,0,0.0010473,bc0d4907bf612f07,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]}"
+67,69,https://github.com/huggingface/transformers/pull/9673,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:55+00:00,0,2048,stop,13718,11392,89,0,0.0012567,9a671b1b5e1dcc1c,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+68,70,https://github.com/huggingface/transformers/pull/17614,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:56+00:00,0,2048,stop,14300,11392,57,0,0.0013248,0dbed2e74620f5be,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]}"
+69,71,https://github.com/huggingface/transformers/pull/29446,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:56+00:00,0,2048,stop,14492,11392,90,0,0.0013734,e63644ced170ad8e,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+70,72,https://github.com/huggingface/transformers/pull/7872,no,"['unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:56+00:00,0,2048,stop,15496,11392,90,0,0.001524,0b0970ca74f2b68e,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""unclear_or_missing_pr_description"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+71,73,https://github.com/huggingface/transformers/pull/21772,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'includes_test_cases', 'high_contributor_acceptance_rate', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:56+00:00,0,2048,stop,15198,11392,47,0,0.0014535,41000cbd2f37c4c1,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description"",""includes_test_cases"",""high_contributor_acceptance_rate"",""clear_commit_message""]}"
+72,74,https://github.com/huggingface/transformers/pull/9988,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:57+00:00,0,2048,stop,20840,11392,81,0,0.0023202,2e946becfef3d1bd,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+73,75,https://github.com/huggingface/transformers/pull/13824,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:57+00:00,0,2048,stop,15122,11392,60,0,0.0014499,292e307f0ea4a00a,"{""accepted"": ""yes"", ""red_flags"": [""missing_or_inadequate_test_cases""], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""high_contributor_acceptance_rate""]}"
+74,76,https://github.com/huggingface/transformers/pull/20282,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:57+00:00,0,2048,stop,13022,11392,65,0,0.0011379,1637478423b918d4,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description""],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_commit_message""]}"
+75,77,https://github.com/huggingface/transformers/pull/7947,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_pr_title', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:58+00:00,0,2048,stop,13923,11392,52,0,0.00126525,2c165ecfab02b99b,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description""],""green_flags"":[""clear_pr_title"",""manageable_number_of_changed_lines""]}"
+76,78,https://github.com/huggingface/transformers/pull/598,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['manageable_number_of_changed_lines', 'clear_pr_title']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:58+00:00,0,2048,stop,13444,11392,52,0,0.0011934,74cf28023bd7309f,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description""],""green_flags"":[""manageable_number_of_changed_lines"",""clear_pr_title""]}"
+77,79,https://github.com/huggingface/transformers/pull/8016,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:58+00:00,0,2048,stop,14576,11392,65,0,0.001371,efef9a3630695626,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+78,80,https://github.com/huggingface/transformers/pull/2955,no,"['unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient', 'missing_or_inadequate_test_cases']","['manageable_number_of_changed_lines', 'clear_pr_title']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:59+00:00,0,2048,stop,13085,11392,68,0,0.00114915,e56b4f44609bcb7f,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient"",
+    ""missing_or_inadequate_test_cases""
+  ],
+  ""green_flags"": [
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title""
+  ]
+}"
+79,81,https://github.com/huggingface/transformers/pull/26789,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:59+00:00,0,2048,stop,12979,11392,44,0,0.00111885,853cbeb5263716d0,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+80,82,https://github.com/huggingface/transformers/pull/4773,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:54:59+00:00,0,2048,stop,12592,11392,52,0,0.0010656,c6ee8d7b3f660645,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]}"
+81,83,https://github.com/huggingface/transformers/pull/18419,yes,['low_contributor_acceptance_rate'],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:00+00:00,0,2048,stop,15271,11904,51,0,0.00142845,785a1ef97c9c0e6f,"{""accepted"": ""yes"", ""red_flags"": [""low_contributor_acceptance_rate""], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+82,84,https://github.com/huggingface/transformers/pull/5141,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:00+00:00,0,2048,stop,12782,11904,32,0,0.0010437,ca65cdf7bb66144e,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+83,85,https://github.com/huggingface/transformers/pull/21965,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_commit_messages', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:00+00:00,0,2048,stop,15154,11392,92,0,0.0014739,c35a01684f7da4f8,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_commit_messages"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""manageable_number_of_changed_lines""
+  ]
+}"
+84,86,https://github.com/huggingface/transformers/pull/17656,no,"['missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:01+00:00,0,2048,stop,14281,11392,81,0,0.00133635,9dc0177abba5d88a,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""solution_incorrect_or_inefficient"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+85,87,https://github.com/huggingface/transformers/pull/11596,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:01+00:00,0,2048,stop,13458,11392,55,0,0.0011973,2e2a84c43542dd77,"{""accepted"":""no"",""red_flags"":[""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""solution_incorrect_or_inefficient""],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+86,88,https://github.com/huggingface/transformers/pull/18585,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:01+00:00,0,2048,stop,15870,11392,65,0,0.0015651,9cd05bd494b7abe9,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+87,89,https://github.com/huggingface/transformers/pull/26091,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:01+00:00,0,2048,stop,13164,11392,87,0,0.0011724,85f1876f095aa66b,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+89,91,https://github.com/huggingface/transformers/pull/18051,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:02+00:00,0,2048,stop,14154,11392,90,0,0.0013227,3ab8ae8057415d85,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+90,92,https://github.com/huggingface/transformers/pull/26685,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:02+00:00,0,2048,stop,14796,11392,63,0,0.0014028,6d9c8fe616268ad7,"{""accepted"": ""no"", ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description"", ""low_contributor_acceptance_rate""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+91,93,https://github.com/huggingface/transformers/pull/18851,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:02+00:00,0,2048,stop,14581,11392,52,0,0.00136395,d32dd944189abc29,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+92,94,https://github.com/huggingface/transformers/pull/27141,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:03+00:00,0,2048,stop,15346,11392,65,0,0.0014865,0c29e62c1a943551,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+93,95,https://github.com/huggingface/transformers/pull/10920,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:03+00:00,0,2048,stop,13845,11392,40,0,0.00124635,e1f09f88d60e6e14,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_pr_description""]}"
+94,96,https://github.com/huggingface/transformers/pull/12449,yes,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:03+00:00,0,2048,stop,13691,11392,64,0,0.00123765,f6672faccd73eb2c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+95,97,https://github.com/huggingface/transformers/pull/28149,no,"['pr_not_aligned_with_issue', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'large_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:03+00:00,0,2048,stop,13002,11392,79,0,0.0011433,d3edbb312eb18ab5,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""large_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+96,98,https://github.com/huggingface/transformers/pull/9584,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:04+00:00,0,2048,stop,13515,11392,71,0,0.00121545,c244a62c084ac91e,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+97,99,https://github.com/huggingface/transformers/pull/9299,no,"['unclear_or_missing_pr_description', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:04+00:00,0,2048,stop,13730,11392,46,0,0.0012327,4b079e730e7f385c,"{""accepted"":""no"",""red_flags"":[""unclear_or_missing_pr_description"",""low_contributor_acceptance_rate""],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_commit_message""]}"
+98,100,https://github.com/huggingface/transformers/pull/31082,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:04+00:00,0,2048,stop,14283,11392,65,0,0.00132705,7a4760feb9192670,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+99,101,https://github.com/huggingface/transformers/pull/6929,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:05+00:00,0,2048,stop,14125,11392,92,0,0.00131955,b97313ea3b2e78c2,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+100,102,https://github.com/huggingface/transformers/pull/13617,no,"['breaks_compatibility', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:05+00:00,0,2048,stop,12986,11392,54,0,0.0011259,13fe9a52da0d3751,"{""accepted"": ""no"", ""red_flags"": [""breaks_compatibility"", ""solution_incorrect_or_inefficient""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+101,103,https://github.com/huggingface/transformers/pull/28984,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['manageable_number_of_changed_lines', 'clear_pr_title']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:05+00:00,0,2048,stop,15606,11392,61,0,0.0015231,66a5dcd24f0cc508,"{""accepted"": ""no"", ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description"", ""solution_incorrect_or_inefficient""], ""green_flags"": [""manageable_number_of_changed_lines"", ""clear_pr_title""]}"
+102,104,https://github.com/huggingface/transformers/pull/7356,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:05+00:00,0,2048,stop,12919,11392,52,0,0.00111465,0c90ec878aadec61,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+103,105,https://github.com/huggingface/transformers/pull/22564,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:06+00:00,0,2048,stop,13572,11392,92,0,0.0012366,ac1595f5faa4275a,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""clear_commit_message"",
+    ""manageable_number_of_changed_lines""
+  ]
+}"
+104,106,https://github.com/huggingface/transformers/pull/5310,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:07+00:00,0,2048,stop,12861,11392,39,0,0.00109815,349fcb7a038795f8,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+105,107,https://github.com/huggingface/transformers/pull/18601,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:08+00:00,0,2048,stop,13846,11392,54,0,0.0012549,10cab123a95dfb66,"{""accepted"":""no"",""red_flags"":[""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description""],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_commit_message""]}"
+106,108,https://github.com/huggingface/transformers/pull/17190,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'manageable_number_of_changed_lines', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:08+00:00,0,2048,stop,14314,11392,92,0,0.0013479,45dc983047d273cd,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_commit_message""
+  ]
+}"
+107,109,https://github.com/huggingface/transformers/pull/27924,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'large_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:08+00:00,0,2048,stop,18869,11392,90,0,0.00202995,b91ebfe8fb1c49e9,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""large_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+108,110,https://github.com/huggingface/transformers/pull/26238,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:08+00:00,0,2048,stop,14227,11392,65,0,0.00131865,b7a2b58568a4d618,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+109,111,https://github.com/huggingface/transformers/pull/25308,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'includes_test_cases', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:09+00:00,0,2048,stop,13871,11392,52,0,0.00125745,a72d8b7666d50a2f,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""includes_test_cases"", ""high_contributor_acceptance_rate""]}"
+110,112,https://github.com/huggingface/transformers/pull/18924,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:09+00:00,0,2048,stop,15081,11392,52,0,0.00143895,928986c090ec31ee,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+111,113,https://github.com/huggingface/transformers/pull/20707,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:09+00:00,0,2048,stop,13938,11392,52,0,0.0012675,c9f744b4349686ee,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+112,114,https://github.com/huggingface/transformers/pull/30726,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'includes_test_cases', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:10+00:00,0,2048,stop,13682,11392,52,0,0.0012291,4cb9757a8e603a65,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""includes_test_cases"", ""high_contributor_acceptance_rate""]}"
+113,115,https://github.com/huggingface/transformers/pull/15009,yes,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:10+00:00,0,2048,stop,14893,11392,59,0,0.00141495,49331a11b1f99517,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]
+}"
+114,116,https://github.com/huggingface/transformers/pull/5740,no,"['breaks_compatibility', 'solution_incorrect_or_inefficient', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:10+00:00,0,2048,stop,18004,11392,80,0,0.0018942,000e5bda66b71323,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""breaks_compatibility"",
+    ""solution_incorrect_or_inefficient"",
+    ""missing_or_inadequate_test_cases""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+115,117,https://github.com/eslint/eslint/pull/13451,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:10+00:00,0,2048,stop,24541,11392,65,0,0.00286575,09aaa9dd0dbee852,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+116,118,https://github.com/eslint/eslint/pull/16314,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:10+00:00,0,2048,stop,14245,2176,65,0,0.00201255,d2adbb70e6fcbc66,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+117,119,https://github.com/eslint/eslint/pull/14580,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:11+00:00,0,2048,stop,15853,11392,90,0,0.00157755,31ec9aef97a5edce,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+118,120,https://github.com/eslint/eslint/pull/9348,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:11+00:00,0,2048,stop,15838,11392,65,0,0.0015603,ab644af240a1f55a,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+119,121,https://github.com/eslint/eslint/pull/19417,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:11+00:00,0,2048,stop,13487,11392,43,0,0.00119445,79aa45997327fa77,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+120,122,https://github.com/eslint/eslint/pull/18021,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:12+00:00,0,2048,stop,17747,11392,65,0,0.00184665,83b827205cdfa775,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+121,123,https://github.com/eslint/eslint/pull/344,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:12+00:00,0,2048,stop,15198,11392,56,0,0.0014589,a5aab9a320da5ba1,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+122,124,https://github.com/eslint/eslint/pull/12205,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:13+00:00,0,2048,stop,13761,11392,43,0,0.00123555,f80a5328f3b0c413,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+123,125,https://github.com/eslint/eslint/pull/15495,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:13+00:00,0,2048,stop,14628,11904,65,0,0.0013404,b4565e1281049eda,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+124,126,https://github.com/eslint/eslint/pull/16539,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:13+00:00,0,2048,stop,14938,11392,65,0,0.0014253,0e6138345c256b00,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+125,127,https://github.com/eslint/eslint/pull/17945,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:13+00:00,0,2048,stop,17141,11392,65,0,0.00175575,d31630fb975bb825,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+126,128,https://github.com/eslint/eslint/pull/16563,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:14+00:00,0,2048,stop,23170,2176,65,0,0.0033513,0df02c6460c3d573,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+127,129,https://github.com/eslint/eslint/pull/18419,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:14+00:00,0,2048,stop,12943,11392,47,0,0.00111525,49769ab22015138d,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_pr_description"", ""manageable_number_of_changed_lines""]}"
+128,130,https://github.com/eslint/eslint/pull/4424,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:15+00:00,0,2048,stop,12544,11392,61,0,0.0010638,75cb455e4ba0f5fb,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description""],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_commit_message""]}"
+129,131,https://github.com/eslint/eslint/pull/18716,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:15+00:00,0,2048,stop,15436,11392,65,0,0.0015,45d3d77a21bf35d0,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+130,132,https://github.com/eslint/eslint/pull/17829,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:15+00:00,0,2048,stop,12898,11392,55,0,0.0011133,d6f65dc0eebe8de9,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description""],""green_flags"":[""clear_alignment_with_issue"",""clear_pr_title"",""clear_commit_message""]}"
+131,133,https://github.com/eslint/eslint/pull/8713,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:16+00:00,0,2048,stop,15399,11392,52,0,0.00148665,7fe94d249e6defdb,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+132,134,https://github.com/eslint/eslint/pull/915,no,"['low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:16+00:00,0,2048,stop,13390,11392,54,0,0.0011865,9c7448d433eb7550,"{""accepted"":""no"",""red_flags"":[""low_contributor_acceptance_rate"",""missing_or_inadequate_test_cases"",""unclear_or_missing_pr_description""],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_commit_message""]}"
+133,135,https://github.com/eslint/eslint/pull/12816,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:16+00:00,0,2048,stop,15350,11392,65,0,0.0014871,76692902e17f93cf,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+134,136,https://github.com/eslint/eslint/pull/16611,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:16+00:00,0,2048,stop,13781,11392,65,0,0.00125175,8f281f3edd1925b4,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+135,137,https://github.com/eslint/eslint/pull/10381,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:17+00:00,0,2048,stop,17920,11392,65,0,0.0018726,50c932aeb97dd78a,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+136,138,https://github.com/eslint/eslint/pull/11657,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:17+00:00,0,2048,stop,16324,11392,80,0,0.0016422,7821a15f41b41f90,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+137,139,https://github.com/eslint/eslint/pull/12987,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:17+00:00,0,2048,stop,21761,11392,43,0,0.00243555,57078cca7ea603d3,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+138,140,https://github.com/eslint/eslint/pull/19287,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:18+00:00,0,2048,stop,13271,11392,47,0,0.00116445,d5448d68b007513b,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]}"
+139,141,https://github.com/eslint/eslint/pull/19300,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:18+00:00,0,2048,stop,13236,11392,39,0,0.0011544,2bb4461c75f57d69,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""high_contributor_acceptance_rate"",""clear_pr_title"",""clear_pr_description"",""manageable_number_of_changed_lines""]}"
+141,143,https://github.com/eslint/eslint/pull/8563,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:18+00:00,0,2048,stop,13323,11392,62,0,0.00118125,8a7b456b09ccc4b4,"{""accepted"":""no"",""red_flags"":[""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description"",""solution_incorrect_or_inefficient""],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_commit_message""]}"
+142,144,https://github.com/eslint/eslint/pull/19533,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:18+00:00,0,2048,stop,14404,11392,39,0,0.0013296,a7c458c18bd09954,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description"",""high_contributor_acceptance_rate""]}"
+143,145,https://github.com/eslint/eslint/pull/14335,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:18+00:00,0,2048,stop,15028,11392,90,0,0.0014538,c83e78cab3da0681,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+144,146,https://github.com/eslint/eslint/pull/10571,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:19+00:00,0,2048,stop,15883,11392,80,0,0.00157605,d57d4b0d6ee28ba2,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+145,147,https://github.com/eslint/eslint/pull/18586,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:19+00:00,0,2048,stop,13440,11392,65,0,0.0012006,2b9595e0fb04d76c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+146,148,https://github.com/eslint/eslint/pull/17282,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:20+00:00,0,2048,stop,18981,11392,90,0,0.00204675,8e7ad3c9cda4d8f8,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+147,149,https://github.com/eslint/eslint/pull/17909,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:20+00:00,0,2048,stop,16408,11392,52,0,0.001638,c6890b1131f39c8d,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+148,150,https://github.com/eslint/eslint/pull/639,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:20+00:00,0,2048,stop,13904,11392,56,0,0.0012648,3c17f43227b710b0,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+149,151,https://github.com/eslint/eslint/pull/5278,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:20+00:00,0,2048,stop,22213,11392,52,0,0.00250875,270d425243dd5e9e,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+150,152,https://github.com/eslint/eslint/pull/19402,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:20+00:00,0,2048,stop,14312,11392,36,0,0.001314,6f5d5719dd614ca7,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+151,153,https://github.com/eslint/eslint/pull/19010,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:21+00:00,0,2048,stop,14436,11392,65,0,0.00135,3df8690f490f5d4f,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+152,154,https://github.com/eslint/eslint/pull/19274,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:21+00:00,0,2048,stop,12989,11392,50,0,0.00112395,db75fe9103fba8d4,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+153,155,https://github.com/eslint/eslint/pull/12935,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:22+00:00,0,2048,stop,14055,11392,80,0,0.00130185,c87ba886a08bd4dc,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+154,156,https://github.com/eslint/eslint/pull/18211,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:22+00:00,0,2048,stop,16332,11392,80,0,0.0016434,ccdad79ec715e3ea,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+155,157,https://github.com/eslint/eslint/pull/18812,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:22+00:00,0,2048,stop,12491,11392,50,0,0.00104925,bb2f0c5b8a15eac7,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description""],""green_flags"":[""clear_pr_title"",""clear_commit_message""]}"
+156,158,https://github.com/eslint/eslint/pull/4643,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:22+00:00,0,2048,stop,12540,11392,52,0,0.0010578,ef77d603a93f2dc1,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]}"
+157,159,https://github.com/eslint/eslint/pull/526,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:22+00:00,0,2048,stop,12421,11392,81,0,0.00105735,1dc7d62269f985d8,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+158,160,https://github.com/eslint/eslint/pull/8343,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:23+00:00,0,2048,stop,18315,11392,80,0,0.00194085,99dfdddcdf569f76,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+159,161,https://github.com/eslint/eslint/pull/11731,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:23+00:00,0,2048,stop,13407,11392,43,0,0.00118245,ac7a9de8d2eab8ca,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+160,162,https://github.com/eslint/eslint/pull/13056,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:23+00:00,0,2048,stop,14575,11392,52,0,0.00136305,c8f18149e65ce993,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+161,163,https://github.com/eslint/eslint/pull/19236,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:24+00:00,0,2048,stop,15038,11392,43,0,0.0014271,3c4ce25994a45491,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description"",""high_contributor_acceptance_rate""]}"
+162,164,https://github.com/eslint/eslint/pull/487,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:24+00:00,0,2048,stop,14243,11392,82,0,0.00133125,fb2d7b8d534f7861,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+163,165,https://github.com/eslint/eslint/pull/964,no,"['low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:24+00:00,0,2048,stop,14060,11392,90,0,0.0013086,e98d30acf3cf5d76,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""low_contributor_acceptance_rate"",
+    ""missing_or_inadequate_test_cases"",
+    ""solution_incorrect_or_inefficient"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+164,166,https://github.com/eslint/eslint/pull/7930,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:25+00:00,0,2048,stop,13468,11392,65,0,0.0012048,e7b93dce700ed105,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+165,167,https://github.com/eslint/eslint/pull/12333,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:25+00:00,0,2048,stop,13649,11392,81,0,0.00124155,692bed538fe5b322,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+166,168,https://github.com/eslint/eslint/pull/1381,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_commit_messages', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:25+00:00,0,2048,stop,14003,11392,62,0,0.00128325,e08e707f4e1e22e2,"{""accepted"":""no"",""red_flags"":[""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_commit_messages"",""solution_incorrect_or_inefficient""],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+167,169,https://github.com/mui/material-ui/pull/19648,no,"['breaks_compatibility', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:26+00:00,0,2048,stop,18316,11392,88,0,0.0019458,f5ef1927ac27c9db,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""breaks_compatibility"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+168,170,https://github.com/mui/material-ui/pull/22494,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:26+00:00,0,2048,stop,13667,11392,65,0,0.00123465,2fc444d20061575c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+169,171,https://github.com/mui/material-ui/pull/37463,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:26+00:00,0,2048,stop,13285,11392,56,0,0.00117195,a64b3678fb363e76,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+170,172,https://github.com/mui/material-ui/pull/21458,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:27+00:00,0,2048,stop,13216,11392,39,0,0.0011514,a32ea42d91a7b5b1,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""clear_pr_title"",""clear_pr_description"",""manageable_number_of_changed_lines"",""high_contributor_acceptance_rate""]}"
+171,173,https://github.com/mui/material-ui/pull/19072,no,"['low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:27+00:00,0,2048,stop,13388,11392,76,0,0.0011994,67e55c8f0c8323a4,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+172,174,https://github.com/mui/material-ui/pull/915,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:27+00:00,0,2048,stop,12625,11392,39,0,0.00106275,6bc16303d1bf8e26,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""manageable_number_of_changed_lines""]}"
+173,175,https://github.com/mui/material-ui/pull/6764,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:28+00:00,0,2048,stop,12684,11392,57,0,0.0010824,09e9eb612cbd4461,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]}"
+174,176,https://github.com/mui/material-ui/pull/30114,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:28+00:00,0,2048,stop,13441,11904,47,0,0.00115155,a34934d8ef3115ab,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title"", ""clear_pr_description"", ""manageable_number_of_changed_lines"", ""high_contributor_acceptance_rate""]}"
+175,177,https://github.com/mui/material-ui/pull/2476,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'large_number_of_changed_lines', 'unclear_or_missing_pr_description']","['clear_pr_title', 'clear_alignment_with_issue', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:28+00:00,0,2048,stop,21063,11392,91,0,0.00235965,faa1702929438fe2,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""large_number_of_changed_lines"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines""
+  ]
+}"
+176,178,https://github.com/mui/material-ui/pull/34408,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:29+00:00,0,2048,stop,13101,11392,47,0,0.00113895,c8d7362ec093c58e,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_pr_description"", ""manageable_number_of_changed_lines""]}"
+177,179,https://github.com/mui/material-ui/pull/20803,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:29+00:00,0,2048,stop,12514,11392,47,0,0.0010509,7ed9ce607dbd28a6,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""high_contributor_acceptance_rate""]}"
+178,180,https://github.com/mui/material-ui/pull/24489,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:29+00:00,0,2048,stop,20580,11392,82,0,0.0022818,9c8b99648b6cae91,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+179,181,https://github.com/mui/material-ui/pull/19390,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:29+00:00,0,2048,stop,12635,11392,90,0,0.00109485,2e1632d4cd944df0,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+180,182,https://github.com/mui/material-ui/pull/22300,no,"['pr_not_aligned_with_issue', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_pr_title', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:30+00:00,0,2048,stop,12495,11392,44,0,0.00104625,dd30ce579cbc650f,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description""],""green_flags"":[""clear_pr_title"",""manageable_number_of_changed_lines""]}"
+181,183,https://github.com/mui/material-ui/pull/15412,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:30+00:00,0,2048,stop,16232,11392,92,0,0.0016356,df6f6d12bded86d5,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+182,184,https://github.com/mui/material-ui/pull/31136,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:30+00:00,0,2048,stop,12894,11392,43,0,0.0011055,8c6f29d961022c35,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""clear_pr_title"",""clear_pr_description"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines""]}"
+183,185,https://github.com/mui/material-ui/pull/28118,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:31+00:00,0,2048,stop,12574,11392,33,0,0.0010515,e5f14eb7cddb6a8d,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""high_contributor_acceptance_rate"",""clear_pr_title"",""clear_pr_description""]}"
+184,186,https://github.com/mui/material-ui/pull/25689,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:31+00:00,0,2048,stop,15281,11392,50,0,0.00146775,b2d6ef436b7cfd69,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+185,187,https://github.com/mui/material-ui/pull/23263,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:31+00:00,0,2048,stop,13787,11392,36,0,0.00123525,e4a9d4baa296186c,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+186,188,https://github.com/mui/material-ui/pull/1279,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:32+00:00,0,2048,stop,12722,11392,39,0,0.0010773,304c789da3996335,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+187,189,https://github.com/mui/material-ui/pull/29888,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:32+00:00,0,2048,stop,13230,11392,65,0,0.0011691,3854506f76fc12ba,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_commit_messages""],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+188,190,https://github.com/mui/material-ui/pull/45471,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:32+00:00,0,2048,stop,13233,11392,52,0,0.00116175,2261b6f6471b19cc,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+189,191,https://github.com/mui/material-ui/pull/38989,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:32+00:00,0,2048,stop,14320,11392,43,0,0.0013194,318d2dbfc8dd5b44,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+190,192,https://github.com/mui/material-ui/pull/45941,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:32+00:00,0,2048,stop,13150,11392,52,0,0.0011493,1a71b9fd03fe1a80,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+191,193,https://github.com/mui/material-ui/pull/39692,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'clear_pr_title', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:33+00:00,0,2048,stop,12871,11392,57,0,0.00111045,e8fa57440b4720ff,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description""],""green_flags"":[""clear_alignment_with_issue"",""clear_pr_title"",""manageable_number_of_changed_lines""]}"
+192,194,https://github.com/mui/material-ui/pull/38086,no,"['breaks_compatibility', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:33+00:00,0,2048,stop,14159,11392,58,0,0.00130425,d0c4b839798ba495,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""breaks_compatibility"", ""missing_or_inadequate_test_cases""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]
+}"
+193,195,https://github.com/mui/material-ui/pull/19122,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:33+00:00,0,2048,stop,18387,11392,44,0,0.00193005,a511562eff61923e,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+194,196,https://github.com/mui/material-ui/pull/17661,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:33+00:00,0,2048,stop,12933,11392,36,0,0.00110715,fb8faab8d3d85a46,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+195,197,https://github.com/mui/material-ui/pull/7084,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:34+00:00,0,2048,stop,13761,11392,52,0,0.00124095,c698633540cca436,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+196,198,https://github.com/mui/material-ui/pull/20287,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:35+00:00,0,2048,stop,13630,11392,43,0,0.0012159,e84b9292761da898,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+197,199,https://github.com/mui/material-ui/pull/27689,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:35+00:00,0,2048,stop,13412,11392,50,0,0.0011874,85339146f6c1ee3e,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+198,200,https://github.com/mui/material-ui/pull/17192,no,"['low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:35+00:00,0,2048,stop,12507,11392,54,0,0.00105405,74c243675ac6ca25,"{""accepted"": ""no"", ""red_flags"": [""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+199,201,https://github.com/mui/material-ui/pull/43640,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'low_contributor_acceptance_rate']","['clear_pr_title', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:35+00:00,0,2048,stop,12678,11392,52,0,0.0010785,637f297d1e27a441,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""missing_or_inadequate_test_cases"",""unclear_or_missing_pr_description"",""low_contributor_acceptance_rate""],""green_flags"":[""clear_pr_title"",""manageable_number_of_changed_lines""]}"
+200,202,https://github.com/mui/material-ui/pull/3963,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_commit_messages']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:35+00:00,0,2048,stop,12383,11392,57,0,0.00103725,0b62c175065894ce,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_commit_messages""],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title""]}"
+201,203,https://github.com/mui/material-ui/pull/38548,no,"['unclear_or_missing_pr_description', 'low_contributor_acceptance_rate']","['clear_alignment_with_issue', 'clear_pr_title']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:35+00:00,0,2048,stop,13485,11392,46,0,0.00119595,b7e20eb887f1d3b3,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [""unclear_or_missing_pr_description"", ""low_contributor_acceptance_rate""],
+  ""green_flags"": [""clear_alignment_with_issue"", ""clear_pr_title""]
+}"
+202,204,https://github.com/mui/material-ui/pull/37510,no,"['solution_incorrect_or_inefficient', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:35+00:00,0,2048,stop,14129,11392,48,0,0.00129375,7c8b4878421a56cb,"{""accepted"":""no"",""red_flags"":[""solution_incorrect_or_inefficient"",""missing_or_inadequate_test_cases""],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+203,205,https://github.com/mui/material-ui/pull/23297,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:36+00:00,0,2048,stop,17167,11392,43,0,0.00174645,8cca89f74d44ef43,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+204,206,https://github.com/mui/material-ui/pull/3640,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:37+00:00,0,2048,stop,12796,11392,71,0,0.0011076,e69bcac199743964,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""clear_commit_message""
+  ]
+}"
+205,207,https://github.com/mui/material-ui/pull/41928,no,"['pr_not_aligned_with_issue', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:37+00:00,0,2048,stop,12865,11392,72,0,0.00111855,e2e66c6589ceadee,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+206,208,https://github.com/mui/material-ui/pull/28242,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:37+00:00,0,2048,stop,15146,11392,65,0,0.0014565,2cfb674c41811a2d,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+207,209,https://github.com/mui/material-ui/pull/15953,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:37+00:00,0,2048,stop,13187,11392,65,0,0.00116265,c1435a793013133c,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+208,210,https://github.com/mui/material-ui/pull/11861,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:37+00:00,0,2048,stop,13048,11392,90,0,0.0011568,880e024e79e0f0cf,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+209,211,https://github.com/mui/material-ui/pull/39600,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:38+00:00,0,2048,stop,13721,11392,43,0,0.00122955,19ff7f97a8874555,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+210,212,https://github.com/mui/material-ui/pull/4595,no,"['low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:38+00:00,0,2048,stop,13430,11392,90,0,0.0012141,6e38babb6f03612d,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""low_contributor_acceptance_rate"",
+    ""missing_or_inadequate_test_cases"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+211,213,https://github.com/mui/material-ui/pull/28735,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_pr_title', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:39+00:00,0,2048,stop,13102,11392,52,0,0.0011421,89484ff4e4a24aa7,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description""],""green_flags"":[""clear_pr_title"",""manageable_number_of_changed_lines""]}"
+212,214,https://github.com/mui/material-ui/pull/16072,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description', 'low_contributor_acceptance_rate']","['manageable_number_of_changed_lines', 'clear_pr_title']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:39+00:00,0,2048,stop,13055,11392,44,0,0.00113025,271fa473eaedfd88,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""unclear_or_missing_pr_description"",""low_contributor_acceptance_rate""],""green_flags"":[""manageable_number_of_changed_lines"",""clear_pr_title""]}"
+213,215,https://github.com/mui/material-ui/pull/35047,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:39+00:00,0,2048,stop,13440,11392,65,0,0.0012006,3b9afabef387d727,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+214,216,https://github.com/mui/material-ui/pull/14358,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['manageable_number_of_changed_lines', 'clear_pr_title']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:39+00:00,0,2048,stop,13189,11392,52,0,0.00115515,00051dbf7e5c8b72,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description""],""green_flags"":[""manageable_number_of_changed_lines"",""clear_pr_title""]}"
+215,217,https://github.com/mui/material-ui/pull/37163,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:39+00:00,0,2048,stop,14326,11392,90,0,0.0013485,ff6a9f2ce0293cfa,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+216,218,https://github.com/mui/material-ui/pull/5677,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:40+00:00,0,2048,stop,14738,11392,89,0,0.0014097,1f067ee384ff49e2,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+217,219,https://github.com/mui/material-ui/pull/24760,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:40+00:00,0,2048,stop,14178,11392,65,0,0.0013113,951ddd5e5bb25d7a,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+218,220,https://github.com/mui/material-ui/pull/19809,no,"['low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:40+00:00,0,2048,stop,12916,11392,90,0,0.001137,393a94417422a763,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""low_contributor_acceptance_rate"",
+    ""missing_or_inadequate_test_cases"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+219,221,https://github.com/pallets/flask/pull/4624,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:41+00:00,0,2048,stop,19755,11392,52,0,0.00214005,80fe269312235e3f,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+220,222,https://github.com/pallets/flask/pull/4666,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:41+00:00,0,2048,stop,17860,11392,65,0,0.0018636,40e6ef07a936f986,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+221,223,https://github.com/pallets/flask/pull/2362,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:41+00:00,0,2048,stop,13579,11392,65,0,0.00122145,666f9f42bfe17975,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+222,224,https://github.com/pallets/flask/pull/2223,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:42+00:00,0,2048,stop,13885,11392,44,0,0.00125475,dd3f536b04c763a8,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+223,225,https://github.com/pallets/flask/pull/2939,no,"['low_contributor_acceptance_rate', 'missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:42+00:00,0,2048,stop,13085,11392,86,0,0.00115995,1645f741d24eff62,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""low_contributor_acceptance_rate"",
+    ""missing_or_inadequate_test_cases"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+224,226,https://github.com/pallets/flask/pull/4935,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:43+00:00,0,2048,stop,14280,11392,44,0,0.001314,142af431a06fbef8,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+225,227,https://github.com/pallets/flask/pull/5659,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:43+00:00,0,2048,stop,14186,11904,62,0,0.0012723,4f5dff76c56b6314,"{""accepted"":""no"",""red_flags"":[""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description"",""solution_incorrect_or_inefficient""],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_commit_message""]}"
+226,228,https://github.com/pallets/flask/pull/2350,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:43+00:00,0,2048,stop,14923,11392,52,0,0.00141525,aa40add033e90bfd,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+227,229,https://github.com/pallets/flask/pull/3985,no,"['unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:43+00:00,0,2048,stop,13054,11392,55,0,0.0011367,21c2b6bbc8620e6d,"{""accepted"": ""no"", ""red_flags"": [""unclear_or_missing_pr_description"", ""missing_or_inadequate_test_cases""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+228,230,https://github.com/pallets/flask/pull/3434,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:43+00:00,0,2048,stop,14290,11392,47,0,0.0013173,2e4c9a91428f6c5c,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""high_contributor_acceptance_rate""]}"
+229,231,https://github.com/pallets/flask/pull/2346,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:43+00:00,0,2048,stop,12953,11392,52,0,0.00111975,7a086c6f9041f0ea,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+230,232,https://github.com/pallets/flask/pull/4722,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:44+00:00,0,2048,stop,16237,11392,52,0,0.00161235,c7f3225b14aa203d,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+231,233,https://github.com/pallets/flask/pull/3235,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:45+00:00,0,2048,stop,15219,11392,60,0,0.00146445,0b3c5692e6e97a74,"{""accepted"": ""yes"", ""red_flags"": [""missing_or_inadequate_test_cases""], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+232,234,https://github.com/pallets/flask/pull/3391,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:45+00:00,0,2048,stop,14693,11392,47,0,0.00137775,a83a6e489ca1ec5f,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""high_contributor_acceptance_rate""]}"
+233,235,https://github.com/pallets/flask/pull/2592,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:45+00:00,0,2048,stop,13105,11392,52,0,0.00114255,474647a85837bfc9,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+234,236,https://github.com/pallets/flask/pull/1766,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:45+00:00,0,2048,stop,14521,11392,39,0,0.00134715,e8bbc62edcb866eb,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description"",""high_contributor_acceptance_rate""]}"
+235,237,https://github.com/pallets/flask/pull/4779,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:45+00:00,0,2048,stop,14088,11392,47,0,0.001287,90e7867194228f43,"{""accepted"": ""yes"", ""red_flags"": [""missing_or_inadequate_test_cases""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+236,238,https://github.com/pallets/flask/pull/3923,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:45+00:00,0,2048,stop,15901,11392,44,0,0.00155715,1f7b2fa7619ced11,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+237,239,https://github.com/pallets/flask/pull/2089,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:46+00:00,0,2048,stop,12655,11392,52,0,0.00107505,6e5d743471a1e475,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+238,240,https://github.com/pallets/flask/pull/4998,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:46+00:00,0,2048,stop,13631,11392,52,0,0.00122145,41f62e64e79fab7a,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]}"
+239,241,https://github.com/pallets/flask/pull/4579,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:47+00:00,0,2048,stop,15411,11392,63,0,0.00149505,0fd94f5a532cd062,"{""accepted"": ""no"", ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+240,242,https://github.com/pallets/flask/pull/1450,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:47+00:00,0,2048,stop,12742,11904,63,0,0.0010563,605da6e42b777479,"{""accepted"": ""no"", ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+241,243,https://github.com/pallets/flask/pull/4412,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:47+00:00,0,2048,stop,14733,11392,39,0,0.00137895,7fee08f6ffee4436,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+242,244,https://github.com/pallets/flask/pull/4577,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:47+00:00,0,2048,stop,17074,11392,65,0,0.0017457,e9c86cd6566e8d79,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description"",
+    ""high_contributor_acceptance_rate""
+  ]
+}"
+243,245,https://github.com/pallets/flask/pull/3916,no,"['pr_not_aligned_with_issue', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'clear_pr_title']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:47+00:00,0,2048,stop,12567,11392,43,0,0.00105645,0ba1faaba714695c,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description""],""green_flags"":[""clear_alignment_with_issue"",""clear_pr_title""]}"
+244,246,https://github.com/pallets/flask/pull/4055,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:47+00:00,0,2048,stop,14031,11392,65,0,0.00128925,97ac6091f5c4a23d,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+245,247,https://github.com/pallets/flask/pull/1532,yes,[],"['clear_alignment_with_issue', 'high_contributor_acceptance_rate', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:48+00:00,0,2048,stop,12492,11392,40,0,0.0010434,6f18af56816f5cc4,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""high_contributor_acceptance_rate"", ""clear_pr_title"", ""clear_commit_message""]}"
+246,248,https://github.com/pallets/flask/pull/3456,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:48+00:00,0,2048,stop,13124,11392,56,0,0.0011478,9457725c3e655372,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+247,249,https://github.com/pallets/flask/pull/4318,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:49+00:00,0,2048,stop,12927,11392,44,0,0.00111105,16ff25dc9ece6c39,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message""]}"
+248,250,https://github.com/pallets/flask/pull/4350,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:49+00:00,0,2048,stop,13206,11392,90,0,0.0011805,67ecfa45394203d8,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+249,251,https://github.com/pallets/flask/pull/4576,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:49+00:00,0,2048,stop,14378,11392,56,0,0.0013359,2d03c84c03ba889b,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+250,252,https://github.com/pallets/flask/pull/4342,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:49+00:00,0,2048,stop,12746,11392,52,0,0.0010887,51aff4d16cabe406,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description"", ""clear_commit_message"", ""high_contributor_acceptance_rate""]}"
+251,253,https://github.com/pallets/flask/pull/4881,no,"['pr_not_aligned_with_issue', 'unclear_or_missing_pr_description', 'low_contributor_acceptance_rate']","['clear_pr_title', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:50+00:00,0,2048,stop,12899,11392,44,0,0.00110685,08303e83cb7e35e4,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""unclear_or_missing_pr_description"",""low_contributor_acceptance_rate""],""green_flags"":[""clear_pr_title"",""manageable_number_of_changed_lines""]}"
+252,254,https://github.com/pallets/flask/pull/1028,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_commit_messages', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:50+00:00,0,2048,stop,13351,11392,90,0,0.00120225,66a41714ad8f30a1,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_commit_messages"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+253,255,https://github.com/pallets/flask/pull/5200,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:50+00:00,0,2048,stop,14100,11392,90,0,0.0013146,b8619293b22abe3d,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+254,256,https://github.com/pallets/flask/pull/4651,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:50+00:00,0,2048,stop,12432,11392,39,0,0.0010338,0a53a7051e76ef23,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+255,257,https://github.com/pallets/flask/pull/3693,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_pr_title', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:51+00:00,0,2048,stop,15887,11904,65,0,0.00152925,9bcc486a002337ce,"{""accepted"": ""no"", ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""], ""green_flags"": [""clear_pr_title"", ""clear_commit_message"", ""manageable_number_of_changed_lines""]}"
+256,258,https://github.com/pallets/flask/pull/4407,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:51+00:00,0,2048,stop,14174,11392,52,0,0.0013029,ba131e04f6ae0c89,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+257,259,https://github.com/pallets/flask/pull/3238,no,"['low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:51+00:00,0,2048,stop,12322,11392,54,0,0.0010263,7d4805921e4dbe99,"{""accepted"": ""no"", ""red_flags"": [""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+258,260,https://github.com/pallets/flask/pull/3942,no,"['missing_or_inadequate_test_cases', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:52+00:00,0,2048,stop,12775,11392,55,0,0.00109485,57886b6840b5caf1,"{""accepted"": ""no"", ""red_flags"": [""missing_or_inadequate_test_cases"", ""unclear_or_missing_pr_description""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+259,261,https://github.com/pallets/flask/pull/1873,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:52+00:00,0,2048,stop,12597,11392,63,0,0.00107295,6a10c42e48dea50d,"{""accepted"": ""no"", ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+260,262,https://github.com/pallets/flask/pull/300,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'clear_commit_message', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:52+00:00,0,2048,stop,12426,11392,92,0,0.0010647,9ab5e498f6acc911,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""clear_commit_message"",
+    ""manageable_number_of_changed_lines""
+  ]
+}"
+262,264,https://github.com/pallets/flask/pull/1404,no,"['pr_not_aligned_with_issue', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['manageable_number_of_changed_lines', 'clear_pr_title']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:52+00:00,0,2048,stop,13074,11392,44,0,0.0011331,ab8ed5c165d7c897,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description""],""green_flags"":[""manageable_number_of_changed_lines"",""clear_pr_title""]}"
+263,265,https://github.com/pallets/flask/pull/3458,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:52+00:00,0,2048,stop,12934,11392,72,0,0.0011289,5719d2b2eaf6792c,"{""accepted"": ""no"", ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description"", ""solution_incorrect_or_inefficient""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+264,266,https://github.com/pallets/flask/pull/1584,no,"['low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:54+00:00,0,2048,stop,13372,11392,54,0,0.0011838,0fcb712dc7213e15,"{""accepted"": ""no"", ""red_flags"": [""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+265,267,https://github.com/pallets/flask/pull/4158,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:54+00:00,0,2048,stop,13594,11392,90,0,0.0012387,d97694205dfdb53a,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+266,268,https://github.com/pallets/flask/pull/2262,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'clear_commit_message', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:54+00:00,0,2048,stop,12778,11392,66,0,0.0011019,fc19a6eb5fbca8a8,"{""accepted"": ""no"", ""red_flags"": [""pr_not_aligned_with_issue"", ""missing_or_inadequate_test_cases"", ""solution_incorrect_or_inefficient""], ""green_flags"": [""clear_pr_title"", ""clear_commit_message"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines""]}"
+267,269,https://github.com/pallets/flask/pull/5705,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:54+00:00,0,2048,stop,18384,11392,52,0,0.0019344,0be43d68cc0f07e2,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+268,270,https://github.com/pallets/flask/pull/2425,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:54+00:00,0,2048,stop,12490,11392,39,0,0.0010425,0a483326ee6e9ea1,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+269,271,https://github.com/pallets/flask/pull/4202,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:54+00:00,0,2048,stop,12662,11392,63,0,0.0010827,a08e4eafdc20e589,"{""accepted"": ""no"", ""red_flags"": [""missing_or_inadequate_test_cases"", ""low_contributor_acceptance_rate"", ""unclear_or_missing_pr_description""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_commit_message""]}"
+270,272,https://github.com/pallets/flask/pull/2463,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:54+00:00,0,2048,stop,13516,11392,52,0,0.0012042,8066767745cd3529,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+271,273,https://github.com/react-hook-form/react-hook-form/pull/7938,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:55+00:00,0,2048,stop,12965,11392,90,0,0.00114435,1ab19403734142ad,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+272,274,https://github.com/react-hook-form/react-hook-form/pull/12194,no,"['unclear_or_missing_pr_description', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'includes_test_cases']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:56+00:00,0,2048,stop,22986,11392,90,0,0.0026475,dfa63b1abf3ea663,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""unclear_or_missing_pr_description"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""includes_test_cases""
+  ]
+}"
+273,275,https://github.com/react-hook-form/react-hook-form/pull/9758,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:56+00:00,0,2048,stop,26725,11392,65,0,0.00319335,952a5a4c7f28a5b5,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+274,276,https://github.com/react-hook-form/react-hook-form/pull/7781,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:56+00:00,0,2048,stop,15290,11392,36,0,0.0014607,782ccbd0df950cf0,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+275,277,https://github.com/react-hook-form/react-hook-form/pull/457,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:56+00:00,0,2048,stop,12592,11392,60,0,0.0010704,66fa3fd30a72a2f6,"{""accepted"": ""yes"", ""red_flags"": [""missing_or_inadequate_test_cases""], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+276,278,https://github.com/react-hook-form/react-hook-form/pull/1106,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:56+00:00,0,2048,stop,12771,11392,52,0,0.00109245,7df9139eb5df480d,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+277,279,https://github.com/react-hook-form/react-hook-form/pull/3334,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['manageable_number_of_changed_lines', 'clear_pr_title']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:56+00:00,0,2048,stop,13342,11392,60,0,0.0011829,606123b0c7bfeef1,"{""accepted"":""no"",""red_flags"":[""pr_not_aligned_with_issue"",""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description"",""solution_incorrect_or_inefficient""],""green_flags"":[""manageable_number_of_changed_lines"",""clear_pr_title""]}"
+278,280,https://github.com/react-hook-form/react-hook-form/pull/4402,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:56+00:00,0,2048,stop,12489,11392,90,0,0.00107295,432a22405f07e446,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+279,281,https://github.com/react-hook-form/react-hook-form/pull/11353,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:58+00:00,0,2048,stop,14146,11392,65,0,0.0013065,cdab1eb79d858dde,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+280,282,https://github.com/react-hook-form/react-hook-form/pull/2586,yes,['missing_or_inadequate_test_cases'],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:58+00:00,0,2048,stop,14691,11392,47,0,0.00137745,30302d7f7bfd2cad,"{""accepted"": ""yes"", ""red_flags"": [""missing_or_inadequate_test_cases""], ""green_flags"": [""clear_alignment_with_issue"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+281,283,https://github.com/react-hook-form/react-hook-form/pull/161,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:58+00:00,0,2048,stop,13137,11392,52,0,0.00114735,3abd1a187f68450f,"{""accepted"": ""yes"", ""red_flags"": [], ""green_flags"": [""clear_alignment_with_issue"", ""includes_test_cases"", ""high_contributor_acceptance_rate"", ""manageable_number_of_changed_lines"", ""clear_pr_title"", ""clear_pr_description""]}"
+282,284,https://github.com/react-hook-form/react-hook-form/pull/12295,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:58+00:00,0,2048,stop,13102,11392,65,0,0.0011499,7129e8318cc192b2,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+283,285,https://github.com/react-hook-form/react-hook-form/pull/2789,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:59+00:00,0,2048,stop,22472,11392,90,0,0.0025704,29420ad76ea91fac,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+284,286,https://github.com/react-hook-form/react-hook-form/pull/12689,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:59+00:00,0,2048,stop,12983,11392,43,0,0.00111885,5a29e56d029de752,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+285,287,https://github.com/react-hook-form/react-hook-form/pull/10881,yes,[],"['clear_alignment_with_issue', 'clear_pr_title', 'clear_pr_description', 'manageable_number_of_changed_lines', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:59+00:00,0,2048,stop,12453,11392,39,0,0.00103695,c8acd8b7a689c1f6,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""clear_pr_title"",""clear_pr_description"",""manageable_number_of_changed_lines"",""high_contributor_acceptance_rate""]}"
+286,288,https://github.com/react-hook-form/react-hook-form/pull/2300,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:55:59+00:00,0,2048,stop,12974,11904,36,0,0.0010749,5f725c59b2c12574,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_commit_message""]}"
+287,289,https://github.com/react-hook-form/react-hook-form/pull/3145,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:56:01+00:00,0,2048,stop,13167,11392,50,0,0.00115065,4201720d9220739f,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+288,290,https://github.com/react-hook-form/react-hook-form/pull/11355,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:56:01+00:00,0,2048,stop,12790,11392,50,0,0.0010941,d0c35f3fc8b54d13,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+289,291,https://github.com/react-hook-form/react-hook-form/pull/2263,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:56:01+00:00,0,2048,stop,12499,11392,43,0,0.00104625,ac67f9a2489bdcf4,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description"",""clear_commit_message"",""high_contributor_acceptance_rate""]}"
+290,292,https://github.com/react-hook-form/react-hook-form/pull/12743,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'includes_test_cases', 'high_contributor_acceptance_rate']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:56:01+00:00,0,2048,stop,12994,11392,43,0,0.0011205,690bcd4efca24404,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description"",""includes_test_cases"",""high_contributor_acceptance_rate""]}"
+291,293,https://github.com/react-hook-form/react-hook-form/pull/1033,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:56:01+00:00,0,2048,stop,13067,11392,43,0,0.00113145,36d4777e83af6958,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description""]}"
+292,294,https://github.com/react-hook-form/react-hook-form/pull/10328,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:56:01+00:00,0,2048,stop,13251,11392,47,0,0.00116145,3fc1d642a8e2c2cc,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description"",""clear_commit_message""]}"
+293,295,https://github.com/react-hook-form/react-hook-form/pull/1407,no,"['pr_not_aligned_with_issue', 'missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_pr_title', 'manageable_number_of_changed_lines', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:56:01+00:00,0,2048,stop,13054,11392,92,0,0.0011589,a61ac02ca4cf08b6,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""pr_not_aligned_with_issue"",
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_pr_title"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_commit_message""
+  ]
+}"
+294,296,https://github.com/react-hook-form/react-hook-form/pull/2085,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:56:02+00:00,0,2048,stop,13454,11392,65,0,0.0012027,2f5569aa0581fcf7,"{
+  ""accepted"": ""yes"",
+  ""red_flags"": [],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""includes_test_cases"",
+    ""high_contributor_acceptance_rate"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_pr_description""
+  ]
+}"
+295,297,https://github.com/react-hook-form/react-hook-form/pull/8608,yes,[],"['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_pr_description', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:56:02+00:00,0,2048,stop,12524,11392,36,0,0.0010458,fee696948ccdaa67,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_pr_description"",""clear_commit_message""]}"
+296,298,https://github.com/react-hook-form/react-hook-form/pull/10505,yes,[],"['clear_alignment_with_issue', 'includes_test_cases', 'high_contributor_acceptance_rate', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:56:02+00:00,0,2048,stop,12699,11392,43,0,0.00107625,f8f6057316803bc5,"{""accepted"":""yes"",""red_flags"":[],""green_flags"":[""clear_alignment_with_issue"",""includes_test_cases"",""high_contributor_acceptance_rate"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_commit_message""]}"
+297,299,https://github.com/react-hook-form/react-hook-form/pull/11801,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:56:03+00:00,0,2048,stop,33337,11392,90,0,0.00420015,ad6f178104f93081,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""missing_or_inadequate_test_cases"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description"",
+    ""solution_incorrect_or_inefficient""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"
+298,300,https://github.com/react-hook-form/react-hook-form/pull/1091,no,"['missing_or_inadequate_test_cases', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description', 'solution_incorrect_or_inefficient']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:56:03+00:00,0,2048,stop,12966,11392,62,0,0.0011277,e16b65e31d63fb4e,"{""accepted"":""no"",""red_flags"":[""missing_or_inadequate_test_cases"",""low_contributor_acceptance_rate"",""unclear_or_missing_pr_description"",""solution_incorrect_or_inefficient""],""green_flags"":[""clear_alignment_with_issue"",""manageable_number_of_changed_lines"",""clear_pr_title"",""clear_commit_message""]}"
+299,301,https://github.com/react-hook-form/react-hook-form/pull/12505,no,"['fails_tests', 'solution_incorrect_or_inefficient', 'low_contributor_acceptance_rate', 'unclear_or_missing_pr_description']","['clear_alignment_with_issue', 'manageable_number_of_changed_lines', 'clear_pr_title', 'clear_commit_message']",ok,,openai/gpt-4o-mini,OpenAI,2026-12-25T17:56:03+00:00,0,2048,stop,16309,11392,85,0,0.00164295,20b5f1a728a5db9c,"{
+  ""accepted"": ""no"",
+  ""red_flags"": [
+    ""fails_tests"",
+    ""solution_incorrect_or_inefficient"",
+    ""low_contributor_acceptance_rate"",
+    ""unclear_or_missing_pr_description""
+  ],
+  ""green_flags"": [
+    ""clear_alignment_with_issue"",
+    ""manageable_number_of_changed_lines"",
+    ""clear_pr_title"",
+    ""clear_commit_message""
+  ]
+}"

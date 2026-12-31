@@ -1,0 +1,383 @@
+Instruction:
+You are a pull-request review assistant. Given PR metadata and code diff, first predict acceptance ("yes" or "no"), then select which flags apply.
+Return valid JSON with exactly three keys: "accepted", "red_flags", and "green_flags"—no extra text.
+
+Allowed red_flags: pr_not_aligned_with_issue, missing_or_inadequate_test_cases, low_contributor_acceptance_rate, negative_sentiment_in_comments, large_number_of_changed_lines, unclear_or_missing_pr_title, unclear_or_missing_pr_description, unclear_or_missing_commit_messages, poor_code_quality, unresponsive_after_feedback, fails_tests, breaks_compatibility, solution_incorrect_or_inefficient, overengineered_solution
+Allowed green_flags: clear_alignment_with_issue, includes_test_cases, high_contributor_acceptance_rate, positive_sentiment_in_comments, manageable_number_of_changed_lines, clear_pr_title, clear_pr_description, clear_commit_message, good_code_quality, responsive_to_feedback
+
+Flag definitions. Select a flag only when the information shown for the PR supports it. If you cannot judge a flag from what is shown, do not select it.
+
+General rules:
+- Each flag is decided on its own. Never select both flags of an opposite pair (for example clear_pr_title and unclear_or_missing_pr_title). If both seem true, the more central part of the PR decides; if none is clearly more central, select neither. The only exception: includes_test_cases and missing_or_inadequate_test_cases may both be selected when tests exist but are not enough.
+- If a PR is neither clearly clear nor clearly unclear (title, description, commit messages), select neither flag.
+- The flags describe the PR itself. Do not choose a flag because you expect the PR to be accepted or rejected.
+- Ignore text written by bots, unfilled templates and merge commits.
+- Judge only the lines the PR adds or changes, not problems that already existed in the code.
+
+Issue alignment (does the diff do what the linked issue asks for?):
+- clear_alignment_with_issue: The PR fully solves the problem the linked issue describes: every requirement in the issue's title and description is addressed by the diff. Unrelated extra changes (for example clean-ups or a fix for a second issue) are allowed if they do not harm the solution; if they break or undo the fix, do not select this flag. A title or description that only claims to fix the issue is not evidence: check the diff.
+- pr_not_aligned_with_issue: The PR does not solve the linked issue, handles only part of the stated problem and leaves the rest open, misses a case the issue names, solves a different problem, or rules out an approach the issue asked for. Extra changes alone are not a reason. Not for a PR that solves the issue in an incorrect or inefficient way (that is solution_incorrect_or_inefficient), or one that fixes the issue but is too large or badly written. If the PR is partial and its code is also wrong, both of these flags can be selected.
+- If the issue is vague, or its description is empty, judge against the clearest reading of the issue title. If no issue can be read at all, select neither.
+
+Testing:
+- includes_test_cases: The diff adds or changes at least one test file, and at least one test relates to the changed behavior, even if it covers only part of it. A test file is in a tests, test, testing, spec, __tests__, cypress, e2e, __typetest__ or __mocks__ folder, or is named test_*, *_test.*, *.test.*, *.test-d.*, *.cy.* or *.spec.*. A PR that changes only test files gets this flag and never missing_or_inadequate_test_cases. Not for tests that exist elsewhere in the repository but are not in the diff, or a test file with only formatting or import changes.
+- missing_or_inadequate_test_cases: The diff changes executable logic, a default value, a type declaration or the logic of an example script, and there is no test file in the diff (select this flag alone); or the test files in the diff only touch unrelated behavior (select this flag alone); or the tests relate to the change but only check that the code runs or cover a small part of it (select both testing flags).
+- Select neither testing flag when tests are not expected: documentation only, comments, typos, translations, formatting, dependency or version bumps, configuration text, docstrings, static assets, CSS values, URL constants, removing an unused import, deleting a Dockerfile, or code that cannot be tested in the repository.
+
+Change size (use the number "Changed code lines" in the PR block; test and documentation files are already excluded; do not count yourself):
+- manageable_number_of_changed_lines: fewer than 200 changed code lines (0 to 199; 200 is not included).
+- large_number_of_changed_lines: more than 400 changed code lines (401 or more; 400 is not included).
+- From 200 to 400, including exactly 200 and exactly 400: select neither.
+
+Contributor history (use the "Contributor Stats" field; it counts only PRs decided before this PR was opened; decided_prs = merged + closed without merging):
+- If decided_prs is 9 or less, or acceptance_rate is N/A: select neither contributor flag. The two rules below need decided_prs of 10 or more (10 is included).
+- high_contributor_acceptance_rate: acceptance_rate is 94.24% or higher (exactly 94.24% is included).
+- low_contributor_acceptance_rate: acceptance_rate is 73.22% or lower (exactly 73.22% is included).
+- Above 73.22% and below 94.24%: select neither.
+
+Clarity (judge the text alone, not how much work the PR contains):
+- clear_pr_title: The title says what changes and where (an action plus the thing changed), for example "Fix crash when saving an empty form in the settings page". A component tag in front is fine if the rest says what changes. A short title that still says what and where is clear; a long title that does not say what changes is not. Ignore prefixes such as "fix:" or "[WIP]".
+- unclear_or_missing_pr_title: The title is empty or only an issue number, is generic ("Fix bug", "Updates", "Various fixes"), names a component or option but not what happens to it, or is so incomplete that the change cannot be guessed. A title that is accurate but covers only part of the change: select neither.
+- clear_pr_description: The description states the problem or goal and the approach, in enough detail that the diff can be followed. A link to the issue is not a substitute, and text in the issue does not count: judge the PR's own text. A one-line description that gives both for a trivial change (for example a typo fix) is clear. A partly filled template is clear if the filled part gives the problem and the approach.
+- unclear_or_missing_pr_description: The description is empty, contains only an issue reference or a closing keyword ("Fixes #123"), is an unfilled template, is a partly filled template that does not give the problem and the approach, or is one line that gives neither the problem nor the approach.
+- clear_commit_message: Most commit messages say what the commit changes, in a sentence or a recognizable convention ("Fix division by zero in progress bar"). A single commit whose message repeats the title and says what changes is clear.
+- unclear_or_missing_commit_messages: Most commit messages are non-descriptive ("fix", "wip", "update", "correct"), empty, or only merge or revert text with no content; or there is a single commit with a one-word message. One bad message among many good ones does not count. If half are descriptive and half are not, select neither.
+
+Code quality (judge only from the diff; ignore style that a formatter would fix; do not use it for wrong results, over-complexity, missing tests or size):
+- poor_code_quality: The added lines contain at least one major defect: (1) the same block of at least 8 added lines (blank lines count) appears two or more times in one non-test, non-generated file, or the block copies code that already exists as a helper; (2) an added non-test function of more than 45 added lines, or 4 or more nested control blocks (if, for, while, try, switch) in one non-test function; (3) no handling of an obvious failure point that the PR itself introduces (null, empty input, error return). Repository conventions are not defects: the same edit across sibling example scripts, code marked "Copied from", table-style tests, or templates repeated per database adapter. Minor defects alone never make a PR poor.
+- good_code_quality: No major defect, at most one minor defect, and at least one strength shown by an added line beyond the fix itself: new code reuses an existing helper instead of repeating it, or it handles an edge case. Minor defects are: leftover debug output, commented-out code, unused variables or imports; unrelated reformatting, renames or refactoring; naming, structure or error handling that differs from the surrounding code; hard-coded values where the surrounding code uses a constant or option; a workaround left with a TODO or a comment that admits it is a hack; unclear names; non-obvious logic with no comment. A one-line change cannot show a strength.
+- If neither rule is met, select neither flag. Do not set either code-quality flag on a PR with no code lines (documentation only) or on an automated PR.
+
+Critical flags (each needs a specific line, test result or API change as evidence, never a general impression):
+- fails_tests: The PR's own tests or the project's existing tests fail when run on the PR, and this is shown: a failing check reported in the description, a failing test named in the commit messages, or a failure visible in the diff (for example a test expects a value the changed code can no longer return). Not for a suspicion that a test might fail, a failure caused by the environment (a flaky or timed-out job, or one also present on the base branch), or a PR with no tests.
+- breaks_compatibility: The change can make existing users' code, data or configuration stop working or work differently without those users doing anything. The diff does one of these to something existing users depend on: removes or renames a public function, method, class, option or command; changes a signature (a required argument added, argument order changed); changes a default value, a return type or the error raised; changes a stored or serialized format or schema; or raises the minimum supported version. Select it even if the project's versioning policy allows the break in a major release. Not for private or internal code, new optional parameters with defaults that keep the old behavior, new features that do not change old behavior, or a break that follows a deprecation path the PR itself provides.
+- solution_incorrect_or_inefficient: The PR addresses the right problem but gives a wrong result for an input the issue describes, fixes the symptom while the cause remains, introduces a regression visible in the diff (a removed check, a changed condition that breaks another path), or does clearly wasteful work (repeated queries in a loop, repeated computation of the same value, a quadratic scan where the surrounding code uses an index). Judge from the diff only. Judge efficiency only where the surrounding code shows a better way or the cost grows with input size; ignore micro-optimizations. Not for a PR aimed at a different problem, style problems, a solution that works but is more complex than needed, or a disagreement about approach with no defect named.
+- overengineered_solution: The PR is more complex than the issue needs. The diff adds a new abstraction used once, a new option or setting nobody asked for, support for cases the issue does not mention, a large refactoring to fix a small local problem, or a new mechanism where the code base already has one that would do; and a clearly smaller change would solve the issue. Not for a large diff on its own, a refactoring the issue itself asks for, complexity the problem forces, or added tests and documentation. If the extra part is also wrong, select solution_incorrect_or_inefficient as well.
+
+Discussion flags (judge from the PR comments, review comments and reviews; ignore bot comments and the PR author's own comments when judging sentiment; the author's entries are marked "PR author"):
+- Judge sentiment on the tone and direction of the reviewers' comments, and responsiveness on what the author did. The two are independent.
+- For all the other flags, the discussion is not proof by itself. The merge decision and a maintainer's reason for closing cannot justify a flag. A reviewer's comment that points to a concrete defect counts only if the same defect is visible in the diff. The one exception is fails_tests, where a failing test or check shown in the discussion is evidence.
+- positive_sentiment_in_comments: Most reviewer comments are approving or appreciative with no unresolved objection: thanks, agreement, "looks good", offers to merge. Not for a single friendly remark among critical comments, courtesy words at the start of a rejection, or a thread with no reviewer comments.
+- negative_sentiment_in_comments: Most reviewer comments reject the approach, say the change is unnecessary, request a basic rework, or are dismissive or hostile in tone. Not for polite requests for changes or technical questions (that is neutral), a reviewer pointing out one bug, or criticism of the issue rather than the PR.
+- responsive_to_feedback: Reviewers asked for a change or asked a question, and the author replied or pushed a commit that addresses it. Not for a reply with only thanks, changes made before any feedback, or a thread in which no feedback was requested.
+- unresponsive_after_feedback: Reviewers asked for a change or asked a question, and the author did not reply or update the PR afterwards, or said they would and did not. Not for a PR closed by the maintainers shortly after a first comment, a request the author answered by arguing against it (that is a reply), or a thread with no feedback.
+
+Here is a worked example. Copy this structure exactly:
+
+Example Input:
+PR Title: Fix counter caches to work for models with composite primary keys
+Description: Fixes #50968.
+Commit Messages:
+["Fix counter caches to work for models with composite primary keys"]
+
+PR Comments:
+- byroot (MEMBER): Backported as 26aa77dba2e1b346ea026ccdd6dc8289753c1d6d
+
+Review Comments:
+- bogdan (CONTRIBUTOR): Are you sure eval is cool here? It might be slow. How about lambda?
+
+```suggestion
+    assert_difference ->{ order.reload.books_count }, -1 do
+```
+- fatkodima (MEMBER, PR author): That is the style used within this file. The slowness won't be noticeable, but I also don't like this pattern, so time to break it.
+- byroot (MEMBER): I think we're way past the point where we need to take a step back and figure out how to not have to check for CPK in such a ad hoc way everywhere.
+
+Even if we ignore how ugly this is, and fix all the call sites we may have missed, we're likely to constantly break CPK support when adding new features.
+- nvasilevski (CONTRIBUTOR): Generally we expected that `where(primary_key => id)` will "just work", or at least `where(primary_key => [id])` will work regardless of what shape `id` has.
+But it looks like we end up in a situation where only "multi" `where(primary_key => [id])` where `[id]` is an array of arrays for composite primary key models and array of plan ids for regular models.
+
+
+One of the possible options that was considered is to introduce some kind of a `Model.primary_key_scope(id_or_ids)` helper (at least for internal use) which will always know how to build a correct relation. The helper implementation may end up having similar `if` checks but at least consumers won't need to bother.
+
+It may be a bit harder but in the long term if we had `primary_key_scope` concept we could make sure that CPK relations and regular model relations have different implementation of the method so there will be no branching
+- nvasilevski (CONTRIBUTOR): Hey @fatkodima, do you remember why this line needed the array wrap as well?
+
+In this case we know that `id = object.id` will always represent one identifier so ` unscoped.where(primary_key => [id])` should just work. I tried it quickly and none of the tests seem to fail
+
+The `update_counters` does need at least something as indeed we can't know whether passed `id` is an array of ids or just a composite primary key array
+- fatkodima (MEMBER, PR author): Yeah, correct 🤦 We had `object.id`, not just `id`.
+- nvasilevski (CONTRIBUTOR): @casperisfine So after a small tweak this is the only place where we end up with a "not so pretty" handling. How would you feel about merging this as a bugfix but we will still work on a solution to make sure we get rid of `composite_primary_key? ` branches and everything that comes with it in a separate PR. Because even if we come up with something I'd prefer to ship it separately as this bugfix will need to be backported while a refactoring can be released in the next major
+- byroot (MEMBER): Yeah, that was my idea all along, I'm suggesting we clean this on on `main` but we won't be backporting it.
+
+And yes 7-1 need a fix for this, it's still much uglier than I would like, but a bug is a bug.
+- brendon (CONTRIBUTOR): I've come across this when implementing composite primary keys in the [positioning](https://github.com/brendon/positioning) gem. The format for a composite key (needing to be an array wrapped in an array) was surprising but as you say @nvasilevski, it does work fine. At least it means the codebase doesn't care about composite primary keys in terms of implementation detail. Is there a reason for the double-wrapping requirement? And was there any further progress on a `primary_key_scope`?
+
+Reviews:
+- nvasilevski (CONTRIBUTOR) [APPROVED]: Thank you!
+
+Code Diff:
+diff --git a/activerecord/lib/active_record/counter_cache.rb b/activerecord/lib/active_record/counter_cache.rb
+index 0220788fb317c..139e103df6dd0 100644
+--- a/activerecord/lib/active_record/counter_cache.rb
++++ b/activerecord/lib/active_record/counter_cache.rb
+@@ -66,7 +66,7 @@ def reset_counters(id, *counters, touch: nil)
+           updates.merge!(touch_updates)
+         end
+ 
+-        unscoped.where(primary_key => object.id).update_all(updates) if updates.any?
++        unscoped.where(primary_key => [object.id]).update_all(updates) if updates.any?
+ 
+         true
+       end
+@@ -113,6 +113,7 @@ def reset_counters(id, *counters, touch: nil)
+       #   #    `updated_at` = '2016-10-13T09:59:23-05:00'
+       #   #  WHERE id IN (10, 15)
+       def update_counters(id, counters)
++        id = [id] if composite_primary_key? && id.is_a?(Array) && !id[0].is_a?(Array)
+         unscoped.where!(primary_key => id).update_counters(counters)
+       end
+ 
+@@ -212,8 +213,8 @@ def destroy_row
+         if affected_rows > 0
+           counter_cached_association_names.each do |association_name|
+             association = association(association_name)
+-            foreign_key = association.reflection.foreign_key.to_sym
+-            unless destroyed_by_association && destroyed_by_association.foreign_key.to_sym == foreign_key
++
++            unless destroyed_by_association && _foreign_keys_equal?(destroyed_by_association.foreign_key, association.reflection.foreign_key)
+               association.decrement_counters
+             end
+           end
+@@ -221,5 +222,9 @@ def destroy_row
+ 
+         affected_rows
+       end
++
++      def _foreign_keys_equal?(fkey1, fkey2)
++        fkey1 == fkey2 || Array(fkey1).map(&:to_sym) == Array(fkey2).map(&:to_sym)
++      end
+   end
+ end
+diff --git a/activerecord/test/cases/counter_cache_test.rb b/activerecord/test/cases/counter_cache_test.rb
+index 962a9415d58de..f73fe8c556eea 100644
+--- a/activerecord/test/cases/counter_cache_test.rb
++++ b/activerecord/test/cases/counter_cache_test.rb
+@@ -17,10 +17,12 @@
+ require "models/subscriber"
+ require "models/subscription"
+ require "models/book"
++require "models/cpk"
+ require "active_support/core_ext/enumerable"
+ 
+ class CounterCacheTest < ActiveRecord::TestCase
+-  fixtures :topics, :categories, :categorizations, :cars, :dogs, :dog_lovers, :people, :friendships, :subscribers, :subscriptions, :books
++  fixtures :topics, :categories, :categorizations, :cars, :dogs, :dog_lovers, :people, :friendships, :subscribers, :subscriptions, :books,
++    :cpk_orders, :cpk_books
+ 
+   class ::SpecialTopic < ::Topic
+     has_many :special_replies, foreign_key: "parent_id"
+@@ -42,11 +44,25 @@ class ::SpecialReply < ::Reply
+   end
+ 
+   test "increment counter by specific amount" do
+-    assert_difference "@topic.reload.replies_count", +2 do
++    assert_difference -> { @topic.reload.replies_count }, +2 do
+       Topic.increment_counter(:replies_count, @topic.id, by: 2)
+     end
+   end
+ 
++  test "increment counter for cpk model" do
++    order = Cpk::Order.first
++    assert_difference -> { order.reload.books_count } do
++      Cpk::Order.increment_counter(:books_count, order.id)
++    end
++  end
++
++  test "increment counter for multiple cpk model records" do
++    order1, order2 = Cpk::Order.first(2)
++    assert_difference [-> { order1.reload.books_count }, -> { order2.reload.books_count }] do
++      Cpk::Order.increment_counter(:books_count, [order1.id, order2.id])
++    end
++  end
++
+   test "decrement counter" do
+     assert_difference "@topic.reload.replies_count", -1 do
+       Topic.decrement_counter(:replies_count, @topic.id)
+@@ -59,6 +75,13 @@ class ::SpecialReply < ::Reply
+     end
+   end
+ 
++  test "decrement counter for cpk model" do
++    order = Cpk::Order.first
++    assert_difference -> { order.reload.books_count }, -1 do
++      Cpk::Order.decrement_counter(:books_count, order.id)
++    end
++  end
++
+   test "reset counters" do
+     # throw the count off by 1
+     Topic.increment_counter(:replies_count, @topic.id)
+@@ -148,6 +171,17 @@ class ::SpecialReply < ::Reply
+     end
+   end
+ 
++  test "reset counters for cpk model" do
++    order = Cpk::Order.first
++    # throw the count off by 1
++    Cpk::Order.increment_counter(:books_count, order.id)
++
++    # check that it gets reset
++    assert_difference -> { order.reload.books_count }, -1 do
++      Cpk::Order.reset_counters(order.id, :books)
++    end
++  end
++
+   test "update counter with initial null value" do
+     category = categories(:general)
+     assert_equal 2, category.categorizations.count
+@@ -177,6 +211,13 @@ class ::SpecialReply < ::Reply
+     end
+   end
+ 
++  test "update counter for decrement for cpk model" do
++    order = Cpk::Order.first
++    assert_difference -> { order.reload.books_count }, -3 do
++      Cpk::Order.update_counters(order.id, books_count: -3)
++    end
++  end
++
+   test "update other counters on parent destroy" do
+     david, joanna = dog_lovers(:david, :joanna)
+     _ = joanna # squelch a warning
+diff --git a/activerecord/test/models/cpk/book.rb b/activerecord/test/models/cpk/book.rb
+index 11e322aff6661..f882f9b55e968 100644
+--- a/activerecord/test/models/cpk/book.rb
++++ b/activerecord/test/models/cpk/book.rb
+@@ -5,7 +5,7 @@ class Book < ActiveRecord::Base
+     attr_accessor :fail_destroy
+ 
+     self.table_name = :cpk_books
+-    belongs_to :order, autosave: true, query_constraints: [:shop_id, :order_id]
++    belongs_to :order, autosave: true, query_constraints: [:shop_id, :order_id], counter_cache: true
+     belongs_to :author, class_name: "Cpk::Author"
+ 
+     has_many :chapters, query_constraints: [:author_id, :book_id]
+diff --git a/activerecord/test/schema/schema.rb b/activerecord/test/schema/schema.rb
+index 3236fbb238d96..7d9c2f831f032 100644
+--- a/activerecord/test/schema/schema.rb
++++ b/activerecord/test/schema/schema.rb
+@@ -285,6 +285,7 @@
+   create_table :cpk_orders, force: true do |t|
+     t.integer :shop_id
+     t.string :status
++    t.integer :books_count, default: 0
+   end
+ 
+   create_table :cpk_order_tags, primary_key: [:order_id, :tag_id], force: true do |t|
+
+Changed code lines: 11
+Changed test lines: 48
+Contributor Stats: {"contributor": "fatkodima", "decided_prs": 852, "merged_prs": 752, "acceptance_rate": "88.26%", "as_of": "2024-02-06T13:35:09Z"}
+Issue Title: counter_cache doesn't work with composite PKs
+Issue Description: ### Steps to reproduce
+<!-- (Guidelines for creating a bug report are [available
+here](https://edgeguides.rubyonrails.org/contributing_to_ruby_on_rails.html#creating-a-bug-report)) -->
+
+<!-- Paste your executable test case created from one of the scripts found [here](https://edgeguides.rubyonrails.org/contributing_to_ruby_on_rails.html#create-an-executable-test-case) below: -->
+```ruby
+# frozen_string_literal: true
+
+require "bundler/inline"
+
+gemfile(true) do
+  source "https://rubygems.org"
+
+  git_source(:github) { |repo| "https://github.com/#{repo}.git" }
+
+  gem "rails", github: "rails/rails", branch: "main"
+  gem "sqlite3"
+end
+
+require "active_record"
+require "minitest/autorun"
+require "logger"
+
+# This connection will do for database-independent bug reports.
+ActiveRecord::Base.establish_connection(adapter: "sqlite3", database: ":memory:")
+ActiveRecord::Base.logger = Logger.new(STDOUT)
+
+ActiveRecord::Schema.define do
+  create_table :test_background_check_requests, force: true do |t|
+    t.integer :candidate_id
+    t.integer :account_id
+    t.string :name
+  end
+
+  create_table :test_candidates, force: true, primary_key: %i[candidate_id account_id] do |t|
+    t.integer :candidate_id
+    t.integer :account_id
+    t.integer :test_background_check_requests_count
+    t.string :name
+  end
+end
+
+class TestCandidate < ActiveRecord::Base
+  self.primary_key = %i[candidate_id account_id]
+  has_many :test_background_check_requests, query_constraints: [:candidate_id, :account_id], inverse_of: :test_candidate
+end
+
+class TestBackgroundCheckRequest < ActiveRecord::Base
+  belongs_to :test_candidate, counter_cache: true, query_constraints: [:candidate_id, :account_id]
+end
+
+class BugTest < Minitest::Test
+  def test_association_stuff
+    test_candidate = TestCandidate.create!(candidate_id: 1, account_id: 1, name: "Foo Barson")
+    test_candidate.test_background_check_requests.create!(candidate_id: 1, account_id: 1, name: "Background check request 1")
+
+    assert_equal 1, TestBackgroundCheckRequest.count
+    assert_equal 1, test_candidate.reload.test_background_check_requests_count
+  end
+end
+```
+
+### Expected behavior
+It is expected that the creation of the `TestBackgroundCheckRequest` will succeed, and that the associated `TestCandidate` would have a `test_background_check_request_count` of `1`.
+
+### Actual behavior
+
+The creation of the `TestBackgroundCheckRequest` fails with the following exception:
+
+```
+3.2.2 :057 > candidate.test_background_check_requests.create!(candidate_id: 1, account_id: 1, name: "Background check request 1")
+D, [2024-02-05T15:23:08.589637 #90419] DEBUG -- :   TRANSACTION (0.0ms)  begin transaction
+D, [2024-02-05T15:23:08.589781 #90419] DEBUG -- :   TestBackgroundCheckRequest Create (0.2ms)  INSERT INTO "test_background_check_requests" ("candidate_id", "account_id", "name") VALUES (?, ?, ?) RETURNING "id"  [["candidate_id", 1], ["account_id", 1], ["name", "Background check request 1"]]
+D, [2024-02-05T15:23:08.589958 #90419] DEBUG -- :   TRANSACTION (0.0ms)  rollback transaction
+/Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/predicate_builder.rb:82:in `block (2 levels) in expand_from_hash': Expected corresponding value for ["candidate_id", "account_id"] to be an Array (ArgumentError)
+
+              raise ArgumentError, "Expected corresponding value for #{key} to be an Array" unless ids_set.is_a?(Array)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/predicate_builder.rb:81:in `map'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/predicate_builder.rb:81:in `block in expand_from_hash'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/predicate_builder.rb:79:in `each'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/predicate_builder.rb:79:in `flat_map'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/predicate_builder.rb:79:in `expand_from_hash'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/predicate_builder.rb:25:in `build_from_hash'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/query_methods.rb:1530:in `build_where_clause'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/relation/query_methods.rb:943:in `where!'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/counter_cache.rb:116:in `update_counters'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/locking/optimistic.rb:182:in `update_counters'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/persistence.rb:976:in `increment!'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/locking/optimistic.rb:64:in `increment!'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/callbacks.rb:436:in `increment!'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/associations/belongs_to_association.rb:106:in `update_counters'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/associations/belongs_to_association.rb:58:in `increment_counters'
+	from /Users/markosfragkakis/.rvm/gems/ruby-3.2.2/bundler/gems/rails-0add5dba834f/activerecord/lib/active_record/counter_cache.rb:203:in `block in _create_record'
+	... 44 levels...
+3.2.2 :058 > 
+```
+
+### System configuration
+**Rails version**:
+7.1.3
+**Ruby version**:
+3.2.2
+
+Example Output:
+{"accepted": "yes", "red_flags": ["unclear_or_missing_pr_description"], "green_flags": ["clear_alignment_with_issue", "includes_test_cases", "manageable_number_of_changed_lines", "clear_pr_title", "clear_commit_message", "responsive_to_feedback"]}
+---
+
+Now process this new PR:
+[THE PR TO JUDGE GOES HERE]
+
+Answer with only the JSON object starting at '{' and ending at '}':
