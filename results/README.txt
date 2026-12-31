@@ -23,6 +23,10 @@ FILES
   12_flags_vs_merge_outcome.csv        share of merged PRs with and without each flag, Fisher test
   13_flag_correlations.csv             phi correlations between the gold flags
   14_contributor_threshold_check.csv   contributor flags with a minimum of 5 to 20 decided PRs
+  15_keyword_baseline_vs_models.csv    keyword baseline against each model with comments (Run B), McNemar test, p_holm = corrected p.
+                                       The baseline predicts "not merged" when the comments contain closing language
+                                       (such as duplicate, superseded, closing this) and "merged" otherwise.
+                                       All 300 pairs: accuracy 0.780, macro-F1 0.683, recall 0.971 merged and 0.362 not merged.
   results_table_perflag_kappa.csv      agreement of the second annotation (61 PRs)
   ../predictions/                      36 files, one per run, model and prompt type, with the raw answers
   ../prompts/, ../run_v12.py           the 12 prompt texts, the flag definitions and the script
