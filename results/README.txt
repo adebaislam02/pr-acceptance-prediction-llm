@@ -29,7 +29,7 @@ FILES
                                        All 300 pairs: accuracy 0.780, macro-F1 0.683, recall 0.971 merged and 0.362 not merged.
   results_table_perflag_kappa.csv      agreement of the second annotation (61 PRs)
   ../predictions/                      36 files, one per run, model and prompt type, with the raw answers
-  ../prompts/, ../run_v12.py           the 12 prompt texts, the flag definitions and the script
+  ../prompts/, ../run_v12.py           the 9 prompt texts used in the runs, the flag definitions and the script
 
 FLAG GROUPS
   17 main flags = 4 number flags (size, contributor) + 13 judgement flags. This is the headline macro-F1.
