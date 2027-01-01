@@ -8,7 +8,7 @@ Replication package for the paper *"LLMs for Pull Request Acceptance Prediction 
 
 | Path | What it is |
 |---|---|
-| `FINAL_DATASET_FIXED.csv` | 300 PR-issue pairs (299 distinct PRs) with the annotated flags (dataset version v16) |
+| `FINAL_DATASET_FIXED.csv` | 300 PR-issue pairs (299 distinct PRs) with the annotated flags |
 | `annotation/` | Annotation guidelines, second annotation, re-annotation files and label changes (see `annotation/README.md`) |
 | `run_v12.py` | Builds the prompts and calls the models |
 | `flag_definitions_v12g.txt`, `prompts/` | Flag definitions and the exact prompts, with a placeholder for the PR to judge |

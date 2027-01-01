@@ -7,7 +7,7 @@
 - Size flags count code lines only: fewer than 200 is manageable and more than 400 is large.
 - PR reviews were collected in addition to comments. New columns: `pr_author`, `pr_comments_full`, `pr_review_comments_full`, `pr_reviews`.
 - Labels were checked against written annotation guidelines. An AI tool was used to point out doubtful labels, and the authors decided every change.
-- 493 flags changed in 250 of the 300 pairs: contributor 180, commit messages 119, discussion flags 70, testing 42, title, description and alignment 33, code quality 27, size 22. `annotation/flag_changes_v1_to_v16.csv` lists each one.
+- 493 flags changed in 250 of the 300 pairs: contributor 180, commit messages 119, discussion flags 70, testing 42, title, description and alignment 33, code quality 27, size 22. `annotation/flag_changes_since_v1.csv` lists each one.
 - `Evidence note (codebook audit)` gives the reason for label changes made in the audit.
 
 **Experiments**

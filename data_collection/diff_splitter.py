@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-R1.6 helper: split each PR diff's changed lines into code / test / doc buckets,
+Split each PR diff's changed lines into code / test / doc buckets,
 then check how often the size flag (manageable/large) would flip if test+doc
 lines were excluded from the count.
 

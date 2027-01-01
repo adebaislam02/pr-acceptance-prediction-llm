@@ -4,7 +4,7 @@ Fetch created_at / closed_at / merged_at from the GitHub API for every
 unique pr_url in FINAL_DATASET_FIXED.csv. Add the three fields as new
 columns, preserving row order and every other column exactly.
 
-Motivation: reviewer concern about data contamination. If a model's
+Motivation: data contamination. If a model's
 pretraining cutoff predates a PR's resolution, that PR could have been
 memorized. Fetching the three dates lets us split the evaluation set
 into "possibly-memorized" vs "structurally-guaranteed-unseen" buckets

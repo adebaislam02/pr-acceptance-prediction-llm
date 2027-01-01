@@ -1,7 +1,7 @@
 """Keyword baseline without a language model, compared with every model that saw the comments (Run B): result 15.
 
 Rule: predict "not merged" when the PR comments, review comments or reviews contain closing language, otherwise "merged".
-The rule and its word list were suggested by an anonymous reviewer of the paper.
+The rule and its word list follow a suggestion made during peer review.
 """
 import json
 import re

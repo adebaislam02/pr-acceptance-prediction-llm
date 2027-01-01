@@ -1,5 +1,5 @@
 RESULTS
-Scored with FINAL_DATASET_FIXED.csv (dataset version v16). Runs: 25-27 December 2026.
+Scored with FINAL_DATASET_FIXED.csv. Runs: 25-27 December 2026.
 
 RUNS
   A = main run: no comments, 20 flags, all 20 defined in the prompt. 4 models x 4 prompt types.
@@ -26,7 +26,7 @@ FILES
   15_keyword_baseline_vs_models.csv    keyword baseline against each model with comments (Run B), McNemar test, p_holm = corrected p.
                                        The baseline predicts "not merged" when the comments contain closing language
                                        (such as duplicate, superseded, closing this) and "merged" otherwise.
-                                       Made by evaluation/7_keyword_baseline.py. An anonymous reviewer suggested the rule and word list.
+                                       Made by evaluation/7_keyword_baseline.py. The rule and its word list follow a suggestion made during peer review.
                                        All 300 pairs: accuracy 0.780, macro-F1 0.683, recall 0.971 merged and 0.362 not merged.
   results_table_perflag_kappa.csv      agreement of the second annotation (61 PRs)
   ../predictions/                      36 files, one per run, model and prompt type, with the raw answers
@@ -45,15 +45,9 @@ SETTINGS
   N = 300 zero-shot, 299 for each one-shot, 296 few-shot (3 examples and index 57, the same PR as example 88, are left out).
   No failed or unreadable answers in any run (10,752 answers).
 
-WHAT CHANGED FROM v15 TO v16
-  57 PRs: one sentiment flag added or removed in each (Positive 104 -> 140 PRs, Negative 14 -> 25 PRs).
-  An AI tool pointed out the doubtful labels; two authors approved the changes.
-  No model was run again: the prompts are identical with v15 and v16. Only these results changed: the sentiment flags in Run B,
-  scores over all 24 flags, and files 11, 12 and 13. Merge prediction, Run A and Run C are the same as before.
-
 NOTES
   - DeepSeek R1-0528 is used because the original R1 was no longer available through OpenRouter.
+  - The sentiment labels of 57 PRs were revised after the runs. The prompts did not change, so no model was run again.
   - Run B differs from Run A by the comments and by the 4 comment flags with their rules.
-  - The script read dataset v13 (Run A) and v15 (Runs B and C). The Run A prompts are identical with v13 and v15.
   - The clear-title example in the prompt is invented, because the codebook's example is a PR in the test set.
   - "v12" in the file names is the script version, not the dataset version.
